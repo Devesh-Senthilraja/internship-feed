@@ -1,25 +1,20 @@
-# Internship feed run 2026-12-02 04:36 UTC
+# Internship feed run 2026-12-03 09:09 UTC
 
-## 97 new postings
+## 70 new postings
 
 | Match | Company | Role | Location |
 |---|---|---|---|
-| High (74) | Anduril | [2027 Optical Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5313298007?gh_jid=5313298007) | Boulder, Colorado, United States; Waltham, Massachusetts, United States |
-| High (73) | Tesla | [Manufacturing Test and Engineering Software Intern - Manufacturing Test Engineering - Software](https://www.tesla.com/careers/search/job/291706) | Palo Alto, CA, Houston, TX |
-| High (71) | Intuitive Surgical | [Embedded Software Engineer Intern](https://jobs.smartrecruiters.com/Intuitive/744000164668489) | Sunnyvale, CA |
-| Medium (69) | Tesla | [Manufacturing Test Engineering Intern](https://www.tesla.com/careers/search/job/291709) | Houston, TX, Fremont, CA |
-| Medium (69) | Shield AI | [Summer Intern - Hardware Test - Mechanical Engineering](https://jobs.ashbyhq.com/shield/ae99a34d-b5cc-44de-88ce-2aebe6874d0b/application?embed=true) | Seattle, WA |
-| Medium (69) | Tesla | [Hardware Validation Engineer Intern - Optimus](https://www.tesla.com/careers/search/job/291556) | Palo Alto, CA |
-| Medium (69) | Tesla | [Hardware Validation Engineer Intern](https://www.tesla.com/careers/search/job/291638) | Palo Alto, CA |
-| Medium (69) | Tesla | [Test Engineer Intern - Vehicle Engineering](https://www.tesla.com/careers/search/job/291555) | Palo Alto, CA, Fremont, CA |
-| Medium (67) | Lightmatter | [Firmware Intern](https://boards.greenhouse.io/lightmatter/jobs/5492829008) | Boston, MA |
-| Medium (63) | Tensordyne | [System Software / Embedded Intern](https://job-boards.greenhouse.io/tensordyne/jobs/8967812002) | Sunnyvale, CA |
-| Medium (61) | Tesla | [Electrical Design Engineer Intern - Battery Electronics](https://www.tesla.com/careers/search/job/291586) | Palo Alto, CA |
-| Medium (59) | Shield AI | [Perception Software Engineering Intern - Hardware Test - Software Engineering](https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29/application?embed=true) | Seattle, WA |
-| Medium (53) | Marvell | [Reliability Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Reliability-Intern_2604001) | Santa Clara, CA |
-| Medium (53) | ASML | [Test Bench Automation Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Test-Bench-Automation_J-00359232) | San Diego, CA |
-| Medium (53) | Formlabs | [Business Systems Engineer Intern](https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896) | Somerville, MA |
-| Medium (53) | Applied Materials | [Quantum Technology Engineer Intern](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/XMLNAME-2027-Summer---Quantum-Technology-Engineer-Intern_R2635036) | Santa Clara, CA |
+| Medium (69) | Shield AI | [Electrical Engineering Co-op - Electrical Engineering - Hardware Test](https://jobs.ashbyhq.com/shield/0f594320-1dba-406e-93c9-97c8396297ef/application?embed=true) | Seattle, WA |
+| Medium (61) | Rivet Industries | [Hardware Engineer Intern](https://jobs.ashbyhq.com/rivet/cf3e621b-a071-40d1-8956-cef7b500b735/application?embed=true) | San Jose, CA, Bellevue, WA |
+| Medium (61) | Tesla | [Electronic Design Engineer Intern - Electronic Systems - Vehicle Engineering](https://www.tesla.com/careers/search/job/291570) | Palo Alto, CA |
+| Medium (61) | Sygaldry Technologies | [Quantum Hardware Intern](https://jobs.ashbyhq.com/sygaldry-technologies/005a422d-62ec-401a-af19-3c84db2909b7/application?embed=true) | Ann Arbor, MI |
+| Medium (61) | Boston Dynamics | [Electrical Engineer Co-op](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Electrical-Engineer-Co-Op_R3432) | Waltham, MA |
+| Medium (61) | Sierra Space | [Intern Test Engineering - Test Engineering](https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Louisville-CO/XMLNAME-2027-Summer-Internship---Test-Engineering_R26634-1) | Durham, NC, Louisville, CO |
+| Medium (57) | RTX | [Software Engineer Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-R01--2000-E-Imperial-Hwy--BLDG-R01/Software-Engineering-Intern--Summer-2027-_01890927) | El Segundo, CA |
+| Medium (57) | RTX | [Engineer Intern - Agile Software Development](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engineering-Intern-Summer-2027---Agile-Software-Development---Onsite_01885359) | East Hartford, CT |
+| Medium (57) | Garmin | [Software Engineer Intern](https://careers.garmin.com/jobs/23236?icims=1&lang=en-us) | Olathe, KS |
+| Medium (53) | Marvell | [Digital IC Design Intern - BS](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2604827) | Hudson Valley, NY, Austin, TX |
+| Medium (53) | Diamond Foundry | [Device Engineering Intern](https://jobs.lever.co/diamondfoundry/b1099358-52d2-42e6-b49b-b55f84a1cf8a/apply) | South SF, Stanford, CA |
 
 ## Sources that failed
 
