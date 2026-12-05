@@ -1,5 +1,5 @@
 {
- "generated_at": 1796419816,
+ "generated_at": 1796461868,
  "term": "Summer 2027",
  "sources": [
   {
@@ -7,14 +7,14 @@
    "kind": "Community tracker (GitHub)",
    "url": "https://github.com/SimplifyJobs/Summer2027-Internships",
    "ok": true,
-   "count": 2137
+   "count": 2322
   },
   {
    "name": "vanshb03",
    "kind": "Community tracker (GitHub)",
    "url": "https://github.com/vanshb03/Summer2027-Internships",
    "ok": true,
-   "count": 2137
+   "count": 2170
   },
   {
    "name": "Greenhouse (SpaceX)",
@@ -41,9 +41,8 @@
    "name": "Workday (NVIDIA)",
    "kind": "Company board (Workday)",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "name": "Workday (RTX (Collins / Raytheon / Pratt))",
@@ -61,8 +60,761 @@
    "count": -1
   }
  ],
- "count": 3149,
+ "count": 3326,
  "postings": [
+  {
+   "id": "dce07ff6363f",
+   "company": "TerraPower",
+   "title": "Operations Technical Data Intern",
+   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009",
+   "locations": [
+    "Everett, WA"
+   ],
+   "posted": 1796435851,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "2a51c38c9bc8",
+   "company": "North Carolina's Electric Cooperatives",
+   "title": "Cybersecurity Intern",
+   "url": "https://go.vansh.nyc/1SR",
+   "locations": [
+    "Raleigh, NC"
+   ],
+   "posted": 1796429335,
+   "source": "vanshb03",
+   "category": "",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "2281e4c11bb6",
+   "company": "North Carolina's Electric Cooperatives",
+   "title": "Data Analyst Intern",
+   "url": "https://go.vansh.nyc/1T6",
+   "locations": [
+    "Raleigh, NC"
+   ],
+   "posted": 1796429335,
+   "source": "vanshb03",
+   "category": "",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "1876567519d7",
+   "company": "Starfish Space",
+   "title": "Software Engineer Intern",
+   "url": "https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true",
+   "locations": [
+    "Tukwila, WA"
+   ],
+   "posted": 1796428800,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "0c5de4f54632",
+   "company": "Preference Model",
+   "title": "Research Fellow - Alignment & Safety",
+   "url": "https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4/application?embed=true",
+   "locations": [
+    "SF"
+   ],
+   "posted": 1796428800,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "c19520c1fc44",
+   "company": "University Corporation for Atmospheric Research",
+   "title": "NSF Unidata Student Intern",
+   "url": "https://go.vansh.nyc/1T9",
+   "locations": [
+    "Boulder, CO"
+   ],
+   "posted": 1796428800,
+   "source": "vanshb03",
+   "category": "",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "70cd0179350f",
+   "company": "TikTok",
+   "title": "Product Operations Project Intern - Search Model Data",
+   "url": "https://lifeattiktok.com/search/7715241627905100037",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1796428495,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "dc4b632e5d8f",
+   "company": "CIBC",
+   "title": "Payments Associate Intern - Master’s Student - Alternate Solutions Group",
+   "url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Toronto-ON/Payments--Alternate-Solutions-Group--Summer-2027-Associate_2619549",
+   "locations": [
+    "Toronto, ON, Canada"
+   ],
+   "posted": 1796428376,
+   "source": "SimplifyJobs",
+   "category": "Product",
+   "first_seen": 1796461868,
+   "us": false,
+   "match": {
+    "score": 25,
+    "label": "Low",
+    "reasons": [
+     "Product category -10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "4b5bee5c7396",
+   "company": "Spotify",
+   "title": "Research Scientist Intern - Personalization",
+   "url": "https://jobs.lever.co/spotify/e7f1ad5a-0cde-4c1b-ba0b-b8fcbde00304/apply",
+   "locations": [
+    "London, UK"
+   ],
+   "posted": 1796428114,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1796461868,
+   "us": false,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "610cf92e3c25",
+   "company": "Spotify",
+   "title": "Research Scientist Intern - Personalization",
+   "url": "https://jobs.lever.co/spotify/47c5651e-c37c-4bcd-bee5-2a1e701b0c94/apply",
+   "locations": [
+    "NYC"
+   ],
+   "posted": 1796428111,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "1a39985fcd42",
+   "company": "Spotify",
+   "title": "Research Scientist Intern - Content Platform",
+   "url": "https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56/apply",
+   "locations": [
+    "NYC"
+   ],
+   "posted": 1796428108,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "c1f2b8096420",
+   "company": "Spotify",
+   "title": "Research Scientist Intern - Content Platform",
+   "url": "https://jobs.lever.co/spotify/a7434f24-4a92-4771-9a5e-82d3f73da02f/apply",
+   "locations": [
+    "London, UK"
+   ],
+   "posted": 1796428107,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1796461868,
+   "us": false,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "cac65e7c4e29",
+   "company": "Coherent",
+   "title": "Electrical Engineer Intern",
+   "url": "https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2016423",
+   "locations": [
+    "Fremont, CA"
+   ],
+   "posted": 1796427971,
+   "source": "SimplifyJobs",
+   "category": "Hardware",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 61,
+    "label": "Medium",
+    "reasons": [
+     "Hardware category +18",
+     "title: electrical"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "479838dceb29",
+   "company": "Kawartha Dairy",
+   "title": "Sales Analytics Student Intern - Sales Strategy & Business Analytics",
+   "url": "https://kawartha.bamboohr.com/careers/694/",
+   "locations": [
+    "Kawartha Lakes, ON, Canada"
+   ],
+   "posted": 1796427673,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1796461868,
+   "us": false,
+   "match": {
+    "score": 9,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: sales -30"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "33d3487697e7",
+   "company": "Lazard",
+   "title": "Data Governance Intern",
+   "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894",
+   "locations": [
+    "NYC"
+   ],
+   "posted": 1796427664,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "16aa26229a2b",
+   "company": "Saab",
+   "title": "Systems Engineering Co-op",
+   "url": "https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Systems-Engineering-Co-Op--Spring---Summer-2027-_R-03230-1",
+   "locations": [
+    "East Syracuse, NY"
+   ],
+   "posted": 1796426981,
+   "source": "SimplifyJobs",
+   "category": "Hardware",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 53,
+    "label": "Medium",
+    "reasons": [
+     "Hardware category +18"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "1013eff1a6b5",
+   "company": "McKinstry",
+   "title": "AI Software Development Intern",
+   "url": "https://jobs.jobvite.com/mckinstry/job/oVobBfwP?nl=1&nl=1&fr=false",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "posted": 1796426657,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "98d0f236bd43",
+   "company": "McKinstry",
+   "title": "AI Intern",
+   "url": "https://jobs.jobvite.com/mckinstry/job/olobBfwf?nl=1&nl=1&fr=false",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "posted": 1796426657,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "607ecbb706c7",
+   "company": "Amazon",
+   "title": "Software Engineer Intern",
+   "url": "https://go.vansh.nyc/1T1",
+   "locations": [
+    "San Francisco, CA"
+   ],
+   "posted": 1796425832,
+   "source": "vanshb03",
+   "category": "",
+   "also_on": [
+    "vanshb03",
+    "vanshb03"
+   ],
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "73d8d212d8be",
+   "company": "Tesla",
+   "title": "Service Engineer Intern - Product Support Engineer - Service Engineering",
+   "url": "https://www.tesla.com/careers/search/job/292179",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "posted": 1796425565,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 45,
+    "label": "Low",
+    "reasons": [
+     "Software category +10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "62223b18dc03",
+   "company": "Tactile Medical",
+   "title": "Salesforce Software Engineer Intern",
+   "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009",
+   "locations": [
+    "Minneapolis, MN"
+   ],
+   "posted": 1796423443,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "a6da6ec8db8c",
+   "company": "Tactile Medical",
+   "title": "Digital Firmware Engineer Intern",
+   "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009",
+   "locations": [
+    "Minneapolis, MN"
+   ],
+   "posted": 1796422719,
+   "source": "SimplifyJobs",
+   "category": "Hardware",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 67,
+    "label": "Medium",
+    "reasons": [
+     "Hardware category +18",
+     "title: firmware"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "954da61689e6",
+   "company": "TerraPower",
+   "title": "Digital Twin Developer Intern",
+   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009",
+   "locations": [
+    "Bellevue, WA"
+   ],
+   "posted": 1796421579,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 45,
+    "label": "Low",
+    "reasons": [
+     "Software category +10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "55cd4512cba2",
+   "company": "TerraPower",
+   "title": "AI Developer Intern - Finance",
+   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009",
+   "locations": [
+    "Bellevue, WA"
+   ],
+   "posted": 1796420948,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 15,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: finance -30"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "df27f1b1d84d",
+   "company": "TerraPower",
+   "title": "AI Developer Intern - HR Technology & Workforce Intelligence",
+   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009",
+   "locations": [
+    "Bellevue, WA"
+   ],
+   "posted": 1796419292,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 45,
+    "label": "Low",
+    "reasons": [
+     "Software category +10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "eef769ba02cb",
+   "company": "Tactile Medical",
+   "title": "Data Analytics Intern - Enablement",
+   "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4531456009",
+   "locations": [
+    "Minneapolis, MN"
+   ],
+   "posted": 1796418942,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "e66d4cb0876a",
+   "company": "Xometry",
+   "title": "Marketing Analytics Intern",
+   "url": "https://job-boards.greenhouse.io/xometry/jobs/5317432007",
+   "locations": [
+    "Lexington, KY",
+    "North Bethesda, MD"
+   ],
+   "posted": 1796416065,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 9,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: marketing -30"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "54788c419c67",
+   "company": "USAFacts",
+   "title": "Graduate Research and Data Analyst Intern",
+   "url": "https://job-boards.greenhouse.io/usafacts/jobs/4532708009",
+   "locations": [
+    "Bellevue, WA"
+   ],
+   "posted": 1796414555,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "93a300b47612",
+   "company": "Tanium",
+   "title": "Product Management Intern",
+   "url": "https://job-boards.greenhouse.io/tanium/jobs/8181019",
+   "locations": [
+    "Durham, NC",
+    "Walnut Creek, CA",
+    "Bellevue, WA",
+    "Addison, TX"
+   ],
+   "posted": 1796408836,
+   "source": "SimplifyJobs",
+   "category": "Product",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 25,
+    "label": "Low",
+    "reasons": [
+     "Product category -10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "f9fed3b3603f",
+   "company": "Johns Hopkins Applied Physics Laboratory",
+   "title": "Distributed Tactical Awareness & Decision-Making Group Intern",
+   "url": "https://careers.jhuapl.edu/jobs/61308?icims=1&lang=en-us",
+   "locations": [
+    "Laurel, MD"
+   ],
+   "posted": 1796406300,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "ebed29409d85",
+   "company": "Ambiq",
+   "title": "Verification Engineer Intern",
+   "url": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469655009",
+   "locations": [
+    "Austin, TX"
+   ],
+   "posted": 1796403123,
+   "source": "SimplifyJobs",
+   "category": "Hardware",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 53,
+    "label": "Medium",
+    "reasons": [
+     "Hardware category +18"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "75ff2b914288",
+   "company": "Integration Innovation (i3)",
+   "title": "Software Engineering Intern",
+   "url": "https://i3-corps.jibeapply.com/jobs/5819?icims=1&lang=en-us",
+   "locations": [
+    "Huntsville, AL"
+   ],
+   "posted": 1796398380,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
   {
    "id": "a52632735a02",
    "company": "Chick-fil-A",
@@ -331,6 +1083,501 @@
    "has_description": false
   },
   {
+   "id": "c0c03bb90066",
+   "company": "Live Nation Entertainment",
+   "title": "Product Management Intern - Festiverse - College Associate",
+   "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/New-York-NY-USA/Product-Management---Festiverse--College-Associate_JR-94753",
+   "locations": [
+    "NYC"
+   ],
+   "posted": 1796342400,
+   "source": "SimplifyJobs",
+   "category": "Product",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 25,
+    "label": "Low",
+    "reasons": [
+     "Product category -10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "98dca83f34e9",
+   "company": "First Financial Bank",
+   "title": "Advanced Analytics & Product Delivery Intern",
+   "url": "https://bankatfirst.wd1.myworkdayjobs.com/ffb/job/OH---Cincinnati---Pictoria-Dr/Intern--Advance-Analytics---Product-Delivery_R9461",
+   "locations": [
+    "Cincinnati, OH"
+   ],
+   "posted": 1796342400,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "1aa815f73323",
+   "company": "Teza Technologies",
+   "title": "Quantitative Research Intern",
+   "url": "https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8/application?embed=true",
+   "locations": [
+    "London, UK",
+    "Austin, TX",
+    "Yerevan, Armenia"
+   ],
+   "posted": 1796342400,
+   "source": "SimplifyJobs",
+   "category": "Quant",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 29,
+    "label": "Low",
+    "reasons": [
+     "Quant category -6"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "a406063ec95c",
+   "company": "US Foods",
+   "title": "Application Developer Intern",
+   "url": "https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Rosemont-IL/Intern---Application-Developer--Hybrid--Onsite---Remote-_R284447",
+   "locations": [
+    "Rosemont, IL"
+   ],
+   "posted": 1796342400,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 45,
+    "label": "Low",
+    "reasons": [
+     "Software category +10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "80b42b725023",
+   "company": "iHeartMedia",
+   "title": "Digital Product Management Intern",
+   "url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3",
+   "locations": [
+    "NYC"
+   ],
+   "posted": 1796342400,
+   "source": "SimplifyJobs",
+   "category": "Product",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 25,
+    "label": "Low",
+    "reasons": [
+     "Product category -10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "7d81d1b246ea",
+   "company": "Jones Lang LaSalle",
+   "title": "Data Analytics Intern",
+   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413",
+   "locations": [
+    "Atlanta, GA"
+   ],
+   "posted": 1796342400,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "c9978a16723e",
+   "company": "RaceTrac",
+   "title": "Data Governance Intern",
+   "url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Governance-Intern_R10021042",
+   "locations": [
+    "Atlanta, GA"
+   ],
+   "posted": 1796342400,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "667d25b2ca24",
+   "company": "Parsons",
+   "title": "Data Science Intern",
+   "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304",
+   "locations": [
+    "Huntsville, AL"
+   ],
+   "posted": 1796342400,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "90ef9c05d74e",
+   "company": "Draper",
+   "title": "Machine Intelligence Intern",
+   "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Machine-Intelligence-Intern--Summer-2027-_JR003212",
+   "locations": [
+    "Cambridge, MA",
+    "Remote in USA"
+   ],
+   "posted": 1796342400,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "4049d5010ad9",
+   "company": "OCLC",
+   "title": "Software Engineer Intern",
+   "url": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003982",
+   "locations": [
+    "Dublin, OH"
+   ],
+   "posted": 1796342400,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1796461868,
+   "us": false,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "146501e199fc",
+   "company": "NCR Voyix",
+   "title": "Software Engineer Intern",
+   "url": "https://ncr.wd1.myworkdayjobs.com/ext_us/job/ATLANTA-GA-USA/Software-Engineer-Intern--_R0158553-3",
+   "locations": [
+    "Atlanta, GA"
+   ],
+   "posted": 1796342400,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "8067ea9acafa",
+   "company": "University Corporation for Atmospheric Research",
+   "title": "Student Intern",
+   "url": "https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-NSF-Unidata-Student-Intern_REQ-2026-252-1",
+   "locations": [
+    "Remote in USA",
+    "Boulder, CO"
+   ],
+   "posted": 1796342400,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 45,
+    "label": "Low",
+    "reasons": [
+     "Software category +10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "9e30339e275b",
+   "company": "Applied Materials",
+   "title": "Systems Engineering Intern - Optics",
+   "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineering-Intern---Optics_R2634526",
+   "locations": [
+    "Santa Clara, CA"
+   ],
+   "posted": 1796342400,
+   "source": "SimplifyJobs",
+   "category": "Hardware",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 53,
+    "label": "Medium",
+    "reasons": [
+     "Hardware category +18"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "d322fc3fb558",
+   "company": "General Motors",
+   "title": "AI Acceleration Engineering Intern",
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048",
+   "locations": [
+    "Warren, MI"
+   ],
+   "posted": 1796342400,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "e472b9389882",
+   "company": "Rivian and Volkswagen Group Technologies",
+   "title": "Mechanical Lab Engineering Intern",
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/69cf5348-3371-44b5-88ad-796c5fc61a61/application?embed=true",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "posted": 1796342400,
+   "source": "SimplifyJobs",
+   "category": "Hardware",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 61,
+    "label": "Medium",
+    "reasons": [
+     "Hardware category +18",
+     "title: mechanical"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "2a6fc2d040e1",
+   "company": "Crane Co.",
+   "title": "Software Engineer Intern",
+   "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036",
+   "locations": [
+    "Lynnwood, WA"
+   ],
+   "posted": 1796342400,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "7d052ef72378",
+   "company": "T-Mobile",
+   "title": "Software Engineering AI & Data Intelligence Intern",
+   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364",
+   "locations": [
+    "Bellevue, WA"
+   ],
+   "posted": 1796342400,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "1660d321e8df",
+   "company": "T-Mobile",
+   "title": "Software Engineer Intern",
+   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Intern_REQ384169",
+   "locations": [
+    "Atlanta, GA"
+   ],
+   "posted": 1796342400,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "4095f04d59e8",
+   "company": "Snap",
+   "title": "Research Intern",
+   "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689",
+   "locations": [
+    "Bellevue, WA"
+   ],
+   "posted": 1796342400,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "aee1436ff8d3",
+   "company": "Applied Materials",
+   "title": "Product Line Management Intern",
+   "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Product-Line-Management-Intern--Bachelor-s--Santa-Clara--CA-_R2632872",
+   "locations": [
+    "Santa Clara, CA"
+   ],
+   "posted": 1796342400,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "5ec0f8639c43",
+   "company": "NVIDIA",
+   "title": "Agentic AI Engineer Intern - Summer 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524",
+   "locations": [
+    "Canada",
+    "Santa Clara, CA",
+    "United States"
+   ],
+   "posted": 1796342400,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 45,
+    "label": "Low",
+    "reasons": [
+     "Software category +10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "6ab031868eb1",
    "company": "I 3 Corps",
    "title": "Software Engineering Intern",
@@ -364,7 +1611,58 @@
    "posted": 1796342400,
    "source": "vanshb03",
    "category": "",
+   "also_on": [
+    "vanshb03"
+   ],
    "first_seen": 1796419816,
+   "us": true,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "920b9663fb3b",
+   "company": "Rescale",
+   "title": "Software Engineer Intern, AI",
+   "url": "https://go.vansh.nyc/1Sy",
+   "locations": [
+    "Remote",
+    "United States"
+   ],
+   "posted": 1796342400,
+   "source": "vanshb03",
+   "category": "",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "4e3757d98c15",
+   "company": "Air Combat Effectiveness Consulting Group",
+   "title": "AI Application Developer Intern",
+   "url": "https://go.vansh.nyc/1T5",
+   "locations": [
+    "Manchester, NH"
+   ],
+   "posted": 1796342400,
+   "source": "vanshb03",
+   "category": "",
+   "first_seen": 1796461868,
    "us": true,
    "match": {
     "score": 35,
@@ -686,6 +1984,32 @@
    "has_description": false
   },
   {
+   "id": "d7c5574a4bbb",
+   "company": "Colorfuel",
+   "title": "Software Developer Intern",
+   "url": "https://go.vansh.nyc/1Sv",
+   "locations": [
+    "Minneapolis, MN"
+   ],
+   "posted": 1796308409,
+   "source": "vanshb03",
+   "category": "",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1794383240,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "f51fd7f95617",
    "company": "iCapital Network",
    "title": "Pre-Investments Technology Intern",
@@ -728,6 +2052,29 @@
     "label": "Low",
     "reasons": [
      "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "742365df3b9f",
+   "company": "NVIDIA",
+   "title": "Sales Operations Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Poland-Warsaw/Sales-Operations-Intern---2027_JR2030813",
+   "locations": [
+    "2 Locations"
+   ],
+   "posted": 1796289068,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 5,
+    "label": "Low",
+    "reasons": [
+     "title: sales -30"
     ]
    },
    "flags": [],
@@ -1345,6 +2692,7 @@
    "source": "SimplifyJobs",
    "category": "AI/ML/Data",
    "also_on": [
+    "vanshb03",
     "vanshb03"
    ],
    "first_seen": 1796372335,
@@ -1366,29 +2714,6 @@
    "url": "https://cambridgeassociates.wd5.myworkdayjobs.com/Handshake/job/Boston/Data-Science---AI-Engineer-Internship-Program_JR0000493",
    "locations": [
     "Boston, MA"
-   ],
-   "posted": 1796256000,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
-   "first_seen": 1796372335,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "AI/ML/Data category +4"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "4b3caf7d8bb9",
-   "company": "GE Appliances",
-   "title": "AI Lab Co-op: Synthetic Crowds & AI for Insights",
-   "url": "https://haier.wd3.myworkdayjobs.com/ge_appliances/job/USA-Louisville-KY/AI-Lab-Co-op-Synthetic-Crowds---AI-for-Insights_REQ-27474",
-   "locations": [
-    "Louisville, KY"
    ],
    "posted": 1796256000,
    "source": "SimplifyJobs",
@@ -2139,6 +3464,48 @@
    "has_description": false
   },
   {
+   "id": "f9c6691db408",
+   "company": "NVIDIA",
+   "title": "Research Scientist Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Zurich/Research-Scientist-Intern---2027_JR2030742",
+   "locations": [
+    "Switzerland, Zurich"
+   ],
+   "posted": 1796202668,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1796461868,
+   "us": false,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "c6e7ed1e9f33",
+   "company": "NVIDIA",
+   "title": "Mixed Signal Design Verification Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/Mixed-Signal-Design-Verification-Intern---2027_JR2030726",
+   "locations": [
+    "2 Locations"
+   ],
+   "posted": 1796202668,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "a51e8a3b1473",
    "company": "Calico Labs",
    "title": "Machine Learning for Molecule Design Intern",
@@ -2727,6 +4094,7 @@
    "source": "SimplifyJobs",
    "category": "AI/ML/Data",
    "also_on": [
+    "vanshb03",
     "vanshb03"
    ],
    "first_seen": 1796288954,
@@ -4647,6 +6015,30 @@
    "has_description": false
   },
   {
+   "id": "1d6798cbd12a",
+   "company": "Leidos",
+   "title": "Aviation Software Engineer Intern",
+   "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Aviation-Software-Engineer-Intern_R-00197802-1",
+   "locations": [
+    "Huntsville, AL"
+   ],
+   "posted": 1796083200,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1796186171,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "a1a39b5d5ef1",
    "company": "NVIDIA",
    "title": "Deep Learning Applied Research Intern",
@@ -6553,6 +7945,33 @@
    "has_description": false
   },
   {
+   "id": "fd97d4945a69",
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern - PhD",
+   "url": "https://lifeattiktok.com/search/7712192759532357893",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "posted": 1795659939,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1795685918,
+   "us": true,
+   "match": {
+    "score": 13,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning",
+     "title: phd -30"
+    ]
+   },
+   "flags": [
+    "grad-level"
+   ],
+   "has_description": false
+  },
+  {
    "id": "071a6777d7c0",
    "company": "Digital Control",
    "title": "Software Engineering Intern",
@@ -6883,29 +8302,6 @@
    "has_description": false
   },
   {
-   "id": "c0da145f013f",
-   "company": "Cantor Fitzgerald",
-   "title": "Technology Summer Intern - Development",
-   "url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250630",
-   "locations": [
-    "NYC"
-   ],
-   "posted": 1795648297,
-   "source": "SimplifyJobs",
-   "category": "Software",
-   "first_seen": 1795685918,
-   "us": true,
-   "match": {
-    "score": 45,
-    "label": "Low",
-    "reasons": [
-     "Software category +10"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "075b0cc6f93d",
    "company": "Zynga",
    "title": "Product Management Intern",
@@ -7110,6 +8506,27 @@
      "title: flight software",
      "title: software"
     ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "7090c48dc00a",
+   "company": "NVIDIA",
+   "title": "Math Device Extension Libraries Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Poland-Warsaw/Math-Device-Extension-Libraries-Intern---2027_JR2028206",
+   "locations": [
+    "4 Locations"
+   ],
+   "posted": 1795597868,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1793107142,
+   "us": true,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
    },
    "flags": [],
    "has_description": false
@@ -8012,6 +9429,27 @@
    "source": "vanshb03",
    "category": "",
    "first_seen": 1794035753,
+   "us": true,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "2acbc0609c75",
+   "company": "NVIDIA",
+   "title": "Applied Research Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Armenia-Yerevan/Applied-Research-Intern---2027_JR2030233",
+   "locations": [
+    "Armenia, Yerevan"
+   ],
+   "posted": 1795511468,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1795425091,
    "us": true,
    "match": {
     "score": 35,
@@ -10835,6 +12273,29 @@
     "label": "Low",
     "reasons": [
      "title: infrastructure"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "94875f101262",
+   "company": "NVIDIA",
+   "title": "GPU Firmware Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/GPU-Firmware-Intern---2027_JR2029959",
+   "locations": [
+    "Taiwan, Taipei"
+   ],
+   "posted": 1795165868,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1795425091,
+   "us": false,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "title: firmware"
     ]
    },
    "flags": [],
@@ -14436,6 +15897,31 @@
    "has_description": false
   },
   {
+   "id": "18031e62b814",
+   "company": "TikTok",
+   "title": "Client Security & Data Foundation Machine Learning Engineer Intern",
+   "url": "https://lifeattiktok.com/search/7708750900450134325",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1794870538,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1794907012,
+   "us": true,
+   "match": {
+    "score": 53,
+    "label": "Medium",
+    "reasons": [
+     "Software category +10",
+     "title: machine learning",
+     "title: security"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "23f29682a5d6",
    "company": "Highmark Health",
    "title": "Technical Analyst Intern, enGen Undergraduate",
@@ -16391,6 +17877,30 @@
    "has_description": false
   },
   {
+   "id": "84e4a74c1a1b",
+   "company": "TikTok",
+   "title": "Machine Learning Scientist Intern - Local Services",
+   "url": "https://lifeattiktok.com/search/7703925583541979445",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1794555446,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1794557143,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "38bef194d80b",
    "company": "Tesla",
    "title": "Software Engineer Intern - Energy Engineering",
@@ -17486,6 +18996,27 @@
    "has_description": false
   },
   {
+   "id": "d8045cfa8bd5",
+   "company": "NVIDIA",
+   "title": "Math Device Extension Libraries Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Zurich/Math-Device-Extension-Libraries-Intern---2027_JR2028208",
+   "locations": [
+    "Switzerland, Zurich"
+   ],
+   "posted": 1794474668,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1794516810,
+   "us": false,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "0777e0da11c8",
    "company": "Bask",
    "title": "Frontend Engineering Intern",
@@ -17502,6 +19033,30 @@
     "score": 35,
     "label": "Low",
     "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "adb46e107187",
+   "company": "TikTok",
+   "title": "Software Engineer Intern - TikTok Search",
+   "url": "https://lifeattiktok.com/search/7704696088079010053",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1794470231,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1794471867,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
    },
    "flags": [],
    "has_description": false
@@ -19116,6 +20671,10 @@
    "posted": 1794370795,
    "source": "vanshb03",
    "category": "",
+   "also_on": [
+    "vanshb03",
+    "vanshb03"
+   ],
    "first_seen": 1794383240,
    "us": true,
    "match": {
@@ -19190,6 +20749,9 @@
    "posted": 1794367350,
    "source": "vanshb03",
    "category": "",
+   "also_on": [
+    "vanshb03"
+   ],
    "first_seen": 1794383240,
    "us": true,
    "match": {
@@ -19218,32 +20780,6 @@
     "label": "Low",
     "reasons": [
      "AI/ML/Data category +4"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "1414d77f8f00",
-   "company": "TikTok",
-   "title": "Machine Learning Engineer Intern, E-Commerce Recommendation Mall",
-   "url": "https://go.vansh.nyc/1sI",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1794359197,
-   "source": "vanshb03",
-   "category": "",
-   "also_on": [
-    "vanshb03"
-   ],
-   "first_seen": 1796372335,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: machine learning"
     ]
    },
    "flags": [],
@@ -19600,6 +21136,7 @@
    "source": "vanshb03",
    "category": "",
    "also_on": [
+    "vanshb03",
     "vanshb03"
    ],
    "first_seen": 1794383240,
@@ -19695,6 +21232,9 @@
    "posted": 1794347875,
    "source": "vanshb03",
    "category": "",
+   "also_on": [
+    "vanshb03"
+   ],
    "first_seen": 1794383240,
    "us": true,
    "match": {
@@ -19822,6 +21362,7 @@
    "source": "vanshb03",
    "category": "",
    "also_on": [
+    "vanshb03",
     "vanshb03"
    ],
    "first_seen": 1794383240,
@@ -20835,6 +22376,7 @@
    "category": "",
    "also_on": [
     "vanshb03",
+    "vanshb03",
     "vanshb03"
    ],
    "first_seen": 1794383240,
@@ -21807,6 +23349,29 @@
    "has_description": false
   },
   {
+   "id": "b9cec247a491",
+   "company": "TikTok",
+   "title": "Research Engineer Intern",
+   "url": "https://lifeattiktok.com/search/7704986879082907909",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1794219187,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1794265272,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "e7895b87b0d7",
    "company": "Badger Meter",
    "title": "Product Management Intern",
@@ -22383,22 +23948,73 @@
    "has_description": false
   },
   {
-   "id": "08dd41a230bb",
+   "id": "6a797c8beffc",
    "company": "TikTok",
    "title": "GEO Content Product Manager Intern",
-   "url": "https://go.vansh.nyc/1lW",
+   "url": "https://lifeattiktok.com/search/7696000178264361269",
    "locations": [
     "San Jose, CA"
    ],
    "posted": 1794017714,
-   "source": "vanshb03",
-   "category": "",
+   "source": "SimplifyJobs",
+   "category": "Product",
+   "also_on": [
+    "vanshb03"
+   ],
    "first_seen": 1794035753,
    "us": true,
    "match": {
-    "score": 35,
+    "score": 25,
     "label": "Low",
-    "reasons": []
+    "reasons": [
+     "Product category -10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "23063579e92c",
+   "company": "TikTok",
+   "title": "Data Operations Intern",
+   "url": "https://lifeattiktok.com/search/7704912455690504453",
+   "locations": [
+    "LA"
+   ],
+   "posted": 1794017714,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1794035753,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "c390c9d1ad45",
+   "company": "TikTok",
+   "title": "Product Operations Intern",
+   "url": "https://lifeattiktok.com/search/7704784971953916213",
+   "locations": [
+    "LA"
+   ],
+   "posted": 1794017714,
+   "source": "SimplifyJobs",
+   "category": "Product",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 25,
+    "label": "Low",
+    "reasons": [
+     "Product category -10"
+    ]
    },
    "flags": [],
    "has_description": false
@@ -23255,20 +24871,43 @@
    "has_description": false
   },
   {
-   "id": "565729902659",
+   "id": "000a12ea2889",
    "company": "TikTok",
    "title": "POI Content Product Manager Intern",
-   "url": "https://go.vansh.nyc/1k2",
+   "url": "https://lifeattiktok.com/search/7696000179569854725",
    "locations": [
     "San Jose, CA"
    ],
    "posted": 1793961294,
-   "source": "vanshb03",
-   "category": "",
+   "source": "SimplifyJobs",
+   "category": "Product",
    "also_on": [
     "vanshb03"
    ],
-   "first_seen": 1795685918,
+   "first_seen": 1793995113,
+   "us": true,
+   "match": {
+    "score": 25,
+    "label": "Low",
+    "reasons": [
+     "Product category -10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "71d77cbcb4c2",
+   "company": "NVIDIA",
+   "title": "AI Developer Technology Engineering Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shenzhen/AI-Developer-Technology-Engineering-Intern---2027_JR2024818",
+   "locations": [
+    "3 Locations"
+   ],
+   "posted": 1793956268,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1793951913,
    "us": true,
    "match": {
     "score": 35,
@@ -23536,7 +25175,6 @@
    "source": "SimplifyJobs",
    "category": "Software",
    "also_on": [
-    "vanshb03",
     "vanshb03"
    ],
    "first_seen": 1793951913,
@@ -24814,6 +26452,679 @@
    "has_description": false
   },
   {
+   "id": "ca2090714acf",
+   "company": "NVIDIA",
+   "title": "DFT Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/DFT-Intern---2027_JR2027176",
+   "locations": [
+    "China, Shanghai"
+   ],
+   "posted": 1793869868,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1791877650,
+   "us": false,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "936322b9f1dc",
+   "company": "NVIDIA",
+   "title": "Software Engineering Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Software-Engineering-Intern---2027_JR2026972",
+   "locations": [
+    "China, Shanghai"
+   ],
+   "posted": 1793869868,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1792587561,
+   "us": false,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "f32aaf08178f",
+   "company": "NVIDIA",
+   "title": "Computer Architecture Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Computer-Architecture-Intern---2027_JR2026052",
+   "locations": [
+    "2 Locations"
+   ],
+   "posted": 1793869868,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1792778033,
+   "us": true,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "24b0cb72e820",
+   "company": "NVIDIA",
+   "title": "Perf Engineering Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Perf-Engineering-Intern---2027_JR2028384",
+   "locations": [
+    "China, Shanghai"
+   ],
+   "posted": 1793869868,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1793229428,
+   "us": false,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "f780b27fd03f",
+   "company": "NVIDIA",
+   "title": "Performance Engineering Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Performance-Engineering-Intern---2027_JR2027711",
+   "locations": [
+    "China, Shanghai"
+   ],
+   "posted": 1793869868,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1793229428,
+   "us": false,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "465ad162b7ca",
+   "company": "NVIDIA",
+   "title": "Software QA Developer Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Software-QA-Developer-Intern---2027_JR2023654",
+   "locations": [
+    "China, Shanghai"
+   ],
+   "posted": 1793869868,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1790926137,
+   "us": false,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "69c246bbc41f",
+   "company": "NVIDIA",
+   "title": "ASIC Physical Design Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/ASIC-Physical-Design-Intern---2027_JR2024050",
+   "locations": [
+    "Taiwan, Hsinchu"
+   ],
+   "posted": 1793869868,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1790926137,
+   "us": false,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "41134a5d711b",
+   "company": "NVIDIA",
+   "title": "ASIC Physical Design Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/ASIC-Physical-Design-Intern---2027_JR2023914",
+   "locations": [
+    "China, Shanghai"
+   ],
+   "posted": 1793869868,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1790926137,
+   "us": false,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "86ec6443ed8c",
+   "company": "NVIDIA",
+   "title": "Circuit Validation Engineer Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Circuit-Validation-Engineer-Intern---2027_JR2024949",
+   "locations": [
+    "China, Shanghai"
+   ],
+   "posted": 1793869868,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1790926137,
+   "us": false,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "title: validation"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "a27ba3e6854b",
+   "company": "NVIDIA",
+   "title": "Infrastructure Tool Development Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Infrastructure-Tool-Development-Intern---2027_JR2025040",
+   "locations": [
+    "China, Shanghai"
+   ],
+   "posted": 1793869868,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1790926137,
+   "us": false,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "title: infrastructure"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "0828ce112f4c",
+   "company": "NVIDIA",
+   "title": "Silicon Co-design Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Silicon-Co-design-Intern---2027_JR2025055-1",
+   "locations": [
+    "China, Shanghai"
+   ],
+   "posted": 1793869868,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1790926137,
+   "us": false,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "a798e912775f",
+   "company": "NVIDIA",
+   "title": "AI Infra Development Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/AI-Infra-Development-Intern---2027_JR2026402",
+   "locations": [
+    "China, Shanghai"
+   ],
+   "posted": 1793869868,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1790926137,
+   "us": false,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "b53fad8dc1eb",
+   "company": "NVIDIA",
+   "title": "DFT Engineer (RDSS Intern) - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/DFT-Engineer--RDSS-Intern----2027_JR2026180",
+   "locations": [
+    "2 Locations"
+   ],
+   "posted": 1793869868,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "659966adddfb",
+   "company": "NVIDIA",
+   "title": "Deep Learning Compiler Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Deep-Learning-Compiler-Intern---2027_JR2026262",
+   "locations": [
+    "2 Locations"
+   ],
+   "posted": 1793869868,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "74d3bb75eded",
+   "company": "NVIDIA",
+   "title": "Business Development Management Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Beijing/Business-Development-Management-Intern---2027_JR2026580",
+   "locations": [
+    "China, Beijing"
+   ],
+   "posted": 1793869868,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1791789992,
+   "us": false,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "ced0f1504daf",
+   "company": "NVIDIA",
+   "title": "Deep Learning Performance Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Deep-Learning-Performance-Intern---2027_JR2026880",
+   "locations": [
+    "China, Shanghai"
+   ],
+   "posted": 1793869868,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "also_on": [
+    "Workday (NVIDIA)"
+   ],
+   "first_seen": 1791789992,
+   "us": false,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "2db472f1f491",
+   "company": "NVIDIA",
+   "title": "ASIC TOP Floorplan Intern, 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/ASIC-TOP-Floorplan-Intern--2027_JR2027469",
+   "locations": [
+    "China, Shanghai"
+   ],
+   "posted": 1793869868,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1792421049,
+   "us": false,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "75b4a422f447",
+   "company": "NVIDIA",
+   "title": "Performance Testing Engineering Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Armenia-Yerevan/Performance-Testing-Engineering-Intern---2027_JR2028481-1",
+   "locations": [
+    "Armenia, Yerevan"
+   ],
+   "posted": 1793869868,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1793316035,
+   "us": true,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "a2ae7dee2e76",
+   "company": "NVIDIA",
+   "title": "Manufacturing Automation Solution Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shenzhen/Manufacturing-Automation-Solution-Intern---2027_JR2028280",
+   "locations": [
+    "China, Shenzhen"
+   ],
+   "posted": 1793869868,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1793557611,
+   "us": false,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "title: manufacturing"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "4ee27a09d202",
+   "company": "NVIDIA",
+   "title": "SOC Design Team Methodology Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/SOC-Design-Team-Methodology-Intern---2027_JR2024861",
+   "locations": [
+    "China, Shanghai"
+   ],
+   "posted": 1793869868,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1790926137,
+   "us": false,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "adc83bc9dc5a",
+   "company": "NVIDIA",
+   "title": "Power Analysis and Optimization Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Power-Analysis-and-Optimization-Intern---2027_JR2025535",
+   "locations": [
+    "China, Shanghai"
+   ],
+   "posted": 1793869868,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1790926137,
+   "us": false,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "63f68c6d6f3f",
+   "company": "NVIDIA",
+   "title": "AI Computing Software Development Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/AI-Computing-Software-Development-Intern---2027_JR2026164",
+   "locations": [
+    "2 Locations"
+   ],
+   "posted": 1793869868,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "187393200153",
+   "company": "NVIDIA",
+   "title": "Managed Language Compiler Engineering Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Managed-Language-Compiler-Engineering-Intern---2027_JR2026437",
+   "locations": [
+    "China, Shanghai"
+   ],
+   "posted": 1793869868,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1790926137,
+   "us": false,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "28a5ba6343f2",
+   "company": "NVIDIA",
+   "title": "GPU Compiler LLVM Backend Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/GPU-Compiler-LLVM-Backend-Intern---2027_JR2026567",
+   "locations": [
+    "China, Shanghai"
+   ],
+   "posted": 1793869868,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1791247872,
+   "us": false,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "d6c3ae79ce49",
+   "company": "NVIDIA",
+   "title": "MLOps Physical AI Data Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/MLOps-Physical-AI-Data-Intern---2027_JR2026544",
+   "locations": [
+    "China, Shanghai"
+   ],
+   "posted": 1793869868,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1791789992,
+   "us": false,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "f891a6f24a00",
+   "company": "NVIDIA",
+   "title": "Test Development Software Engineering Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Test-Development-Software-Engineering-Intern---2027_JR2027472",
+   "locations": [
+    "China, Shanghai"
+   ],
+   "posted": 1793869868,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1795124320,
+   "us": false,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "176741899e75",
+   "company": "NVIDIA",
+   "title": "LLM Reinforcement Learning Framework Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/LLM-Reinforcement-Learning-Framework-Intern---2027_JR2027624",
+   "locations": [
+    "China, Shanghai"
+   ],
+   "posted": 1793869868,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1793777589,
+   "us": false,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "title: llm"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "e4ece2741e45",
+   "company": "NVIDIA",
+   "title": "Accelerated Compute Systems Performance Architect Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Accelerated-Compute-Systems-Performance-Architect-Intern---2027_JR2024823",
+   "locations": [
+    "China, Shanghai"
+   ],
+   "posted": 1793869868,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1790926137,
+   "us": false,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "ee7f29c8fad6",
+   "company": "NVIDIA",
+   "title": "Compute System Arch AI Infra Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Compute-System-Arch-AI-Infra-Intern---2027_JR2023889",
+   "locations": [
+    "China, Shanghai"
+   ],
+   "posted": 1793869868,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1790926137,
+   "us": false,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "e72eaeb2b0cd",
+   "company": "NVIDIA",
+   "title": "CUDA Full Stack & AI Test Dev Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/CUDA-Full-Stack---AI-Test-Dev-Intern---2027_JR2023666-1",
+   "locations": [
+    "China, Shanghai"
+   ],
+   "posted": 1793869868,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1790926137,
+   "us": false,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "074fc9e8aa08",
+   "company": "NVIDIA",
+   "title": "Reinforcement Learning and World Model for Autonomous Simulation Intern - 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Reinforcement-Learning-and-World-Model-for-Autonomous-Simulation-Intern---2027_JR2028022",
+   "locations": [
+    "China, Shanghai"
+   ],
+   "posted": 1793869868,
+   "source": "Workday (NVIDIA)",
+   "category": "",
+   "first_seen": 1796461868,
+   "us": false,
+   "match": {
+    "score": 57,
+    "label": "Medium",
+    "reasons": [
+     "title: autonomous",
+     "title: simulation"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "3c57d61987e1",
    "company": "American Family Insurance Group",
    "title": "Enterprise Data Intern",
@@ -25073,6 +27384,29 @@
     "reasons": [
      "AI/ML/Data category +4",
      "title: machine learning"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "03c13101104f",
+   "company": "TikTok",
+   "title": "Research Scientist Intern - Monetization Technology - Ads Core",
+   "url": "https://lifeattiktok.com/search/7703777085291415813",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1793846226,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1793865397,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
     ]
    },
    "flags": [],
@@ -28282,29 +30616,6 @@
    "has_description": false
   },
   {
-   "id": "b81f4e0082dd",
-   "company": "LexisNexis Risk Solutions",
-   "title": "Product Management Intern - Insurance",
-   "url": "https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/Alpharetta-GA-Alderman/Product-Management-Intern--Insurance_R118879",
-   "locations": [
-    "Alpharetta, GA"
-   ],
-   "posted": 1793661420,
-   "source": "SimplifyJobs",
-   "category": "Product",
-   "first_seen": 1793692690,
-   "us": true,
-   "match": {
-    "score": 25,
-    "label": "Low",
-    "reasons": [
-     "Product category -10"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "63f5674883c7",
    "company": "Tesla",
    "title": "Software Engineering Intern, People Products",
@@ -28453,7 +30764,6 @@
    "source": "SimplifyJobs",
    "category": "AI/ML/Data",
    "also_on": [
-    "vanshb03",
     "vanshb03",
     "vanshb03"
    ],
@@ -29172,73 +31482,6 @@
    "has_description": false
   },
   {
-   "id": "85fd7e1f91e8",
-   "company": "TikTok",
-   "title": "Machine Learning Engineer Intern, Brand Ads",
-   "url": "https://go.vansh.nyc/17N",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1793525855,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1796372335,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: machine learning"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "690295c3efb1",
-   "company": "TikTok",
-   "title": "Data Science Intern, TikTok LIVE",
-   "url": "https://go.vansh.nyc/17O",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1793525855,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1796372335,
-   "us": true,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "7a9b42bcc14b",
-   "company": "TikTok",
-   "title": "Machine Learning Engineer Intern, Ads Signal & Measurement",
-   "url": "https://go.vansh.nyc/17Q",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1793525855,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1796372335,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: machine learning"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "78a140d2b778",
    "company": "TikTok",
    "title": "Data Science Intern, TikTok Integrity and Safety",
@@ -29283,75 +31526,6 @@
    "has_description": false
   },
   {
-   "id": "e60e4d077fe6",
-   "company": "TikTok",
-   "title": "Machine Learning Engineer Intern, Search Ads",
-   "url": "https://go.vansh.nyc/180",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1793525855,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1796372335,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: machine learning"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "9e60b80e207c",
-   "company": "TikTok",
-   "title": "Machine Learning Engineer Intern, Performance Monetization",
-   "url": "https://go.vansh.nyc/181",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1793525855,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1796419816,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: machine learning"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "7c8e2b741504",
-   "company": "TikTok",
-   "title": "Machine Learning Engineer Intern, Lead Ads",
-   "url": "https://go.vansh.nyc/182",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1793525855,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1796372335,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: machine learning"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "bed4a76d3646",
    "company": "TikTok",
    "title": "Software Engineer Intern, TikTok AI Search & Visual Search Infra Team",
@@ -29375,50 +31549,6 @@
    "has_description": false
   },
   {
-   "id": "b02f36f43479",
-   "company": "TikTok",
-   "title": "Software Engineer Intern, TikTok Search Architecture",
-   "url": "https://go.vansh.nyc/184",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1793525855,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1796372335,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "0949cdb909e6",
-   "company": "TikTok",
-   "title": "Research Scientist Intern, Monetization Technology - Business Integrity",
-   "url": "https://go.vansh.nyc/185",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1793525855,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1796372335,
-   "us": true,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "13453056bc9e",
    "company": "TikTok",
    "title": "Data Engineering Project Intern, Ads Targeting",
@@ -29430,27 +31560,6 @@
    "source": "vanshb03",
    "category": "",
    "first_seen": 1793557611,
-   "us": true,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "8b5538b30876",
-   "company": "TikTok",
-   "title": "Research Engineer Intern, Monetization Technology - Business Integrity",
-   "url": "https://go.vansh.nyc/187",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1793525855,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1796372335,
    "us": true,
    "match": {
     "score": 35,
@@ -29531,77 +31640,6 @@
    "has_description": false
   },
   {
-   "id": "a62b8ff5d89a",
-   "company": "TikTok",
-   "title": "Data Engineer Intern, Data Platform Global Live",
-   "url": "https://go.vansh.nyc/18d",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1793525855,
-   "source": "vanshb03",
-   "category": "",
-   "also_on": [
-    "vanshb03"
-   ],
-   "first_seen": 1796372335,
-   "us": true,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "cf778fa2b185",
-   "company": "TikTok",
-   "title": "Software Engineer Intern, TikTok Search Data Infra",
-   "url": "https://go.vansh.nyc/18e",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1793525855,
-   "source": "vanshb03",
-   "category": "",
-   "also_on": [
-    "vanshb03"
-   ],
-   "first_seen": 1796372335,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "cd8385e589df",
-   "company": "TikTok",
-   "title": "Data Engineer Intern, Monetization Data",
-   "url": "https://go.vansh.nyc/18f",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1793525855,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1796372335,
-   "us": true,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "59bff9c02722",
    "company": "TikTok",
    "title": "Recommendation Architecture AI/ML Infrastructure Engineer Intern, Data-Arch-TikTok Live",
@@ -29654,97 +31692,6 @@
    "url": "https://go.vansh.nyc/18l",
    "locations": [
     "Seattle, WA"
-   ],
-   "posted": 1793525855,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1793557611,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: machine learning"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "8d833577faaf",
-   "company": "TikTok",
-   "title": "Software Engineer Intern, Recommendation Architecture, Feeds Infrastructure",
-   "url": "https://go.vansh.nyc/18o",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1793525855,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1796372335,
-   "us": true,
-   "match": {
-    "score": 43,
-    "label": "Low",
-    "reasons": [
-     "title: software",
-     "title: infrastructure"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "ac1bd1a3abf0",
-   "company": "TikTok",
-   "title": "Machine Learning Engineer Intern, Search Quality",
-   "url": "https://go.vansh.nyc/18p",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1793525855,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1796372335,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: machine learning"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "4c31abdfbe64",
-   "company": "TikTok",
-   "title": "Data Scientist Intern, VOD Data",
-   "url": "https://go.vansh.nyc/18w",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1793525855,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1796372335,
-   "us": true,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "ea60600fd42f",
-   "company": "TikTok",
-   "title": "Machine Learning Engineer Intern, Recommendation",
-   "url": "https://go.vansh.nyc/18B",
-   "locations": [
-    "San Jose, CA"
    ],
    "posted": 1793525855,
    "source": "vanshb03",
@@ -34373,6 +36320,29 @@
    "has_description": false
   },
   {
+   "id": "22336cfe621b",
+   "company": "Paccar",
+   "title": "Application Developer Intern",
+   "url": "https://jobs.paccar.com/job/Kirkland-Summer-2027-Application-Developer-Intern-(OH)-WA-98033/1451927133/?ats=successfactors",
+   "locations": [
+    "Chillicothe, OH"
+   ],
+   "posted": 1793149905,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1793170430,
+   "us": true,
+   "match": {
+    "score": 45,
+    "label": "Low",
+    "reasons": [
+     "Software category +10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "56ee27815ceb",
    "company": "Micron Technology",
    "title": "Embedded Software Engineering Intern",
@@ -34477,32 +36447,6 @@
    "has_description": false
   },
   {
-   "id": "77b732acf0a0",
-   "company": "Applied Materials",
-   "title": "Data Scientist Intern",
-   "url": "https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Summer-2027-Data-Scientist-Intern--Bachelor-s--Austin--TX-_R2627409",
-   "locations": [
-    "Austin, TX"
-   ],
-   "posted": 1793145600,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
-   "also_on": [
-    "vanshb03"
-   ],
-   "first_seen": 1793229428,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "AI/ML/Data category +4"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "76e5c8dfd04a",
    "company": "TD Bank",
    "title": "Technology Intern",
@@ -34570,29 +36514,6 @@
     "label": "Low",
     "reasons": [
      "AI/ML/Data category +4"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "1a4134a97253",
-   "company": "Tapestry",
-   "title": "E-Commerce Intern - E-Commerce",
-   "url": "https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/MBA-Intern--E-Commerce_JR20545",
-   "locations": [
-    "NYC"
-   ],
-   "posted": 1793145600,
-   "source": "SimplifyJobs",
-   "category": "Product",
-   "first_seen": 1793229428,
-   "us": true,
-   "match": {
-    "score": 25,
-    "label": "Low",
-    "reasons": [
-     "Product category -10"
     ]
    },
    "flags": [],
@@ -34760,6 +36681,27 @@
     "reasons": [
      "title: robotics"
     ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "6705ef65f8df",
+   "company": "Applied Materials",
+   "title": "Data Scientist Intern",
+   "url": "https://go.vansh.nyc/Y3",
+   "locations": [
+    "Austin, TX"
+   ],
+   "posted": 1793145600,
+   "source": "vanshb03",
+   "category": "",
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
    },
    "flags": [],
    "has_description": false
@@ -40253,33 +42195,6 @@
    "has_description": false
   },
   {
-   "id": "b45101e7c6c9",
-   "company": "Intel",
-   "title": "Data Science / Software Engineering PhD Intern",
-   "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Santa-Clara/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288138",
-   "locations": [
-    "Santa Clara, CA"
-   ],
-   "posted": 1792454400,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
-   "first_seen": 1792562754,
-   "us": true,
-   "match": {
-    "score": 13,
-    "label": "Low",
-    "reasons": [
-     "AI/ML/Data category +4",
-     "title: software",
-     "title: phd -30"
-    ]
-   },
-   "flags": [
-    "grad-level"
-   ],
-   "has_description": false
-  },
-  {
    "id": "b144e37b650c",
    "company": "Intel",
    "title": "AI Data Science / Software Engineering PhD Intern",
@@ -42377,22 +44292,26 @@
    "has_description": false
   },
   {
-   "id": "3b6e39d29e41",
+   "id": "39a0fae911a9",
    "company": "TikTok",
-   "title": "Software Engineer Intern, Recommendation Performance Efficiency",
-   "url": "https://go.vansh.nyc/aQ",
+   "title": "Software Engineer Intern - Recommendation Performance Efficiency",
+   "url": "https://lifeattiktok.com/search/7673636206961641781",
    "locations": [
     "San Jose, CA"
    ],
    "posted": 1792114830,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1792931805,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1792130099,
    "us": true,
    "match": {
-    "score": 39,
+    "score": 43,
     "label": "Low",
     "reasons": [
+     "AI/ML/Data category +4",
      "title: software"
     ]
    },
@@ -43363,6 +45282,30 @@
    "has_description": false
   },
   {
+   "id": "729d3e07d5b8",
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern - E-Commerce Recommendation/Search Alliance",
+   "url": "https://lifeattiktok.com/search/7694360101507762485",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "posted": 1792018295,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1792043785,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "41404c7f87e1",
    "company": "Citco",
    "title": "Software Engineer Intern",
@@ -43383,6 +45326,30 @@
     "label": "Low",
     "reasons": [
      "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "1f59ea93ad5e",
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Video",
+   "url": "https://lifeattiktok.com/search/7694362230074673461",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "posted": 1792017957,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1792043785,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning"
     ]
    },
    "flags": [],
@@ -43415,6 +45382,30 @@
    "has_description": false
   },
   {
+   "id": "f98995eaec9f",
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Live",
+   "url": "https://lifeattiktok.com/search/7694360097210861829",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "posted": 1792017649,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1792043785,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "957e1e7eb7ae",
    "company": "AeroVironment",
    "title": "Software Engineering Intern",
@@ -43435,6 +45426,30 @@
     "label": "Low",
     "reasons": [
      "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "3177ab44a17c",
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern - E-Commerce Governance",
+   "url": "https://lifeattiktok.com/search/7694366551807265029",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "posted": 1792017648,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1792043785,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning"
     ]
    },
    "flags": [],
@@ -44002,22 +46017,26 @@
    "has_description": false
   },
   {
-   "id": "d0eba163c3b0",
+   "id": "32f0f0850897",
    "company": "TikTok",
-   "title": "Machine Learning Engineer Intern, E-Commerce User Growth",
-   "url": "https://go.vansh.nyc/Cn",
+   "title": "Machine Learning Engineer Intern - E-Commerce User Growth",
+   "url": "https://lifeattiktok.com/search/7694357619162532149",
    "locations": [
     "Seattle, WA"
    ],
    "posted": 1791942515,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1796372335,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1791958346,
    "us": true,
    "match": {
-    "score": 39,
+    "score": 43,
     "label": "Low",
     "reasons": [
+     "AI/ML/Data category +4",
      "title: machine learning"
     ]
    },
@@ -44648,6 +46667,30 @@
    "has_description": false
   },
   {
+   "id": "5b9ef64c5969",
+   "company": "RTX",
+   "title": "Electro-Optics Systems Engineer Intern",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-E01--2000-E-El-Segundo-Blvd--BLDG-E01/Electro-Optics-Systems-Engineer-Intern--Summer-2027-_01880582",
+   "locations": [
+    "El Segundo, CA"
+   ],
+   "posted": 1791936000,
+   "source": "SimplifyJobs",
+   "category": "Hardware",
+   "first_seen": 1792000994,
+   "us": true,
+   "match": {
+    "score": 61,
+    "label": "Medium",
+    "reasons": [
+     "Hardware category +18",
+     "title: systems engineer"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "ae207d40df87",
    "company": "Tenstorrent",
    "title": "Systems Intern, Validation, Software, Design, Architecture & Packaging",
@@ -45014,32 +47057,6 @@
     "label": "Medium",
     "reasons": [
      "Hardware category +18"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "b344324e1bf7",
-   "company": "TikTok",
-   "title": "Machine Learning Engineer Intern, E-Commerce Recommendation Mall",
-   "url": "https://go.vansh.nyc/Cw",
-   "locations": [
-    "Seattle, WA"
-   ],
-   "posted": 1791896871,
-   "source": "vanshb03",
-   "category": "",
-   "also_on": [
-    "vanshb03"
-   ],
-   "first_seen": 1792931805,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: machine learning"
     ]
    },
    "flags": [],
@@ -45666,51 +47683,27 @@
    "has_description": false
   },
   {
-   "id": "5d20071d9790",
+   "id": "db204b568ba3",
    "company": "TikTok",
-   "title": "Machine Learning Engineer Intern, E-Commerce Knowledge Graph",
-   "url": "https://go.vansh.nyc/Cv",
-   "locations": [
-    "Seattle, WA"
-   ],
-   "posted": 1791826019,
-   "source": "vanshb03",
-   "category": "",
-   "also_on": [
-    "vanshb03"
-   ],
-   "first_seen": 1792931805,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: machine learning"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "db252a48b540",
-   "company": "TikTok",
-   "title": "Machine Learning Engineer Intern, E-Commerce Supply Chain & Logistics LLM/Agent",
-   "url": "https://go.vansh.nyc/Cu",
+   "title": "Machine Learning Engineer Intern - E-Commerce Supply Chain & Logistics-LLM / Agent",
+   "url": "https://lifeattiktok.com/search/7694365861943953717",
    "locations": [
     "Seattle, WA"
    ],
    "posted": 1791818415,
-   "source": "vanshb03",
-   "category": "",
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
    "also_on": [
+    "vanshb03",
     "vanshb03"
    ],
-   "first_seen": 1796372335,
+   "first_seen": 1792043785,
    "us": true,
    "match": {
-    "score": 47,
-    "label": "Low",
+    "score": 51,
+    "label": "Medium",
     "reasons": [
+     "AI/ML/Data category +4",
      "title: machine learning",
      "title: llm",
      "title: agent"
@@ -46298,6 +48291,52 @@
     "label": "Low",
     "reasons": [
      "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "fe1b388d4305",
+   "company": "TikTok",
+   "title": "Creative Product Manager Intern - Multiple Teams",
+   "url": "https://lifeattiktok.com/search/7693732178706974981",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1791584202,
+   "source": "SimplifyJobs",
+   "category": "Product",
+   "first_seen": 1791587920,
+   "us": true,
+   "match": {
+    "score": 25,
+    "label": "Low",
+    "reasons": [
+     "Product category -10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "56207f37377f",
+   "company": "TikTok",
+   "title": "Creative Product Operations Intern - Multiple Teams",
+   "url": "https://lifeattiktok.com/search/7693727532178229509",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1791584202,
+   "source": "SimplifyJobs",
+   "category": "Product",
+   "first_seen": 1791587920,
+   "us": true,
+   "match": {
+    "score": 25,
+    "label": "Low",
+    "reasons": [
+     "Product category -10"
     ]
    },
    "flags": [],
@@ -47408,22 +49447,26 @@
    "has_description": false
   },
   {
-   "id": "f64b4e616c27",
+   "id": "ac2dbf20010a",
    "company": "TikTok",
-   "title": "Machine Learning Engineer Intern, Monetization Technology, Ads Core Global",
-   "url": "https://go.vansh.nyc/G8",
+   "title": "Machine Learning Engineer Intern - Monetization Technology - Ads Core Global",
+   "url": "https://lifeattiktok.com/search/7687630614472149301",
    "locations": [
     "San Jose, CA"
    ],
    "posted": 1791450861,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1796372335,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1791487106,
    "us": true,
    "match": {
-    "score": 39,
+    "score": 43,
     "label": "Low",
     "reasons": [
+     "AI/ML/Data category +4",
      "title: machine learning"
     ]
    },
@@ -48707,6 +50750,9 @@
    "posted": 1791269207,
    "source": "vanshb03",
    "category": "",
+   "also_on": [
+    "vanshb03"
+   ],
    "first_seen": 1794383240,
    "us": true,
    "match": {
@@ -51975,30 +54021,6 @@
    "has_description": false
   },
   {
-   "id": "d3d6314d1460",
-   "company": "CACI",
-   "title": "Software Development/Engineer Intern",
-   "url": "https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_332894-1",
-   "locations": [
-    "Remote in USA"
-   ],
-   "posted": 1790812800,
-   "source": "SimplifyJobs",
-   "category": "Software",
-   "first_seen": 1790926137,
-   "us": true,
-   "match": {
-    "score": 49,
-    "label": "Low",
-    "reasons": [
-     "Software category +10",
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "59c970a73be7",
    "company": "General Motors",
    "title": "AI/ML Engineer Intern - Autonomous Vehicle: Simulation",
@@ -54347,29 +56369,6 @@
    "has_description": false
   },
   {
-   "id": "2eb421fbcb80",
-   "company": "Greenheck Group",
-   "title": "Application Developer Co-op",
-   "url": "https://greenheckgroup.wd5.myworkdayjobs.com/external/job/Schofield-WI/Application-Developer-Co-op_JR104721",
-   "locations": [
-    "Schofield, WI"
-   ],
-   "posted": 1790294400,
-   "source": "SimplifyJobs",
-   "category": "Software",
-   "first_seen": 1790926137,
-   "us": true,
-   "match": {
-    "score": 45,
-    "label": "Low",
-    "reasons": [
-     "Software category +10"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "d0c0dc49d5a1",
    "company": "Motorola",
    "title": "Software Engineer Intern - Summer 2027",
@@ -55535,6 +57534,7 @@
    "source": "SimplifyJobs",
    "category": "Software",
    "also_on": [
+    "vanshb03",
     "vanshb03"
    ],
    "first_seen": 1792778033,
@@ -55585,6 +57585,7 @@
    "source": "SimplifyJobs",
    "category": "Software",
    "also_on": [
+    "vanshb03",
     "vanshb03"
    ],
    "first_seen": 1790926137,
@@ -55879,32 +57880,6 @@
    "source": "SimplifyJobs",
    "category": "Software",
    "first_seen": 1790926137,
-   "us": true,
-   "match": {
-    "score": 49,
-    "label": "Low",
-    "reasons": [
-     "Software category +10",
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "52bd59da5da2",
-   "company": "Tyler Technologies",
-   "title": "Software Development Intern - Summer 2027",
-   "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false",
-   "locations": [
-    "Yarmouth, ME",
-    "Orono, ME",
-    "Falmouth, ME"
-   ],
-   "posted": 1790029561,
-   "source": "SimplifyJobs",
-   "category": "Software",
-   "first_seen": 1791216490,
    "us": true,
    "match": {
     "score": 49,
@@ -56535,24 +58510,29 @@
    "has_description": false
   },
   {
-   "id": "785cd241acdc",
-   "company": "TRC Companies",
-   "title": "Software Engineer Intern",
-   "url": "https://careers.trccompanies.com/jobs/26840?icims=1",
+   "id": "c09bcf25511d",
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Mall",
+   "url": "https://lifeattiktok.com/search/7686283601340369205",
    "locations": [
-    "Calgary, AB, Canada"
+    "San Jose, CA"
    ],
-   "posted": 1789693685,
+   "posted": 1789694014,
    "source": "SimplifyJobs",
-   "category": "Software",
+   "category": "AI/ML/Data",
+   "also_on": [
+    "vanshb03",
+    "vanshb03",
+    "vanshb03"
+   ],
    "first_seen": 1790926137,
-   "us": false,
+   "us": true,
    "match": {
-    "score": 49,
+    "score": 43,
     "label": "Low",
     "reasons": [
-     "Software category +10",
-     "title: software"
+     "AI/ML/Data category +4",
+     "title: machine learning"
     ]
    },
    "flags": [],
@@ -57023,6 +59003,9 @@
    "posted": 1789678789,
    "source": "vanshb03",
    "category": "",
+   "also_on": [
+    "vanshb03"
+   ],
    "first_seen": 1794383240,
    "us": false,
    "match": {
@@ -57520,6 +59503,8 @@
    "source": "SimplifyJobs",
    "category": "Hardware",
    "also_on": [
+    "vanshb03",
+    "vanshb03",
     "vanshb03"
    ],
    "first_seen": 1792215539,
@@ -58156,6 +60141,8 @@
    "source": "vanshb03",
    "category": "",
    "also_on": [
+    "vanshb03",
+    "vanshb03",
     "vanshb03"
    ],
    "first_seen": 1794383240,
@@ -58206,6 +60193,8 @@
    "source": "SimplifyJobs",
    "category": "AI/ML/Data",
    "also_on": [
+    "vanshb03",
+    "vanshb03",
     "vanshb03"
    ],
    "first_seen": 1790926137,
@@ -58425,6 +60414,10 @@
    "posted": 1789491512,
    "source": "vanshb03",
    "category": "",
+   "also_on": [
+    "vanshb03",
+    "vanshb03"
+   ],
    "first_seen": 1794383240,
    "us": true,
    "match": {
@@ -59500,10 +61493,6 @@
    "source": "SimplifyJobs",
    "category": "AI/ML/Data",
    "also_on": [
-    "SimplifyJobs",
-    "SimplifyJobs",
-    "SimplifyJobs",
-    "SimplifyJobs",
     "SimplifyJobs",
     "SimplifyJobs",
     "SimplifyJobs",
@@ -60945,6 +62934,29 @@
    "has_description": false
   },
   {
+   "id": "34b587fcbbf6",
+   "company": "LabCorp",
+   "title": "Financial Analytics & Technology Intern - Financial Analytics Team",
+   "url": "https://labcorp.wd1.myworkdayjobs.com/external/job/Remote_United-States/Intern---Financial-Analytics---Technology_2630761",
+   "locations": [
+    "Remote in USA"
+   ],
+   "posted": 1789084800,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "a3baddbd0313",
    "company": "Baird",
    "title": "IT Data & Analytics Intern",
@@ -61107,80 +63119,6 @@
     "reasons": [
      "Software category +10",
      "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "887678996aeb",
-   "company": "National Information Solutions Cooperative",
-   "title": "Database Conversion Programming Intern",
-   "url": "https://job-boards.greenhouse.io/testnisc/jobs/8191898",
-   "locations": [
-    "Mandan, ND"
-   ],
-   "posted": 1789078596,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
-   "first_seen": 1790926137,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "AI/ML/Data category +4"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "0a35a3c46e43",
-   "company": "National Information Solutions Cooperative",
-   "title": "Database Conversion Programming Intern",
-   "url": "https://job-boards.greenhouse.io/nisc/jobs/8094408",
-   "locations": [
-    "Lake St Louis, MO",
-    "Mandan, ND"
-   ],
-   "posted": 1789078115,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
-   "also_on": [
-    "SimplifyJobs"
-   ],
-   "first_seen": 1790926137,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "AI/ML/Data category +4"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "ea3deaf28bdc",
-   "company": "Garmin",
-   "title": "Electrical Design Engineer Intern",
-   "url": "https://careers.garmin.com/jobs/19896?icims=1",
-   "locations": [
-    "Tulsa, OK"
-   ],
-   "posted": 1789077969,
-   "source": "SimplifyJobs",
-   "category": "Hardware",
-   "first_seen": 1790926137,
-   "us": true,
-   "match": {
-    "score": 61,
-    "label": "Medium",
-    "reasons": [
-     "Hardware category +18",
-     "title: electrical"
     ]
    },
    "flags": [],
@@ -61532,17 +63470,19 @@
    "has_description": false
   },
   {
-   "id": "79b41020a90a",
-   "company": "Bracco",
-   "title": "Software Engineer Intern/Co-op - R&D Sustaining",
-   "url": "https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Software-Engineering-Intern--Co-op--R-D-Sustaining-_JR100327",
+   "id": "b2f6d59a55b6",
+   "company": "Walmart",
+   "title": "Software Engineer 2 Intern",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern---Software-Engineer-II_R-2630029-1",
    "locations": [
-    "Eden Prairie, MN"
+    "Bentonville, AR",
+    "Bellevue, WA",
+    "Sunnyvale, CA"
    ],
    "posted": 1788998400,
    "source": "SimplifyJobs",
    "category": "Software",
-   "first_seen": 1794516810,
+   "first_seen": 1790926137,
    "us": true,
    "match": {
     "score": 49,
@@ -63498,29 +65438,6 @@
    "has_description": false
   },
   {
-   "id": "5eff2706da55",
-   "company": "Burlington Stores",
-   "title": "Sustainability Intern",
-   "url": "https://burlington.wd5.myworkdayjobs.com/BurlingtonCareers/job/00000---Burlington-Corporate-Office/Sustainability-Intern---Summer-2027_R104521",
-   "locations": [
-    "Burlington, VT"
-   ],
-   "posted": 1788825600,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
-   "first_seen": 1790926137,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "AI/ML/Data category +4"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "c8669e6b1e65",
    "company": "RTX",
    "title": "Software Engineer Co-op",
@@ -64864,6 +66781,29 @@
    "has_description": false
   },
   {
+   "id": "26900a1baa29",
+   "company": "TikTok",
+   "title": "AI Governance Strategy Product Manager Intern - Platform Trust and Ecosystem",
+   "url": "https://lifeattiktok.com/search/7677493272788683013",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1788401639,
+   "source": "SimplifyJobs",
+   "category": "Product",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 25,
+    "label": "Low",
+    "reasons": [
+     "Product category -10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "7bb2608c3be6",
    "company": "Shure",
    "title": "Automated Test Engineer Intern - Hardware",
@@ -65496,6 +67436,29 @@
     "reasons": [
      "Software category +10",
      "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "316297f4660a",
+   "company": "TikTok",
+   "title": "Ecosystem Analyst Intern - TikTok LIVE",
+   "url": "https://lifeattiktok.com/search/7678985103851407669",
+   "locations": [
+    "LA"
+   ],
+   "posted": 1788335017,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
     ]
    },
    "flags": [],
@@ -67296,6 +69259,59 @@
    "has_description": false
   },
   {
+   "id": "c9141f4e00f1",
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern - E-Commerce Knowledge Graph",
+   "url": "https://lifeattiktok.com/search/7676652813409552645",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1788152841,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "91dfdae5fc13",
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern - E-Commerce Knowledge Graph",
+   "url": "https://lifeattiktok.com/search/7676650607912601861",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "posted": 1788152841,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "also_on": [
+    "SimplifyJobs",
+    "vanshb03",
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "2b8633d6eb7c",
    "company": "Medline",
    "title": "Product Management Intern - Summer 2027",
@@ -68281,22 +70297,26 @@
    "has_description": false
   },
   {
-   "id": "eb96e785facf",
+   "id": "0f1c65a63ab2",
    "company": "TikTok",
-   "title": "AI Infrastructure Engineer Intern, Recommendation & LLM",
-   "url": "https://go.vansh.nyc/Ox",
+   "title": "AI Infrastructure Engineer Intern - Recommendation & LLM",
+   "url": "https://lifeattiktok.com/search/7672671220798818613",
    "locations": [
     "San Jose, CA"
    ],
    "posted": 1787704451,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1796419816,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
    "us": true,
    "match": {
-    "score": 43,
+    "score": 47,
     "label": "Low",
     "reasons": [
+     "AI/ML/Data category +4",
      "title: llm",
      "title: infrastructure"
     ]
@@ -68868,6 +70888,121 @@
    "has_description": false
   },
   {
+   "id": "a56e0f53b37d",
+   "company": "TikTok",
+   "title": "Product Manager Intern - Pgc",
+   "url": "https://lifeattiktok.com/search/7673365416605010229",
+   "locations": [
+    "LA"
+   ],
+   "posted": 1787614656,
+   "source": "SimplifyJobs",
+   "category": "Product",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 25,
+    "label": "Low",
+    "reasons": [
+     "Product category -10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "f4bcac307f9a",
+   "company": "TikTok",
+   "title": "Client Solutions Intern",
+   "url": "https://lifeattiktok.com/search/7677467052537776437",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1787614656,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1791119801,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "938b641efc35",
+   "company": "TikTok",
+   "title": "Product Manager Intern - Pgc",
+   "url": "https://lifeattiktok.com/search/7673365923163638069",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1787614656,
+   "source": "SimplifyJobs",
+   "category": "Product",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 25,
+    "label": "Low",
+    "reasons": [
+     "Product category -10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "4d1546f6d171",
+   "company": "TikTok",
+   "title": "Client Solutions Intern - Global Business Solutions",
+   "url": "https://lifeattiktok.com/search/7677467375487486213",
+   "locations": [
+    "LA"
+   ],
+   "posted": 1787614655,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1791119801,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "17ff61622148",
+   "company": "TikTok",
+   "title": "Client Solutions Intern - Global Business Solutions",
+   "url": "https://lifeattiktok.com/search/7677467375486765317",
+   "locations": [
+    "NYC"
+   ],
+   "posted": 1787614654,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1791119801,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "c5d1c2fa9d84",
    "company": "Westinghouse Electric Company",
    "title": "Computer Engineering / Software Engineering Intern",
@@ -69413,22 +71548,50 @@
    "has_description": false
   },
   {
-   "id": "d451b87fe142",
+   "id": "ddb50a4a3f8e",
    "company": "TikTok",
-   "title": "AI Product Manager Intern, Product Social",
-   "url": "https://go.vansh.nyc/Om",
+   "title": "AI Product Manager Intern - Product Social",
+   "url": "https://lifeattiktok.com/search/7675616554318596357",
    "locations": [
     "San Jose, CA"
    ],
    "posted": 1787361563,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1796372335,
+   "source": "SimplifyJobs",
+   "category": "Product",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
    "us": true,
    "match": {
-    "score": 35,
+    "score": 25,
     "label": "Low",
-    "reasons": []
+    "reasons": [
+     "Product category -10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "62a5a0d87898",
+   "company": "TikTok",
+   "title": "Product Manager Intern - Content and Service Ads",
+   "url": "https://lifeattiktok.com/search/7676283436713593093",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1787361562,
+   "source": "SimplifyJobs",
+   "category": "Product",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 25,
+    "label": "Low",
+    "reasons": [
+     "Product category -10"
+    ]
    },
    "flags": [],
    "has_description": false
@@ -69832,6 +71995,163 @@
    "has_description": false
   },
   {
+   "id": "c1c04b71aef4",
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern - E-Commerce Supply Chain & Logistics-LLM/Agent - PhD",
+   "url": "https://lifeattiktok.com/search/7675845333947812149",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "posted": 1787217444,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 21,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning",
+     "title: llm",
+     "title: agent",
+     "title: phd -30"
+    ]
+   },
+   "flags": [
+    "grad-level"
+   ],
+   "has_description": false
+  },
+  {
+   "id": "ccc7071eee0e",
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern",
+   "url": "https://lifeattiktok.com/search/7675847556668295429",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "posted": 1787217439,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "26ed7fe4a86c",
+   "company": "TikTok",
+   "title": "Software Engineer Intern - Recommendation Infra - Performance Efficiency",
+   "url": "https://lifeattiktok.com/search/7675159726676101381",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1787190347,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "ae24ebe3fbaf",
+   "company": "TikTok",
+   "title": "Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure",
+   "url": "https://lifeattiktok.com/search/7672926068681951493",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "posted": 1787190347,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 53,
+    "label": "Medium",
+    "reasons": [
+     "Software category +10",
+     "title: software",
+     "title: infrastructure"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "2e2c7289adbf",
+   "company": "TikTok",
+   "title": "Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure",
+   "url": "https://lifeattiktok.com/search/7672930401597671733",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1787190347,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 53,
+    "label": "Medium",
+    "reasons": [
+     "Software category +10",
+     "title: software",
+     "title: infrastructure"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "3258306d1073",
+   "company": "TikTok",
+   "title": "Software Engineer Intern - TikTok Search Architecture",
+   "url": "https://lifeattiktok.com/search/7675517686256863541",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1787190346,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "9d13348e873b",
    "company": "Vanguard",
    "title": "Data Science Intern - Information Technology",
@@ -69849,6 +72169,30 @@
     "label": "Low",
     "reasons": [
      "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "1b095aae0953",
+   "company": "TikTok",
+   "title": "Machine Learning MLOps Intern - Global Site Reliability Engineering",
+   "url": "https://lifeattiktok.com/search/7670875283026053381",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1787172423,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1791119801,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning"
     ]
    },
    "flags": [],
@@ -70101,6 +72445,34 @@
      "AI/ML/Data category +4",
      "title: robotics",
      "title: autonomous"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "491ab58fe659",
+   "company": "TikTok",
+   "title": "Software Engineer Intern - TikTok Search Data Infra",
+   "url": "https://lifeattiktok.com/search/7675128776856029445",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1787044952,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "also_on": [
+    "vanshb03",
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
     ]
    },
    "flags": [],
@@ -70382,6 +72754,56 @@
    "flags": [
     "grad-level"
    ],
+   "has_description": false
+  },
+  {
+   "id": "68276824667d",
+   "company": "TikTok",
+   "title": "Data Analyst Intern - LIVE",
+   "url": "https://lifeattiktok.com/search/7674944387893791029",
+   "locations": [
+    "London, UK"
+   ],
+   "posted": 1786972918,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": false,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "b544180d945e",
+   "company": "TikTok",
+   "title": "Data Engineer Intern - Data Platform Global Live",
+   "url": "https://lifeattiktok.com/search/7674032146438162693",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1786972909,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "also_on": [
+    "vanshb03",
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
    "has_description": false
   },
   {
@@ -71068,6 +73490,75 @@
    "has_description": false
   },
   {
+   "id": "64dc23ce1742",
+   "company": "TikTok",
+   "title": "Product Solutions and Operations Intern - Commerce Ads",
+   "url": "https://lifeattiktok.com/search/7673340525029673221",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1786698613,
+   "source": "SimplifyJobs",
+   "category": "Product",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 25,
+    "label": "Low",
+    "reasons": [
+     "Product category -10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "02a72a9a41ab",
+   "company": "TikTok",
+   "title": "Product Manager Intern - Content and Services",
+   "url": "https://lifeattiktok.com/search/7673337777708550405",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1786698608,
+   "source": "SimplifyJobs",
+   "category": "Product",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 25,
+    "label": "Low",
+    "reasons": [
+     "Product category -10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "6d2b40b2164e",
+   "company": "TikTok",
+   "title": "Product Manager Intern - Scaled Growth",
+   "url": "https://lifeattiktok.com/search/7673559305519794437",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1786698606,
+   "source": "SimplifyJobs",
+   "category": "Product",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 25,
+    "label": "Low",
+    "reasons": [
+     "Product category -10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "8b7bbb499fb0",
    "company": "Vertiv",
    "title": "Sales Data Analytics Intern - Summer 2027",
@@ -71189,6 +73680,29 @@
    "has_description": false
   },
   {
+   "id": "99a35e6d58cd",
+   "company": "TikTok",
+   "title": "Data Science Intern - Advertisement Team",
+   "url": "https://lifeattiktok.com/search/7673226686054107445",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1786612217,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "cc678cc391d6",
    "company": "Specter Aerospace",
    "title": "Full Stack Developer Co-op",
@@ -71234,6 +73748,29 @@
     "label": "Low",
     "reasons": [
      "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "1859a54492ff",
+   "company": "TikTok",
+   "title": "Product Operations Intern - TikTok Shop Apps and API",
+   "url": "https://lifeattiktok.com/search/7669705525866383621",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "posted": 1786583342,
+   "source": "SimplifyJobs",
+   "category": "Product",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 25,
+    "label": "Low",
+    "reasons": [
+     "Product category -10"
     ]
    },
    "flags": [],
@@ -71363,6 +73900,175 @@
    "has_description": false
   },
   {
+   "id": "1d5c27f920f7",
+   "company": "TikTok",
+   "title": "Product Manager Intern - Signal and Identity Product",
+   "url": "https://lifeattiktok.com/search/7672554809555192117",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1786545309,
+   "source": "SimplifyJobs",
+   "category": "Product",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 25,
+    "label": "Low",
+    "reasons": [
+     "Product category -10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "5e1b0341423d",
+   "company": "TikTok",
+   "title": "Product Manager Intern - Commerce Ads",
+   "url": "https://lifeattiktok.com/search/7672557943224961333",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1786545123,
+   "source": "SimplifyJobs",
+   "category": "Product",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 25,
+    "label": "Low",
+    "reasons": [
+     "Product category -10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "ad8b0625ac6d",
+   "company": "TikTok",
+   "title": "Product Manager Intern - Ads Interface and Platform",
+   "url": "https://lifeattiktok.com/search/7672562486917286149",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1786545122,
+   "source": "SimplifyJobs",
+   "category": "Product",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 25,
+    "label": "Low",
+    "reasons": [
+     "Product category -10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "7224e1682e31",
+   "company": "TikTok",
+   "title": "Product Manager Intern - Ads Interface and Platform",
+   "url": "https://lifeattiktok.com/search/7672569081632229685",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "posted": 1786545122,
+   "source": "SimplifyJobs",
+   "category": "Product",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 25,
+    "label": "Low",
+    "reasons": [
+     "Product category -10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "6b96413c2cb1",
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Foundation",
+   "url": "https://lifeattiktok.com/search/7672883129493948677",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1786545121,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "294e87956c86",
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Foundation",
+   "url": "https://lifeattiktok.com/search/7672881840860940597",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "posted": 1786545121,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "382eab6767ad",
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Mall",
+   "url": "https://lifeattiktok.com/search/7672920375646488885",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "posted": 1786545120,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "also_on": [
+    "SimplifyJobs",
+    "vanshb03",
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "ca31c77370fa",
    "company": "ByteDance",
    "title": "Agent Evaluation & Evolution Machine Learning Engineer Intern - Applied Machine Learning Ark",
@@ -71412,6 +74118,29 @@
    "has_description": false
   },
   {
+   "id": "7fa08c2e6f10",
+   "company": "TikTok",
+   "title": "AI Safety Evaluation & Governance Product Manager Intern - Multiple Teams",
+   "url": "https://lifeattiktok.com/search/7670529537944766773",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1786439657,
+   "source": "SimplifyJobs",
+   "category": "Product",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 25,
+    "label": "Low",
+    "reasons": [
+     "Product category -10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "8b07f4651913",
    "company": "DV Trading",
    "title": "Software Engineer Intern",
@@ -71454,6 +74183,29 @@
     "reasons": [
      "Software category +10",
      "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "66543cad950f",
+   "company": "Citadel",
+   "title": "Sector Data Scientist Intern",
+   "url": "https://www.citadel.com/careers/details/sector-data-scientist-2027-intern-us/",
+   "locations": [
+    "NYC"
+   ],
+   "posted": 1786401263,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1792735490,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
     ]
    },
    "flags": [],
@@ -71563,6 +74315,56 @@
    "flags": [
     "grad-level"
    ],
+   "has_description": false
+  },
+  {
+   "id": "bde470484d41",
+   "company": "TikTok",
+   "title": "Software Engineer Intern - Global E-commerce-Search",
+   "url": "https://lifeattiktok.com/search/7670839727059339525",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "posted": 1786371587,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "4e83bfcf5fe6",
+   "company": "TikTok",
+   "title": "Data Engineer Intern - Monetization Data",
+   "url": "https://lifeattiktok.com/search/7671232204182276405",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1786371585,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
    "has_description": false
   },
   {
@@ -71879,6 +74681,102 @@
    "has_description": false
   },
   {
+   "id": "1b0a00a8c0f7",
+   "company": "TikTok",
+   "title": "Frontend Engineer Intern - Ads Interface",
+   "url": "https://lifeattiktok.com/search/7671211313289398581",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1786141165,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 45,
+    "label": "Low",
+    "reasons": [
+     "Software category +10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "3b444de8cfc9",
+   "company": "TikTok",
+   "title": "AI Agent Product Manager Intern - Product Infrastructure-Customer Service Platform",
+   "url": "https://lifeattiktok.com/search/7670010726514493749",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1786141165,
+   "source": "SimplifyJobs",
+   "category": "Product",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 33,
+    "label": "Low",
+    "reasons": [
+     "Product category -10",
+     "title: agent",
+     "title: infrastructure"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "11b7e772d66c",
+   "company": "TikTok",
+   "title": "AI/ML Infrastructure Engineer Intern - Data-Arch-Tiktok Live",
+   "url": "https://lifeattiktok.com/search/7670876223732762933",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1786112667,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: infrastructure"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "518ecb93b1e0",
+   "company": "TikTok",
+   "title": "Fullstack Software Engineer Intern - Global E-Commerce - 2027 Summer",
+   "url": "https://lifeattiktok.com/search/7670738362521520437",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1786065501,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "390be933717f",
    "company": "ByteDance",
    "title": "Machine Learning Research Scientist Intern - Seed AI for Science - Atomistic AI",
@@ -71947,6 +74845,127 @@
      "Software category +10",
      "title: software",
      "title: network"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "df93fd591202",
+   "company": "TikTok",
+   "title": "Product Operations Intern - TikTok Shop Apps and API - MBA",
+   "url": "https://lifeattiktok.com/search/7668820702623467781",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "posted": 1785981295,
+   "source": "SimplifyJobs",
+   "category": "Product",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 0,
+    "label": "Low",
+    "reasons": [
+     "Product category -10",
+     "title: mba -30"
+    ]
+   },
+   "flags": [
+    "grad-level"
+   ],
+   "has_description": false
+  },
+  {
+   "id": "4292e9eb563b",
+   "company": "TikTok",
+   "title": "Software Engineer Intern - Foundation Platform",
+   "url": "https://lifeattiktok.com/search/7670281449668905269",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785981287,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "33753ffe4f0f",
+   "company": "TikTok",
+   "title": "LLM Post-training Engineer Intern - Research & Product",
+   "url": "https://lifeattiktok.com/search/7670285031018432773",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785979104,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: llm"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "674335e7f8ed",
+   "company": "TikTok",
+   "title": "Software Engineer Intern - Media Engine",
+   "url": "https://lifeattiktok.com/search/7670295535077427509",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785979104,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "e1b6c75aee79",
+   "company": "TikTok",
+   "title": "Strategy Product Manager Intern - Platform Responsibility",
+   "url": "https://lifeattiktok.com/search/7670420287191517493",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785979103,
+   "source": "SimplifyJobs",
+   "category": "Product",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 25,
+    "label": "Low",
+    "reasons": [
+     "Product category -10"
     ]
    },
    "flags": [],
@@ -72099,6 +75118,103 @@
    "has_description": false
   },
   {
+   "id": "63bd8517a151",
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern - Search",
+   "url": "https://lifeattiktok.com/search/7668396597746862341",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "posted": 1785921479,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "7ee00a88a322",
+   "company": "TikTok",
+   "title": "Data Scientist Intern - VOD Data",
+   "url": "https://lifeattiktok.com/search/7670287013157095733",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785921474,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "42b12ee2ffe1",
+   "company": "TikTok",
+   "title": "Backend Software Engineer Intern - Creation Platform",
+   "url": "https://lifeattiktok.com/search/7670289874020993285",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785921473,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "e73a9fe85565",
+   "company": "TikTok",
+   "title": "Data Engineer Intern - Ads Targeting",
+   "url": "https://lifeattiktok.com/search/7668533140146817333",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785921432,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "0db1506ad0e0",
    "company": "Boeing",
    "title": "Data Analytics Intern",
@@ -72145,6 +75261,52 @@
     "score": 35,
     "label": "Low",
     "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "d9855bde4785",
+   "company": "TikTok",
+   "title": "Data Science Intern - TikTok Product",
+   "url": "https://lifeattiktok.com/search/7669683639101884725",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785893052,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "3718b980bb5d",
+   "company": "TikTok",
+   "title": "Product Operations Intern - Apps and API",
+   "url": "https://lifeattiktok.com/search/7669927344569764101",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "posted": 1785893043,
+   "source": "SimplifyJobs",
+   "category": "Product",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 25,
+    "label": "Low",
+    "reasons": [
+     "Product category -10"
+    ]
    },
    "flags": [],
    "has_description": false
@@ -72231,127 +75393,6 @@
    "source": "vanshb03",
    "category": "",
    "first_seen": 1792931805,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "f3a4f3cfe476",
-   "company": "TikTok",
-   "title": "Frontend Software Engineer Intern, Ads Measurement Signal and Privacy",
-   "url": "https://go.vansh.nyc/6t",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1785853360,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1796372335,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "290d53e0b26c",
-   "company": "TikTok",
-   "title": "Software Engineer Intern, Ads Measurement Signal and Privacy",
-   "url": "https://go.vansh.nyc/6r",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1785853342,
-   "source": "vanshb03",
-   "category": "",
-   "also_on": [
-    "vanshb03"
-   ],
-   "first_seen": 1796372335,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "bebc4f4176b5",
-   "company": "TikTok",
-   "title": "Software Engineer Intern, Creative Intelligence and Brand Innovation",
-   "url": "https://go.vansh.nyc/6q",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1785853338,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1796372335,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "8088cc76ffe8",
-   "company": "TikTok",
-   "title": "Software Engineer Intern, Business Integrity",
-   "url": "https://go.vansh.nyc/6p",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1785853334,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1796372335,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "3c0644322f0e",
-   "company": "TikTok",
-   "title": "Software Engineer Intern, Agentic Creation-Effect Platform",
-   "url": "https://go.vansh.nyc/6o",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1785853325,
-   "source": "vanshb03",
-   "category": "",
-   "also_on": [
-    "vanshb03"
-   ],
-   "first_seen": 1796372335,
    "us": true,
    "match": {
     "score": 39,
@@ -72557,32 +75598,6 @@
    "has_description": false
   },
   {
-   "id": "64e3cdfc9d2d",
-   "company": "TikTok",
-   "title": "Software Engineer Intern, Trust and Safety-Engineering",
-   "url": "https://go.vansh.nyc/6c",
-   "locations": [
-    "Seattle, WA"
-   ],
-   "posted": 1785853275,
-   "source": "vanshb03",
-   "category": "",
-   "also_on": [
-    "vanshb03"
-   ],
-   "first_seen": 1795561438,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "505035eeb5de",
    "company": "TikTok",
    "title": "Software Engineer Intern, Trust and Safety-Engineering",
@@ -72597,29 +75612,6 @@
     "vanshb03"
    ],
    "first_seen": 1792931805,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "4cb74bfdbaa8",
-   "company": "TikTok",
-   "title": "Software Engineer Intern, Global CRM",
-   "url": "https://go.vansh.nyc/6a",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1785853269,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1796372335,
    "us": true,
    "match": {
     "score": 39,
@@ -72655,168 +75647,6 @@
    "has_description": false
   },
   {
-   "id": "4ce5ab421957",
-   "company": "TikTok",
-   "title": "Software Engineer Intern, Ads Interface",
-   "url": "https://go.vansh.nyc/68",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1785853263,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1796419816,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "83113e9ca5fc",
-   "company": "TikTok",
-   "title": "Backend Software Engineer Intern, Global E-Commerce",
-   "url": "https://go.vansh.nyc/67",
-   "locations": [
-    "Seattle, WA"
-   ],
-   "posted": 1785853260,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1796372335,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "83e378a83138",
-   "company": "TikTok",
-   "title": "Backend Software Engineer Intern, Global E-Commerce",
-   "url": "https://go.vansh.nyc/66",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1785853255,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1796372335,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "b965adb1372f",
-   "company": "TikTok",
-   "title": "Software Engineer Intern",
-   "url": "https://go.vansh.nyc/65",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1785853233,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1796419816,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "45e6e5c9684a",
-   "company": "TikTok",
-   "title": "Backend Software Engineer Intern, Product Infrastructure",
-   "url": "https://go.vansh.nyc/64",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1785853231,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1796372335,
-   "us": true,
-   "match": {
-    "score": 43,
-    "label": "Low",
-    "reasons": [
-     "title: software",
-     "title: infrastructure"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "5561d9ff1a93",
-   "company": "TikTok",
-   "title": "Software Engineer Intern, Transaction Platform",
-   "url": "https://go.vansh.nyc/63",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1785853226,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1796372335,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "9ec8aea04f40",
-   "company": "TikTok",
-   "title": "Software Engineer Intern, Intelligent Creation-Camera",
-   "url": "https://go.vansh.nyc/62",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1785853224,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1796372335,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "fe3ccc8af492",
    "company": "TikTok",
    "title": "Software Engineer Intern, AI Agent & Global Revenue Platform",
@@ -72836,27 +75666,6 @@
      "title: software",
      "title: agent"
     ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "4163b4248449",
-   "company": "TikTok",
-   "title": "Frontend Engineer Intern, Global CRM",
-   "url": "https://go.vansh.nyc/60",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1785853220,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1796372335,
-   "us": true,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
    },
    "flags": [],
    "has_description": false
@@ -73046,6 +75855,363 @@
    "has_description": false
   },
   {
+   "id": "f319e02b096b",
+   "company": "TikTok",
+   "title": "Recommendation Product Manager Intern - Content Ecosystem",
+   "url": "https://lifeattiktok.com/search/7667874197682899205",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785835212,
+   "source": "SimplifyJobs",
+   "category": "Product",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 25,
+    "label": "Low",
+    "reasons": [
+     "Product category -10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "4ce79652e822",
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern - Commerce Ads - Summer 2027",
+   "url": "https://lifeattiktok.com/search/7669711968043092229",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785835212,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "fc6033f048dd",
+   "company": "TikTok",
+   "title": "Backend Software Engineer Intern - LIVE Foundation Governance Engineering",
+   "url": "https://lifeattiktok.com/search/7667935150530840837",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785835212,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "fc5f8acb1e13",
+   "company": "TikTok",
+   "title": "Frontend Engineer Intern - Global CRM",
+   "url": "https://lifeattiktok.com/search/7669711026846058757",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785835212,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 45,
+    "label": "Low",
+    "reasons": [
+     "Software category +10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "e63a26a1f047",
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern - Lead Ads",
+   "url": "https://lifeattiktok.com/search/7669707492914727221",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785835211,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "62c539c5a345",
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern - Data Search Recommendation Global E-Commerce",
+   "url": "https://lifeattiktok.com/search/7668383643375257909",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "posted": 1785835211,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "69fd2ad31c17",
+   "company": "TikTok",
+   "title": "Data Science Intern - TikTok Live",
+   "url": "https://lifeattiktok.com/search/7669700822370945333",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785835211,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "b84e5aadbbd0",
+   "company": "TikTok",
+   "title": "Data Science Intern - Integrity and Safety",
+   "url": "https://lifeattiktok.com/search/7669682935444900149",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785835210,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "a621125f9214",
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern - Brand Ads",
+   "url": "https://lifeattiktok.com/search/7668654528822954245",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785835209,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "9768b9834344",
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern - App Ads and Gaming",
+   "url": "https://lifeattiktok.com/search/7669709472078170373",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785835208,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "f559fe6f9e85",
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern - Search Ads",
+   "url": "https://lifeattiktok.com/search/7669698648817305909",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785835207,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "6a9c7edb59ce",
+   "company": "TikTok",
+   "title": "Software Engineer Intern - Intelligent Creation-Camera",
+   "url": "https://lifeattiktok.com/search/7668862422178318597",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785835207,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "2ada820944ed",
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern - Performance Monetization",
+   "url": "https://lifeattiktok.com/search/7669693163422845237",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785835206,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "also_on": [
+    "SimplifyJobs",
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "4cae4f438077",
+   "company": "TikTok",
+   "title": "Software Engineer Intern - Transaction Platform",
+   "url": "https://lifeattiktok.com/search/7669943120351906053",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785835206,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "b663a5ae562d",
    "company": "ByteDance",
    "title": "Research Intern - AI Compute Efficiency & Scheduling",
@@ -73110,6 +76276,242 @@
     "label": "Low",
     "reasons": [
      "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "e6226138b6d1",
+   "company": "TikTok",
+   "title": "Backend Software Engineer Intern - Product Infrastructure",
+   "url": "https://lifeattiktok.com/search/7667935633764370741",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785824431,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 53,
+    "label": "Medium",
+    "reasons": [
+     "Software category +10",
+     "title: software",
+     "title: infrastructure"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "62234500d157",
+   "company": "TikTok",
+   "title": "Software Engineer Intern - Effects Performance",
+   "url": "https://lifeattiktok.com/search/7668725183121000757",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785824419,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "a259490ef288",
+   "company": "TikTok",
+   "title": "Backend Software Engineer Intern - Global E-Commerce",
+   "url": "https://lifeattiktok.com/search/7668834837268138293",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785824416,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "a94646a086bd",
+   "company": "TikTok",
+   "title": "Backend Software Engineer Intern - Global E-Commerce",
+   "url": "https://lifeattiktok.com/search/7668834837268416821",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "posted": 1785824415,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "bfdfc4567289",
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern - Ads Signal & Measurement",
+   "url": "https://lifeattiktok.com/search/7669700361976809733",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785824410,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "510af3c95a22",
+   "company": "TikTok",
+   "title": "Machine Learning Infrastructure Engineer Intern - Ads Infrastructure",
+   "url": "https://lifeattiktok.com/search/7668881813744191749",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785824409,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 47,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning",
+     "title: infrastructure"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "b05296e1870b",
+   "company": "TikTok",
+   "title": "Software Engineer Intern - Ads Interface",
+   "url": "https://lifeattiktok.com/search/7669705785962727733",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785824408,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "f464ff3d7014",
+   "company": "TikTok",
+   "title": "Software Engineer Intern - Global CRM",
+   "url": "https://lifeattiktok.com/search/7669711844487399685",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785824407,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "dc0cccac4a75",
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern - Commercial AI-CRM and Transaction",
+   "url": "https://lifeattiktok.com/search/7669702702763018501",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785824407,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning"
     ]
    },
    "flags": [],
@@ -73367,6 +76769,59 @@
    "has_description": true
   },
   {
+   "id": "847fa9772a71",
+   "company": "TikTok",
+   "title": "Research Engineer Intern - Monetization Technology - Business Integrity",
+   "url": "https://lifeattiktok.com/search/7668202602270951733",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785766814,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "38ca2a0186e6",
+   "company": "TikTok",
+   "title": "Research Scientist Intern - Monetization Technology - Business Integrity",
+   "url": "https://lifeattiktok.com/search/7668204438271969589",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785766812,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "also_on": [
+    "SimplifyJobs",
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "64e9c27d820d",
    "company": "ByteDance",
    "title": "AI Perception Intern - Pico",
@@ -73554,6 +77009,771 @@
     "label": "Low",
     "reasons": [
      "Quant category -6"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "d42ff03a568c",
+   "company": "TikTok",
+   "title": "Research Scientist Intern - Trust and Safety",
+   "url": "https://lifeattiktok.com/search/7662672903447988485",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "posted": 1785737711,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "c74dc3baf751",
+   "company": "TikTok",
+   "title": "Research Scientist Intern - Foundations & Intelligence Service",
+   "url": "https://lifeattiktok.com/search/7662677746436524293",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785737711,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "ab7248b531c3",
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern - Recommendation",
+   "url": "https://lifeattiktok.com/search/7662653087863081221",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785737711,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "dccdf7fc1369",
+   "company": "TikTok",
+   "title": "Machine Learning Scientist Intern - Recommendation",
+   "url": "https://lifeattiktok.com/search/7662657855099357493",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785737711,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "db23cf3356ee",
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern - Data Search Search Quality",
+   "url": "https://lifeattiktok.com/search/7665475888805611781",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785737711,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "55bf0b3b47b0",
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern - Trust and Safety",
+   "url": "https://lifeattiktok.com/search/7662672554084059445",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785737711,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "1f1a869b0861",
+   "company": "TikTok",
+   "title": "Software Engineer Intern - Trust and Safety Engineering",
+   "url": "https://lifeattiktok.com/search/7662684280234232117",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "posted": 1785737710,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "also_on": [
+    "vanshb03",
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "7fe75ba26f9a",
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern - Search Quality",
+   "url": "https://lifeattiktok.com/search/7665475460339665157",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785737710,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "bf26f81db704",
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern - Basic Ranking",
+   "url": "https://lifeattiktok.com/search/7667339583362025781",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785737709,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "3e06f3fef435",
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern - Data Search - Visual Search",
+   "url": "https://lifeattiktok.com/search/7667349591727278341",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785737708,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "1b1bafeb5e0e",
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern",
+   "url": "https://lifeattiktok.com/search/7667338938890930437",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785737707,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "also_on": [
+    "SimplifyJobs",
+    "SimplifyJobs",
+    "SimplifyJobs",
+    "SimplifyJobs",
+    "SimplifyJobs",
+    "SimplifyJobs",
+    "SimplifyJobs",
+    "SimplifyJobs"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "c268504a5d1f",
+   "company": "TikTok",
+   "title": "Backend Software Engineer Intern - Innovative Growth",
+   "url": "https://lifeattiktok.com/search/7667934860750063925",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785737705,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "ad8408e1595e",
+   "company": "TikTok",
+   "title": "Backend Software Engineer Intern - Digital Content Center",
+   "url": "https://lifeattiktok.com/search/7667934302872537397",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785737704,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "9d4e7b93c535",
+   "company": "TikTok",
+   "title": "Software Engineer Intern - Social Friending",
+   "url": "https://lifeattiktok.com/search/7667935399050692917",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785737704,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "e9241eb25539",
+   "company": "TikTok",
+   "title": "Machine Learning Scientist Intern - Content Ecology - LLM Application",
+   "url": "https://lifeattiktok.com/search/7667933770625599749",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785737703,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 47,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning",
+     "title: llm"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "9ad85ad90f5d",
+   "company": "TikTok",
+   "title": "Backend Software Engineer Intern",
+   "url": "https://lifeattiktok.com/search/7667934635573692725",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785737703,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "also_on": [
+    "SimplifyJobs",
+    "SimplifyJobs"
+   ],
+   "first_seen": 1794342547,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "9594f9990cfd",
+   "company": "TikTok",
+   "title": "Machine Learning Scientist Intern",
+   "url": "https://lifeattiktok.com/search/7667934169444485429",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785737703,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "f75054df0e29",
+   "company": "TikTok",
+   "title": "Frontend Engineer Intern - Open Platform",
+   "url": "https://lifeattiktok.com/search/7667935739300792629",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785737703,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 45,
+    "label": "Low",
+    "reasons": [
+     "Software category +10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "20226006c985",
+   "company": "TikTok",
+   "title": "Research Engineer Intern - Agentic Systems & AI Infrastructure - Generalized Architecture",
+   "url": "https://lifeattiktok.com/search/7667934792727906565",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "posted": 1785737703,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: infrastructure"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "d27c89f0a663",
+   "company": "TikTok",
+   "title": "Research Scientist Intern - Neural Graphics and World Models",
+   "url": "https://lifeattiktok.com/search/7667935738840090933",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785737702,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "3025b34097a7",
+   "company": "TikTok",
+   "title": "Software Engineer Intern - Data Architecture - E-commerce",
+   "url": "https://lifeattiktok.com/search/7668582146236631349",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "posted": 1785737701,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "eba599863c48",
+   "company": "TikTok",
+   "title": "Software Engineer Intern - Agentic Creation-Effect Platform",
+   "url": "https://lifeattiktok.com/search/7668445566565321013",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785737701,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "also_on": [
+    "vanshb03",
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "72c4e31d1366",
+   "company": "TikTok",
+   "title": "Software Engineer Intern - Business Integrity",
+   "url": "https://lifeattiktok.com/search/7668584916620527925",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785737701,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "8dabd3d64803",
+   "company": "TikTok",
+   "title": "Software Engineer Intern - Creative Intelligence and Brand Innovation",
+   "url": "https://lifeattiktok.com/search/7668642761473902901",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785737700,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "1e70cfcf33c5",
+   "company": "TikTok",
+   "title": "Software Engineer Intern - Ads Measurement Signal and Privacy",
+   "url": "https://lifeattiktok.com/search/7668582031916435717",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785737700,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "also_on": [
+    "vanshb03",
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "64d681e19149",
+   "company": "TikTok",
+   "title": "Software Engineer Intern",
+   "url": "https://lifeattiktok.com/search/7668582086899763461",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "posted": 1785737700,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "1eacba2f0ffa",
+   "company": "TikTok",
+   "title": "Frontend Software Engineer Intern - Ads Measurement Signal and Privacy",
+   "url": "https://lifeattiktok.com/search/7668584161852229893",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785737700,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "4ec936ce730e",
+   "company": "TikTok",
+   "title": "Software Engineer Intern",
+   "url": "https://lifeattiktok.com/search/7668581636242016565",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785737699,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "also_on": [
+    "SimplifyJobs",
+    "SimplifyJobs",
+    "SimplifyJobs",
+    "SimplifyJobs",
+    "SimplifyJobs",
+    "SimplifyJobs",
+    "vanshb03"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "65cfedbe707e",
+   "company": "TikTok",
+   "title": "Generative AI Researcher Intern - Intelligent Creation-Vision and Graphics",
+   "url": "https://lifeattiktok.com/search/7668183035989281029",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785737684,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "8ca7c2afef6d",
+   "company": "TikTok",
+   "title": "Research Scientist Intern - Recommendation",
+   "url": "https://lifeattiktok.com/search/7662661203281447221",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1785737678,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
     ]
    },
    "flags": [],
@@ -75363,8 +79583,6 @@
     "SimplifyJobs",
     "SimplifyJobs",
     "SimplifyJobs",
-    "SimplifyJobs",
-    "SimplifyJobs",
     "SimplifyJobs"
    ],
    "first_seen": 1790926137,
@@ -75804,6 +80022,29 @@
     "reasons": [
      "Software category +10",
      "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "ad300946cb37",
+   "company": "TikTok",
+   "title": "Applied Scientist Intern - Multiple Teams",
+   "url": "https://lifeattiktok.com/search/7633668456744503557",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "posted": 1781503957,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
     ]
    },
    "flags": [],
@@ -76367,6 +80608,53 @@
    "has_description": false
   },
   {
+   "id": "ad11db249bc3",
+   "company": "TikTok",
+   "title": "Research Scientist Intern - Nextgen LLM",
+   "url": "https://lifeattiktok.com/search/7633668061979543813",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1777425028,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: llm"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "bc331edcd219",
+   "company": "TikTok",
+   "title": "Applied Scientist Intern - Multiple Teams",
+   "url": "https://lifeattiktok.com/search/7633670871815670069",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1777425028,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "520f11afa58f",
    "company": "H&CO",
    "title": "Software Development Intern",
@@ -76595,6 +80883,30 @@
     "score": 35,
     "label": "Low",
     "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "43eb461f33c1",
+   "company": "TikTok",
+   "title": "Research Scientist Intern - TikTok Search / Generative AI - LLM",
+   "url": "https://lifeattiktok.com/search/7629250876813642037",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1776406269,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: llm"
+    ]
    },
    "flags": [],
    "has_description": false
