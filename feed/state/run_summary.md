@@ -1,6 +1,10 @@
-# Internship feed run 2026-12-05 21:19 UTC
+# Internship feed run 2026-12-06 08:56 UTC
 
-## 3 new postings
+## 1 new postings
+
+| Match | Company | Role | Location |
+|---|---|---|---|
+| Medium (53) | Synopsys | [Technical Engineering Intern](https://synopsys.avature.net/careers/JobDetail/19923) | Sunnyvale, CA |
 
 ## Sources that failed
 
