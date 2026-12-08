@@ -1,5 +1,5 @@
 {
- "generated_at": 1796698883,
+ "generated_at": 1796758552,
  "term": "Summer 2027",
  "sources": [
   {
@@ -7,14 +7,14 @@
    "kind": "Community tracker (GitHub)",
    "url": "https://github.com/SimplifyJobs/Summer2027-Internships",
    "ok": true,
-   "count": 2333
+   "count": 2325
   },
   {
    "name": "vanshb03",
    "kind": "Community tracker (GitHub)",
    "url": "https://github.com/vanshb03/Summer2027-Internships",
    "ok": true,
-   "count": 2188
+   "count": 2185
   },
   {
    "name": "Greenhouse (SpaceX)",
@@ -41,8 +41,9 @@
    "name": "Workday (NVIDIA)",
    "kind": "Company board (Workday)",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Workday (RTX (Collins / Raytheon / Pratt))",
@@ -60,8 +61,153 @@
    "count": -1
   }
  ],
- "count": 3358,
+ "count": 3306,
  "postings": [
+  {
+   "id": "9debbd09176c",
+   "company": "Banner Engineering",
+   "title": "Electrical Engineer Intern",
+   "url": "https://recruiting.ultipro.com/ban1010/JobBoard/e9066a66-c3b9-e25c-d036-116705c05e46/OpportunityDetail?opportunityId=5f0a5a1f-1f1a-4477-be49-3b96520736f2",
+   "locations": [
+    "Plymouth, MN"
+   ],
+   "posted": 1796742677,
+   "source": "SimplifyJobs",
+   "category": "Hardware",
+   "first_seen": 1796758552,
+   "us": true,
+   "match": {
+    "score": 61,
+    "label": "Medium",
+    "reasons": [
+     "Hardware category +18",
+     "title: electrical"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "130fb0c8d784",
+   "company": "Kroll Bond Rating Agency",
+   "title": "Quantitative Modeling Intern",
+   "url": "https://job-boards.greenhouse.io/krollbondratingagency/jobs/8974231002",
+   "locations": [
+    "NYC"
+   ],
+   "posted": 1796742239,
+   "source": "SimplifyJobs",
+   "category": "Quant",
+   "first_seen": 1796758552,
+   "us": true,
+   "match": {
+    "score": 29,
+    "label": "Low",
+    "reasons": [
+     "Quant category -6"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "a82366b29e80",
+   "company": "National Life",
+   "title": "Data Science Intern - Summer 2027",
+   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009",
+   "locations": [
+    "Montpelier, VT",
+    "Addison, TX"
+   ],
+   "posted": 1796741818,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1796758552,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "47ad065dbfae",
+   "company": "Noblis",
+   "title": "Computer Hardware Integration Intern",
+   "url": "https://careers.noblis.org/jobs/29435?icims=1&lang=en-us",
+   "locations": [
+    "Virginia Beach, VA",
+    "San Diego, CA"
+   ],
+   "posted": 1796740140,
+   "source": "SimplifyJobs",
+   "category": "Hardware",
+   "first_seen": 1796758552,
+   "us": true,
+   "match": {
+    "score": 69,
+    "label": "Medium",
+    "reasons": [
+     "Hardware category +18",
+     "title: hardware",
+     "title: integration"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "7bce83cc3bd8",
+   "company": "Medpace",
+   "title": "Software Development Co-op",
+   "url": "https://careers.medpace.com/jobs/14082?icims=1&lang=en-us",
+   "locations": [
+    "Cincinnati, OH"
+   ],
+   "posted": 1796738580,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1796758552,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "95ddaf40fc0d",
+   "company": "Thorlabs",
+   "title": "Graduate Software Engineering Scholarship Programme Intern",
+   "url": "https://apply.workable.com/thorlabs/j/B8F04DB426/apply",
+   "locations": [
+    "Ely, UK"
+   ],
+   "posted": 1796722679,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1796758552,
+   "us": false,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
   {
    "id": "934bf920be28",
    "company": "Synopsys",
@@ -133,6 +279,78 @@
    "has_description": false
   },
   {
+   "id": "0d5ba8ebc796",
+   "company": "Arthur J. Gallagher & Co.",
+   "title": "Actuarial Intern",
+   "url": "https://jobs.ajg.com/jobs/72275?icims=1&lang=en-us",
+   "locations": [
+    "Leeds, UK"
+   ],
+   "posted": 1796688000,
+   "source": "SimplifyJobs",
+   "category": "Quant",
+   "first_seen": 1796758552,
+   "us": false,
+   "match": {
+    "score": 29,
+    "label": "Low",
+    "reasons": [
+     "Quant category -6"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "0db62a64b7af",
+   "company": "Marmon Holdings",
+   "title": "ERP Data Reporting Intern",
+   "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462-1",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "posted": 1796688000,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1796758552,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "fd93bf5760a0",
+   "company": "Marmon Holdings",
+   "title": "AI Development Intern - Data Services",
+   "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "posted": 1796688000,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1796758552,
+   "us": true,
+   "match": {
+    "score": 45,
+    "label": "Low",
+    "reasons": [
+     "Software category +10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "74c7da77da46",
    "company": "Nokia",
    "title": "Bell Labs Platform & ASIC Research Intern",
@@ -150,29 +368,6 @@
     "label": "Medium",
     "reasons": [
      "Hardware category +18"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "ac6e2ce2bcae",
-   "company": "Trace3",
-   "title": "Software Engineer Intern",
-   "url": "https://go.vansh.nyc/1Up",
-   "locations": [
-    "Colorado Springs, CO"
-   ],
-   "posted": 1796687211,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1796698883,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: software"
     ]
    },
    "flags": [],
@@ -260,6 +455,9 @@
    "posted": 1796684773,
    "source": "vanshb03",
    "category": "",
+   "also_on": [
+    "vanshb03"
+   ],
    "first_seen": 1796698883,
    "us": true,
    "match": {
@@ -352,6 +550,9 @@
    "posted": 1796679416,
    "source": "vanshb03",
    "category": "",
+   "also_on": [
+    "vanshb03"
+   ],
    "first_seen": 1796698883,
    "us": true,
    "match": {
@@ -528,33 +729,6 @@
    "has_description": false
   },
   {
-   "id": "f7ce56034fc9",
-   "company": "Smartsheet",
-   "title": "Software Engineering Intern - Subscriptions Team",
-   "url": "https://job-boards.greenhouse.io/smartsheetur/jobs/8457811",
-   "locations": [
-    "Bellevue, WA"
-   ],
-   "posted": 1796671671,
-   "source": "SimplifyJobs",
-   "category": "Software",
-   "also_on": [
-    "vanshb03"
-   ],
-   "first_seen": 1796698883,
-   "us": true,
-   "match": {
-    "score": 49,
-    "label": "Low",
-    "reasons": [
-     "Software category +10",
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "02d88c7b8b16",
    "company": "Smartsheet",
    "title": "Product Management Intern - AI Experiences Team",
@@ -589,6 +763,27 @@
    "source": "vanshb03",
    "category": "",
    "first_seen": 1796698883,
+   "us": true,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "3f3d7885f61e",
+   "company": "Takeda",
+   "title": "R&D Quality Data Science Intern",
+   "url": "https://go.vansh.nyc/1V2",
+   "locations": [
+    "Lexington, MA"
+   ],
+   "posted": 1796668770,
+   "source": "vanshb03",
+   "category": "",
+   "first_seen": 1796758552,
    "us": true,
    "match": {
     "score": 35,
@@ -960,6 +1155,7 @@
    "source": "SimplifyJobs",
    "category": "Software",
    "also_on": [
+    "vanshb03",
     "vanshb03"
    ],
    "first_seen": 1796698883,
@@ -1014,6 +1210,7 @@
    "category": "Hardware",
    "also_on": [
     "SimplifyJobs",
+    "vanshb03",
     "vanshb03"
    ],
    "first_seen": 1796698883,
@@ -1211,6 +1408,34 @@
     "label": "Low",
     "reasons": [
      "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "f7ce56034fc9",
+   "company": "Smartsheet",
+   "title": "Software Engineering Intern - Subscriptions Team",
+   "url": "https://job-boards.greenhouse.io/smartsheetur/jobs/8457811",
+   "locations": [
+    "Bellevue, WA"
+   ],
+   "posted": 1796601600,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "also_on": [
+    "vanshb03",
+    "vanshb03"
+   ],
+   "first_seen": 1796698883,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
     ]
    },
    "flags": [],
@@ -1420,6 +1645,9 @@
    "posted": 1796601600,
    "source": "SimplifyJobs",
    "category": "AI/ML/Data",
+   "also_on": [
+    "vanshb03"
+   ],
    "first_seen": 1796698883,
    "us": true,
    "match": {
@@ -1499,30 +1727,6 @@
     "label": "Low",
     "reasons": [
      "AI/ML/Data category +4"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "114e79448087",
-   "company": "Torch Technologies",
-   "title": "Electrical Engineer Intern",
-   "url": "https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Electrical-Engineering-Intern---Summer-2027---Returning-Interns-Only_R2254-1",
-   "locations": [
-    "Huntsville, AL"
-   ],
-   "posted": 1796601600,
-   "source": "SimplifyJobs",
-   "category": "Hardware",
-   "first_seen": 1796698883,
-   "us": true,
-   "match": {
-    "score": 61,
-    "label": "Medium",
-    "reasons": [
-     "Hardware category +18",
-     "title: electrical"
     ]
    },
    "flags": [],
@@ -1658,6 +1862,9 @@
    "posted": 1796601600,
    "source": "SimplifyJobs",
    "category": "AI/ML/Data",
+   "also_on": [
+    "vanshb03"
+   ],
    "first_seen": 1796698883,
    "us": true,
    "match": {
@@ -1852,6 +2059,9 @@
    "posted": 1796601600,
    "source": "vanshb03",
    "category": "",
+   "also_on": [
+    "vanshb03"
+   ],
    "first_seen": 1796698883,
    "us": true,
    "match": {
@@ -1875,6 +2085,9 @@
    "posted": 1796601600,
    "source": "vanshb03",
    "category": "",
+   "also_on": [
+    "vanshb03"
+   ],
    "first_seen": 1794428039,
    "us": true,
    "match": {
@@ -1883,6 +2096,32 @@
     "reasons": [
      "title: sales -30",
      "title: marketing -30"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "ac6e2ce2bcae",
+   "company": "Trace3",
+   "title": "Software Engineer Intern",
+   "url": "https://go.vansh.nyc/1Up",
+   "locations": [
+    "Colorado Springs, CO"
+   ],
+   "posted": 1796601600,
+   "source": "vanshb03",
+   "category": "",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1796698883,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "title: software"
     ]
    },
    "flags": [],
@@ -2047,6 +2286,27 @@
    "also_on": [
     "vanshb03"
    ],
+   "first_seen": 1794383240,
+   "us": true,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "afe6450e198b",
+   "company": "SemiAnalysis",
+   "title": "AI Tokenomics Intern",
+   "url": "https://go.vansh.nyc/1TB",
+   "locations": [
+    "San Francisco, CA"
+   ],
+   "posted": 1796515200,
+   "source": "vanshb03",
+   "category": "",
    "first_seen": 1794383240,
    "us": true,
    "match": {
@@ -2526,6 +2786,29 @@
    "has_description": false
   },
   {
+   "id": "abf056bcdc8a",
+   "company": "Nestle",
+   "title": "Ecommerce Intern",
+   "url": "https://jobdetails.nestle.com/job/New-York-2027-Nespresso-Ecommerce-Internship-NY-10001/1463616833/?ats=successfactors",
+   "locations": [
+    "NYC"
+   ],
+   "posted": 1796426338,
+   "source": "SimplifyJobs",
+   "category": "Product",
+   "first_seen": 1796758552,
+   "us": true,
+   "match": {
+    "score": 25,
+    "label": "Low",
+    "reasons": [
+     "Product category -10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "607ecbb706c7",
    "company": "Amazon",
    "title": "Software Engineer Intern",
@@ -2814,29 +3097,6 @@
    "has_description": false
   },
   {
-   "id": "ebed29409d85",
-   "company": "Ambiq",
-   "title": "Verification Engineer Intern",
-   "url": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469655009",
-   "locations": [
-    "Austin, TX"
-   ],
-   "posted": 1796403123,
-   "source": "SimplifyJobs",
-   "category": "Hardware",
-   "first_seen": 1796461868,
-   "us": true,
-   "match": {
-    "score": 53,
-    "label": "Medium",
-    "reasons": [
-     "Hardware category +18"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "75ff2b914288",
    "company": "Integration Innovation (i3)",
    "title": "Software Engineering Intern",
@@ -2927,29 +3187,6 @@
     "reasons": [
      "Software category +10",
      "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "742365df3b9f",
-   "company": "NVIDIA",
-   "title": "Sales Operations Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Poland-Warsaw/Sales-Operations-Intern---2027_JR2030813",
-   "locations": [
-    "2 Locations"
-   ],
-   "posted": 1796353283,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1796461868,
-   "us": true,
-   "match": {
-    "score": 5,
-    "label": "Low",
-    "reasons": [
-     "title: sales -30"
     ]
    },
    "flags": [],
@@ -3301,6 +3538,10 @@
    "posted": 1796342400,
    "source": "SimplifyJobs",
    "category": "AI/ML/Data",
+   "also_on": [
+    "vanshb03",
+    "vanshb03"
+   ],
    "first_seen": 1796461868,
    "us": true,
    "match": {
@@ -3349,6 +3590,8 @@
    "source": "SimplifyJobs",
    "category": "Software",
    "also_on": [
+    "SimplifyJobs",
+    "SimplifyJobs",
     "SimplifyJobs",
     "SimplifyJobs",
     "SimplifyJobs",
@@ -4156,48 +4399,6 @@
    "has_description": false
   },
   {
-   "id": "f9c6691db408",
-   "company": "NVIDIA",
-   "title": "Research Scientist Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Zurich/Research-Scientist-Intern---2027_JR2030742",
-   "locations": [
-    "Switzerland, Zurich"
-   ],
-   "posted": 1796266883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1796461868,
-   "us": false,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "c6e7ed1e9f33",
-   "company": "NVIDIA",
-   "title": "Mixed Signal Design Verification Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/Mixed-Signal-Design-Verification-Intern---2027_JR2030726",
-   "locations": [
-    "2 Locations"
-   ],
-   "posted": 1796266883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1796461868,
-   "us": true,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "2173fbcb8a28",
    "company": "GoFundMe",
    "title": "Software Engineer Intern",
@@ -4386,33 +4587,6 @@
     "label": "Low",
     "reasons": [
      "AI/ML/Data category +4"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "a9d517d69434",
-   "company": "Zebra Technologies",
-   "title": "Machine Learning Engineer Intern - WLAN Engineer - Mobile Computing",
-   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----WLAN-Engineer--Mobile-Computing_JR103933",
-   "locations": [
-    "Holtsville, NY"
-   ],
-   "posted": 1796256000,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
-   "also_on": [
-    "vanshb03"
-   ],
-   "first_seen": 1796372335,
-   "us": true,
-   "match": {
-    "score": 43,
-    "label": "Low",
-    "reasons": [
-     "AI/ML/Data category +4",
-     "title: machine learning"
     ]
    },
    "flags": [],
@@ -4896,6 +5070,29 @@
    "flags": [
     "grad-level"
    ],
+   "has_description": false
+  },
+  {
+   "id": "70745294d42f",
+   "company": "Zebra Technologies",
+   "title": "Machine Learning Engineer Intern, WLAN Engineer, Mobile Computing",
+   "url": "https://go.vansh.nyc/1RQ",
+   "locations": [
+    "Holtsville, NY"
+   ],
+   "posted": 1796256000,
+   "source": "vanshb03",
+   "category": "",
+   "first_seen": 1794342547,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "title: machine learning"
+    ]
+   },
+   "flags": [],
    "has_description": false
   },
   {
@@ -7582,6 +7779,30 @@
    "has_description": false
   },
   {
+   "id": "4ae3f0db51d8",
+   "company": "QTS",
+   "title": "Software Engineering & DevOps Intern",
+   "url": "https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Engineering---DevOps_R2026-2591",
+   "locations": [
+    "Ashburn, VA"
+   ],
+   "posted": 1796083200,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1796186171,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "4825f2325e1e",
    "company": "BlackRock",
    "title": "CUNY Sophomore Intern - Technology - Data Analytics & Modeling",
@@ -9706,27 +9927,6 @@
    "has_description": false
   },
   {
-   "id": "7090c48dc00a",
-   "company": "NVIDIA",
-   "title": "Math Device Extension Libraries Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Poland-Warsaw/Math-Device-Extension-Libraries-Intern---2027_JR2028206",
-   "locations": [
-    "4 Locations"
-   ],
-   "posted": 1795662083,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1793107142,
-   "us": true,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "fd97d4945a69",
    "company": "TikTok",
    "title": "Machine Learning Engineer Intern - PhD",
@@ -10350,27 +10550,6 @@
    "source": "vanshb03",
    "category": "",
    "first_seen": 1796419816,
-   "us": true,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "2acbc0609c75",
-   "company": "NVIDIA",
-   "title": "Applied Research Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Armenia-Yerevan/Applied-Research-Intern---2027_JR2030233",
-   "locations": [
-    "Armenia, Yerevan"
-   ],
-   "posted": 1795575683,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1795425091,
    "us": true,
    "match": {
     "score": 35,
@@ -11504,29 +11683,6 @@
    "has_description": false
   },
   {
-   "id": "9636ccb07026",
-   "company": "Alexion",
-   "title": "Business Partner Intern - Business Partner",
-   "url": "https://astrazeneca.wd3.myworkdayjobs.com/alexion/job/US---Boston---MA/Summer-2027-Intern---Business-Partner_R-264992",
-   "locations": [
-    "Boston, MA"
-   ],
-   "posted": 1795478400,
-   "source": "SimplifyJobs",
-   "category": "Software",
-   "first_seen": 1795856201,
-   "us": true,
-   "match": {
-    "score": 45,
-    "label": "Low",
-    "reasons": [
-     "Software category +10"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "0b74427984da",
    "company": "ASML",
    "title": "Data Analyst Intern",
@@ -11736,27 +11892,6 @@
     "reasons": [
      "title: software"
     ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "1e90ff83e619",
-   "company": "Idaho National Laboratory",
-   "title": "NSUF Agentic Workflow Development Intern",
-   "url": "https://go.vansh.nyc/1IQ",
-   "locations": [
-    "Idaho Falls, ID"
-   ],
-   "posted": 1795478400,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1795600464,
-   "us": true,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
    },
    "flags": [],
    "has_description": false
@@ -12137,29 +12272,6 @@
     "reasons": [
      "Software category +10",
      "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "49abc0d32baa",
-   "company": "Playfly Sports",
-   "title": "Research & Insights Intern",
-   "url": "https://www.playfly.com/careers?gh_jid=4486378009",
-   "locations": [
-    "NYC"
-   ],
-   "posted": 1795443440,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
-   "first_seen": 1795481954,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "AI/ML/Data category +4"
     ]
    },
    "flags": [],
@@ -13055,29 +13167,6 @@
    "has_description": false
   },
   {
-   "id": "94875f101262",
-   "company": "NVIDIA",
-   "title": "GPU Firmware Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/GPU-Firmware-Intern---2027_JR2029959",
-   "locations": [
-    "Taiwan, Taipei"
-   ],
-   "posted": 1795230083,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1795425091,
-   "us": false,
-   "match": {
-    "score": 49,
-    "label": "Low",
-    "reasons": [
-     "title: firmware"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "bf15bc5349bb",
    "company": "Lucid Motors",
    "title": "ADAS Platform Tools Intern",
@@ -13655,6 +13744,35 @@
    "has_description": false
   },
   {
+   "id": "e0d6d6ac4ae7",
+   "company": "Jewelers Mutual Group",
+   "title": "Data Science Intern",
+   "url": "https://recruiting.ultipro.com/JEW1003JEWEL/JobBoard/1ddbeeda-8206-7c8c-a849-dd0e865383de/OpportunityDetail?opportunityId=31935864-401f-416a-9671-92af3d294895",
+   "locations": [
+    "Neenah, WI"
+   ],
+   "posted": 1795216675,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "also_on": [
+    "SimplifyJobs",
+    "SimplifyJobs",
+    "SimplifyJobs",
+    "vanshb03"
+   ],
+   "first_seen": 1795249203,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "a7b5583f2847",
    "company": "Encore",
    "title": "IT Data Analyst Intern",
@@ -14226,24 +14344,21 @@
   {
    "id": "36afe5bc6919",
    "company": "iA",
-   "title": "Software Development Engineer Intern",
-   "url": "https://workforcenow.adp.com/job?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936414429_1",
+   "title": "Software Data Engineer Intern",
+   "url": "https://workforcenow.adp.com/job?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936413732_1",
    "locations": [
-    "Binghamton, NY"
+    "Indianapolis, IN"
    ],
    "posted": 1795160325,
    "source": "SimplifyJobs",
-   "category": "Software",
-   "also_on": [
-    "SimplifyJobs"
-   ],
+   "category": "AI/ML/Data",
    "first_seen": 1795163939,
    "us": true,
    "match": {
-    "score": 49,
+    "score": 43,
     "label": "Low",
     "reasons": [
-     "Software category +10",
+     "AI/ML/Data category +4",
      "title: software"
     ]
    },
@@ -16254,30 +16369,6 @@
    "has_description": false
   },
   {
-   "id": "028061ae012b",
-   "company": "DriveWealth",
-   "title": "AI Consulting Associate Program People Analytics Intern",
-   "url": "https://jobs.ashbyhq.com/drivewealth/85147395-3dfa-4c16-880f-8c7522a538ec/application?embed=true",
-   "locations": [
-    "Chicago, IL",
-    "NYC"
-   ],
-   "posted": 1794960000,
-   "source": "SimplifyJobs",
-   "category": "Software",
-   "first_seen": 1795037246,
-   "us": true,
-   "match": {
-    "score": 45,
-    "label": "Low",
-    "reasons": [
-     "Software category +10"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "1ab23249eb12",
    "company": "Crusoe",
    "title": "AI Applied Research PhD Intern",
@@ -16302,30 +16393,6 @@
    "flags": [
     "grad-level"
    ],
-   "has_description": false
-  },
-  {
-   "id": "7ddc6716e4bd",
-   "company": "Sallie Mae",
-   "title": "Software Engineer Intern",
-   "url": "https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Software-Engineering-Intern_R26_000688",
-   "locations": [
-    "Newark, DE"
-   ],
-   "posted": 1794960000,
-   "source": "SimplifyJobs",
-   "category": "Software",
-   "first_seen": 1795425091,
-   "us": true,
-   "match": {
-    "score": 49,
-    "label": "Low",
-    "reasons": [
-     "Software category +10",
-     "title: software"
-    ]
-   },
-   "flags": [],
    "has_description": false
   },
   {
@@ -16441,29 +16508,6 @@
     "label": "Low",
     "reasons": [
      "AI/ML/Data category +4"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "56faf88afd86",
-   "company": "Mom's Meals",
-   "title": "Software Quality Assurance (QA) Intern",
-   "url": "https://go.vansh.nyc/1Fk",
-   "locations": [
-    "Ankeny, IA"
-   ],
-   "posted": 1794960000,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1793777589,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: software"
     ]
    },
    "flags": [],
@@ -18383,30 +18427,6 @@
    "has_description": false
   },
   {
-   "id": "942864799ee0",
-   "company": "RTX",
-   "title": "Advanced Effector Guidance Systems Electrical Engineer Intern",
-   "url": "https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-AZ-TUCSON-M02--1151-E-Hermans-Rd--BLDG-M02/Advanced-Effector-Guidance-Systems-Electrical-Engineer-Intern--Summer-2027-_01870393-1",
-   "locations": [
-    "Tucson, AZ"
-   ],
-   "posted": 1794787200,
-   "source": "SimplifyJobs",
-   "category": "Hardware",
-   "first_seen": 1795334681,
-   "us": true,
-   "match": {
-    "score": 61,
-    "label": "Medium",
-    "reasons": [
-     "Hardware category +18",
-     "title: electrical"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "8fd04670f15b",
    "company": "TransUnion",
    "title": "Data Analyst Intern",
@@ -18639,30 +18659,6 @@
     "label": "Low",
     "reasons": [
      "Software category +10"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "94a04ff1e4a2",
-   "company": "L.L.Bean",
-   "title": "Marketing Analytics Intern",
-   "url": "https://llbean.wd1.myworkdayjobs.com/llbean_careers/job/Marketing-Analytics-Intern--Summer-2027-_JR11305",
-   "locations": [
-    "Freeport, ME"
-   ],
-   "posted": 1794787200,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
-   "first_seen": 1795899610,
-   "us": true,
-   "match": {
-    "score": 9,
-    "label": "Low",
-    "reasons": [
-     "AI/ML/Data category +4",
-     "title: marketing -30"
     ]
    },
    "flags": [],
@@ -19668,27 +19664,6 @@
    "category": "",
    "first_seen": 1794557143,
    "us": true,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "d8045cfa8bd5",
-   "company": "NVIDIA",
-   "title": "Math Device Extension Libraries Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Zurich/Math-Device-Extension-Libraries-Intern---2027_JR2028208",
-   "locations": [
-    "Switzerland, Zurich"
-   ],
-   "posted": 1794538883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1794516810,
-   "us": false,
    "match": {
     "score": 35,
     "label": "Low",
@@ -22121,6 +22096,7 @@
    "source": "vanshb03",
    "category": "",
    "also_on": [
+    "vanshb03",
     "vanshb03"
    ],
    "first_seen": 1794428039,
@@ -22909,6 +22885,30 @@
    "has_description": false
   },
   {
+   "id": "6e01631cd0c4",
+   "company": "International",
+   "title": "Artificial Intelligence/Machine Learning Intern",
+   "url": "https://careers.international.com/jobs/60456?icims=1&lang=en-us",
+   "locations": [
+    "Lisle, IL"
+   ],
+   "posted": 1794347340,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1794383240,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "a19d88f95af2",
    "company": "Anduril",
    "title": "2027 Optical Payload Engineer Intern",
@@ -23691,6 +23691,7 @@
    "source": "vanshb03",
    "category": "",
    "also_on": [
+    "vanshb03",
     "vanshb03",
     "vanshb03"
    ],
@@ -24848,6 +24849,29 @@
    "has_description": false
   },
   {
+   "id": "ae96c8f7a018",
+   "company": "Fortrea",
+   "title": "AIML Rapid Development Studio Intern",
+   "url": "https://fortrea.wd1.myworkdayjobs.com/Fortrea/job/Durham/AIML-Rapid-Development-Studio-Internship_266655",
+   "locations": [
+    "Remote in USA"
+   ],
+   "posted": 1794182400,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1794299312,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "52f643122128",
    "company": "Persona AI",
    "title": "Humanoid Robotics Software Intern",
@@ -25045,700 +25069,6 @@
    ],
    "first_seen": 1794383240,
    "us": true,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "ca2090714acf",
-   "company": "NVIDIA",
-   "title": "DFT Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/DFT-Intern---2027_JR2027176",
-   "locations": [
-    "China, Shanghai"
-   ],
-   "posted": 1794106883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1791877650,
-   "us": false,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "936322b9f1dc",
-   "company": "NVIDIA",
-   "title": "Software Engineering Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Software-Engineering-Intern---2027_JR2026972",
-   "locations": [
-    "China, Shanghai"
-   ],
-   "posted": 1794106883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1792587561,
-   "us": false,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "f32aaf08178f",
-   "company": "NVIDIA",
-   "title": "Computer Architecture Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Computer-Architecture-Intern---2027_JR2026052",
-   "locations": [
-    "2 Locations"
-   ],
-   "posted": 1794106883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1792778033,
-   "us": true,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "24b0cb72e820",
-   "company": "NVIDIA",
-   "title": "Perf Engineering Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Perf-Engineering-Intern---2027_JR2028384",
-   "locations": [
-    "China, Shanghai"
-   ],
-   "posted": 1794106883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1793229428,
-   "us": false,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "f780b27fd03f",
-   "company": "NVIDIA",
-   "title": "Performance Engineering Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Performance-Engineering-Intern---2027_JR2027711",
-   "locations": [
-    "China, Shanghai"
-   ],
-   "posted": 1794106883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1793229428,
-   "us": false,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "465ad162b7ca",
-   "company": "NVIDIA",
-   "title": "Software QA Developer Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Software-QA-Developer-Intern---2027_JR2023654",
-   "locations": [
-    "China, Shanghai"
-   ],
-   "posted": 1794106883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1790926137,
-   "us": false,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "69c246bbc41f",
-   "company": "NVIDIA",
-   "title": "ASIC Physical Design Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/ASIC-Physical-Design-Intern---2027_JR2024050",
-   "locations": [
-    "Taiwan, Hsinchu"
-   ],
-   "posted": 1794106883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1790926137,
-   "us": false,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "41134a5d711b",
-   "company": "NVIDIA",
-   "title": "ASIC Physical Design Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/ASIC-Physical-Design-Intern---2027_JR2023914",
-   "locations": [
-    "China, Shanghai"
-   ],
-   "posted": 1794106883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1790926137,
-   "us": false,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "86ec6443ed8c",
-   "company": "NVIDIA",
-   "title": "Circuit Validation Engineer Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Circuit-Validation-Engineer-Intern---2027_JR2024949",
-   "locations": [
-    "China, Shanghai"
-   ],
-   "posted": 1794106883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1790926137,
-   "us": false,
-   "match": {
-    "score": 43,
-    "label": "Low",
-    "reasons": [
-     "title: validation"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "a27ba3e6854b",
-   "company": "NVIDIA",
-   "title": "Infrastructure Tool Development Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Infrastructure-Tool-Development-Intern---2027_JR2025040",
-   "locations": [
-    "China, Shanghai"
-   ],
-   "posted": 1794106883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1790926137,
-   "us": false,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: infrastructure"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "0828ce112f4c",
-   "company": "NVIDIA",
-   "title": "Silicon Co-design Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Silicon-Co-design-Intern---2027_JR2025055-1",
-   "locations": [
-    "China, Shanghai"
-   ],
-   "posted": 1794106883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1790926137,
-   "us": false,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "a798e912775f",
-   "company": "NVIDIA",
-   "title": "AI Infra Development Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/AI-Infra-Development-Intern---2027_JR2026402",
-   "locations": [
-    "China, Shanghai"
-   ],
-   "posted": 1794106883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1790926137,
-   "us": false,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "659966adddfb",
-   "company": "NVIDIA",
-   "title": "Deep Learning Compiler Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Deep-Learning-Compiler-Intern---2027_JR2026262",
-   "locations": [
-    "2 Locations"
-   ],
-   "posted": 1794106883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1790926137,
-   "us": true,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "74d3bb75eded",
-   "company": "NVIDIA",
-   "title": "Business Development Management Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Beijing/Business-Development-Management-Intern---2027_JR2026580",
-   "locations": [
-    "China, Beijing"
-   ],
-   "posted": 1794106883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1791789992,
-   "us": false,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "ced0f1504daf",
-   "company": "NVIDIA",
-   "title": "Deep Learning Performance Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Deep-Learning-Performance-Intern---2027_JR2026880",
-   "locations": [
-    "China, Shanghai"
-   ],
-   "posted": 1794106883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "also_on": [
-    "Workday (NVIDIA)"
-   ],
-   "first_seen": 1791789992,
-   "us": false,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "2db472f1f491",
-   "company": "NVIDIA",
-   "title": "ASIC TOP Floorplan Intern, 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/ASIC-TOP-Floorplan-Intern--2027_JR2027469",
-   "locations": [
-    "China, Shanghai"
-   ],
-   "posted": 1794106883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1792421049,
-   "us": false,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "75b4a422f447",
-   "company": "NVIDIA",
-   "title": "Performance Testing Engineering Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Armenia-Yerevan/Performance-Testing-Engineering-Intern---2027_JR2028481-1",
-   "locations": [
-    "Armenia, Yerevan"
-   ],
-   "posted": 1794106883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1793316035,
-   "us": true,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "a2ae7dee2e76",
-   "company": "NVIDIA",
-   "title": "Manufacturing Automation Solution Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shenzhen/Manufacturing-Automation-Solution-Intern---2027_JR2028280",
-   "locations": [
-    "China, Shenzhen"
-   ],
-   "posted": 1794106883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1793557611,
-   "us": false,
-   "match": {
-    "score": 43,
-    "label": "Low",
-    "reasons": [
-     "title: manufacturing"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "71d77cbcb4c2",
-   "company": "NVIDIA",
-   "title": "AI Developer Technology Engineering Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shenzhen/AI-Developer-Technology-Engineering-Intern---2027_JR2024818",
-   "locations": [
-    "3 Locations"
-   ],
-   "posted": 1794106883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1793951913,
-   "us": true,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "4ee27a09d202",
-   "company": "NVIDIA",
-   "title": "SOC Design Team Methodology Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/SOC-Design-Team-Methodology-Intern---2027_JR2024861",
-   "locations": [
-    "China, Shanghai"
-   ],
-   "posted": 1794106883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1790926137,
-   "us": false,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "adc83bc9dc5a",
-   "company": "NVIDIA",
-   "title": "Power Analysis and Optimization Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Power-Analysis-and-Optimization-Intern---2027_JR2025535",
-   "locations": [
-    "China, Shanghai"
-   ],
-   "posted": 1794106883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1790926137,
-   "us": false,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "63f68c6d6f3f",
-   "company": "NVIDIA",
-   "title": "AI Computing Software Development Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/AI-Computing-Software-Development-Intern---2027_JR2026164",
-   "locations": [
-    "2 Locations"
-   ],
-   "posted": 1794106883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1790926137,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "187393200153",
-   "company": "NVIDIA",
-   "title": "Managed Language Compiler Engineering Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Managed-Language-Compiler-Engineering-Intern---2027_JR2026437",
-   "locations": [
-    "China, Shanghai"
-   ],
-   "posted": 1794106883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1790926137,
-   "us": false,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "28a5ba6343f2",
-   "company": "NVIDIA",
-   "title": "GPU Compiler LLVM Backend Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/GPU-Compiler-LLVM-Backend-Intern---2027_JR2026567",
-   "locations": [
-    "China, Shanghai"
-   ],
-   "posted": 1794106883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1791247872,
-   "us": false,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "d6c3ae79ce49",
-   "company": "NVIDIA",
-   "title": "MLOps Physical AI Data Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/MLOps-Physical-AI-Data-Intern---2027_JR2026544",
-   "locations": [
-    "China, Shanghai"
-   ],
-   "posted": 1794106883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1791789992,
-   "us": false,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "f891a6f24a00",
-   "company": "NVIDIA",
-   "title": "Test Development Software Engineering Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Test-Development-Software-Engineering-Intern---2027_JR2027472",
-   "locations": [
-    "China, Shanghai"
-   ],
-   "posted": 1794106883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1795124320,
-   "us": false,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "176741899e75",
-   "company": "NVIDIA",
-   "title": "LLM Reinforcement Learning Framework Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/LLM-Reinforcement-Learning-Framework-Intern---2027_JR2027624",
-   "locations": [
-    "China, Shanghai"
-   ],
-   "posted": 1794106883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1793777589,
-   "us": false,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: llm"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "e4ece2741e45",
-   "company": "NVIDIA",
-   "title": "Accelerated Compute Systems Performance Architect Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Accelerated-Compute-Systems-Performance-Architect-Intern---2027_JR2024823",
-   "locations": [
-    "China, Shanghai"
-   ],
-   "posted": 1794106883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1790926137,
-   "us": false,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "ee7f29c8fad6",
-   "company": "NVIDIA",
-   "title": "Compute System Arch AI Infra Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Compute-System-Arch-AI-Infra-Intern---2027_JR2023889",
-   "locations": [
-    "China, Shanghai"
-   ],
-   "posted": 1794106883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1790926137,
-   "us": false,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "e72eaeb2b0cd",
-   "company": "NVIDIA",
-   "title": "CUDA Full Stack & AI Test Dev Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/CUDA-Full-Stack---AI-Test-Dev-Intern---2027_JR2023666-1",
-   "locations": [
-    "China, Shanghai"
-   ],
-   "posted": 1794106883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1790926137,
-   "us": false,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "074fc9e8aa08",
-   "company": "NVIDIA",
-   "title": "Reinforcement Learning and World Model for Autonomous Simulation Intern - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Reinforcement-Learning-and-World-Model-for-Autonomous-Simulation-Intern---2027_JR2028022",
-   "locations": [
-    "China, Shanghai"
-   ],
-   "posted": 1794106883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1796461868,
-   "us": false,
-   "match": {
-    "score": 57,
-    "label": "Medium",
-    "reasons": [
-     "title: autonomous",
-     "title: simulation"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "60435499ecf3",
-   "company": "NVIDIA",
-   "title": "System Design Intern, LDE - 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/System-Design-Intern--LDE---2027_JR2021952",
-   "locations": [
-    "Taiwan, Taipei"
-   ],
-   "posted": 1794106883,
-   "source": "Workday (NVIDIA)",
-   "category": "",
-   "first_seen": 1790926137,
-   "us": false,
    "match": {
     "score": 35,
     "label": "Low",
@@ -29186,29 +28516,6 @@
    "has_description": false
   },
   {
-   "id": "8be8c88f301c",
-   "company": "Voya Financial",
-   "title": "Summer Student Intern - Risk Analytics and Reporting",
-   "url": "https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/Atlanta-GA/Summer-Student---Risk-Analytics-and-Reporting_JR0033364",
-   "locations": [
-    "Atlanta, GA"
-   ],
-   "posted": 1793836800,
-   "source": "SimplifyJobs",
-   "category": "Quant",
-   "first_seen": 1796097370,
-   "us": true,
-   "match": {
-    "score": 29,
-    "label": "Low",
-    "reasons": [
-     "Quant category -6"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "c4cd1f808353",
    "company": "Badger Meter",
    "title": "Firmware Test Engineer Intern",
@@ -30232,6 +29539,29 @@
     "score": 35,
     "label": "Low",
     "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "c6c141fd6e54",
+   "company": "Hewlett Packard Enterprise",
+   "title": "Hardware Engineering Intern",
+   "url": "https://go.vansh.nyc/1ed",
+   "locations": [
+    "Westford, MA"
+   ],
+   "posted": 1793738246,
+   "source": "vanshb03",
+   "category": "",
+   "first_seen": 1793777589,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "title: hardware"
+    ]
    },
    "flags": [],
    "has_description": false
@@ -34387,27 +33717,6 @@
    "has_description": false
   },
   {
-   "id": "de017a016cff",
-   "company": "TobogganLabs",
-   "title": "Data Science Intern",
-   "url": "https://go.vansh.nyc/13r",
-   "locations": [
-    "Montreal, Canada"
-   ],
-   "posted": 1793404800,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1793518642,
-   "us": false,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "d6968409ea75",
    "company": "USAFacts",
    "title": "AI & Software Engineering Intern",
@@ -34492,27 +33801,6 @@
     "reasons": [
      "title: software"
     ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "4d447121fb75",
-   "company": "Arcesium",
-   "title": "Enterprise Technology Engineer Intern",
-   "url": "https://go.vansh.nyc/1Q5",
-   "locations": [
-    "New York, NY"
-   ],
-   "posted": 1793404800,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1794299312,
-   "us": true,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
    },
    "flags": [],
    "has_description": false
@@ -36798,29 +36086,6 @@
    "has_description": false
   },
   {
-   "id": "6bc6a4f30b3d",
-   "company": "Qualcomm",
-   "title": "Camera Design Engineering Intern",
-   "url": "https://qualcomm.eightfold.ai/careers/job/446721829439",
-   "locations": [
-    "Vancouver, BC, Canada"
-   ],
-   "posted": 1793226135,
-   "source": "SimplifyJobs",
-   "category": "Hardware",
-   "first_seen": 1793229428,
-   "us": false,
-   "match": {
-    "score": 53,
-    "label": "Medium",
-    "reasons": [
-     "Hardware category +18"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "fd5aba3bdc25",
    "company": "Qualcomm",
    "title": "Camera Design Engineering Intern",
@@ -37075,6 +36340,7 @@
    "category": "",
    "also_on": [
     "vanshb03",
+    "vanshb03",
     "vanshb03"
    ],
    "first_seen": 1794428039,
@@ -37102,6 +36368,7 @@
    "source": "vanshb03",
    "category": "",
    "also_on": [
+    "vanshb03",
     "vanshb03"
    ],
    "first_seen": 1794428039,
@@ -40943,29 +40210,6 @@
    "has_description": false
   },
   {
-   "id": "b295548e0d17",
-   "company": "Amazon",
-   "title": "ASIC Engineer Intern",
-   "url": "https://amazon.jobs/en/jobs/10576619/asic-engineer-intern-summer-2027",
-   "locations": [
-    "Sunnyvale, CA"
-   ],
-   "posted": 1792719939,
-   "source": "SimplifyJobs",
-   "category": "Hardware",
-   "first_seen": 1792735490,
-   "us": true,
-   "match": {
-    "score": 53,
-    "label": "Medium",
-    "reasons": [
-     "Hardware category +18"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "ae004342b978",
    "company": "Amazon",
    "title": "Software Engineer Intern - Embedded Systems",
@@ -41185,30 +40429,6 @@
     "label": "Low",
     "reasons": [
      "Product category -10"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "8998deafe5fc",
-   "company": "GlobalFoundries",
-   "title": "New Product Development Test Engineer Intern",
-   "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/New-Product-Development-Test-Engineer-Intern--Summer-2027-_JR-2603957",
-   "locations": [
-    "Richardson, TX"
-   ],
-   "posted": 1792713600,
-   "source": "SimplifyJobs",
-   "category": "Hardware",
-   "first_seen": 1792821513,
-   "us": true,
-   "match": {
-    "score": 61,
-    "label": "Medium",
-    "reasons": [
-     "Hardware category +18",
-     "title: test engineer"
     ]
    },
    "flags": [],
@@ -43850,6 +43070,32 @@
    "has_description": false
   },
   {
+   "id": "5917b3772a58",
+   "company": "Symbotic",
+   "title": "Robot Manipulation Intern",
+   "url": "https://go.vansh.nyc/bt",
+   "locations": [
+    "Wilmington, MA"
+   ],
+   "posted": 1792440154,
+   "source": "vanshb03",
+   "category": "",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1796758552,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "title: robot"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "1a3937a66d39",
    "company": "Adobe",
    "title": "Security Engineer Intern",
@@ -44202,34 +43448,6 @@
    "has_description": false
   },
   {
-   "id": "cd361685c292",
-   "company": "Symbotic",
-   "title": "Robot Manipulation Intern",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Robot-Manipulation_R8278",
-   "locations": [
-    "Wilmington, MA"
-   ],
-   "posted": 1792368000,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
-   "also_on": [
-    "vanshb03",
-    "vanshb03"
-   ],
-   "first_seen": 1792450515,
-   "us": true,
-   "match": {
-    "score": 53,
-    "label": "Medium",
-    "reasons": [
-     "AI/ML/Data category +4",
-     "title: robot"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "1347e6f76982",
    "company": "Creative Artists Agency",
    "title": "Data Analytics Intern",
@@ -44497,9 +43715,6 @@
    "posted": 1792339604,
    "source": "vanshb03",
    "category": "",
-   "also_on": [
-    "vanshb03"
-   ],
    "first_seen": 1793056201,
    "us": true,
    "match": {
@@ -48495,29 +47710,6 @@
    "has_description": false
   },
   {
-   "id": "362d2cb88ea1",
-   "company": "Electronic Arts",
-   "title": "Data and AI Engineer Intern",
-   "url": "https://jobs.ea.com/en_US/careers/JobDetail/Data-AI-Engineering-Intern-Summer-2027/216238",
-   "locations": [
-    "Austin, TX"
-   ],
-   "posted": 1791843379,
-   "source": "SimplifyJobs",
-   "category": "Software",
-   "first_seen": 1791877650,
-   "us": true,
-   "match": {
-    "score": 45,
-    "label": "Low",
-    "reasons": [
-     "Software category +10"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "133abf73aa50",
    "company": "ADT",
    "title": "Product Management & Product Operations Intern",
@@ -49795,6 +48987,33 @@
    "has_description": false
   },
   {
+   "id": "b295548e0d17",
+   "company": "Amazon",
+   "title": "ASIC Engineer Intern",
+   "url": "https://amazon.jobs/en/jobs/10576619/asic-engineer-intern-summer-2027",
+   "locations": [
+    "Sunnyvale, CA"
+   ],
+   "posted": 1791504000,
+   "source": "SimplifyJobs",
+   "category": "Hardware",
+   "also_on": [
+    "vanshb03",
+    "vanshb03"
+   ],
+   "first_seen": 1792735490,
+   "us": true,
+   "match": {
+    "score": 53,
+    "label": "Medium",
+    "reasons": [
+     "Hardware category +18"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "76135f206772",
    "company": "Arcesium",
    "title": "Infrastructure Engineer Intern",
@@ -49853,31 +49072,6 @@
    "source": "vanshb03",
    "category": "",
    "also_on": [
-    "vanshb03"
-   ],
-   "first_seen": 1792931805,
-   "us": true,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "753b46f7eb35",
-   "company": "Cryptic Vector",
-   "title": "Full Stack Developer Intern",
-   "url": "https://go.vansh.nyc/gf",
-   "locations": [
-    "Liberty Township, OH"
-   ],
-   "posted": 1791504000,
-   "source": "vanshb03",
-   "category": "",
-   "also_on": [
-    "vanshb03",
     "vanshb03"
    ],
    "first_seen": 1792931805,
@@ -50059,30 +49253,6 @@
      "AI/ML/Data category +4",
      "title: machine learning"
     ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "afe6450e198b",
-   "company": "Wing",
-   "title": "Data Scientist Intern",
-   "url": "https://go.vansh.nyc/1tB",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "posted": 1791488345,
-   "source": "vanshb03",
-   "category": "",
-   "also_on": [
-    "vanshb03"
-   ],
-   "first_seen": 1794383240,
-   "us": true,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
    },
    "flags": [],
    "has_description": false
@@ -50834,29 +50004,6 @@
    "has_description": false
   },
   {
-   "id": "868bb62ac1a8",
-   "company": "Auto-Owners Insurance",
-   "title": "Business Intelligence Engineer Intern",
-   "url": "https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Business-Intelligence-Engineering-Intern---Summer-2027_R_14662",
-   "locations": [
-    "Lansing, MI"
-   ],
-   "posted": 1791331200,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
-   "first_seen": 1791400982,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "AI/ML/Data category +4"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "8648a6f3d768",
    "company": "Jain Global",
    "title": "Quant Modelling Intern",
@@ -50902,29 +50049,6 @@
     "reasons": [
      "Software category +10",
      "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "54fab8f6f004",
-   "company": "Apple Bank",
-   "title": "IT Data Intern - Analytics, & Automation",
-   "url": "https://applebank.wd5.myworkdayjobs.com/applebankcareers/job/New-York-NY/XMLNAME-2027-Summer-Intern--IT-Data--Analytics----Automation_2026-1414",
-   "locations": [
-    "NYC"
-   ],
-   "posted": 1791331200,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
-   "first_seen": 1791444559,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "AI/ML/Data category +4"
     ]
    },
    "flags": [],
@@ -51990,33 +51114,6 @@
    "has_description": false
   },
   {
-   "id": "78dbf7b7dee3",
-   "company": "F5",
-   "title": "Software Development Engineer Intern",
-   "url": "https://ffive.wd5.myworkdayjobs.com/en-US/f5jobs/job/Seattle/Software-Development-Engineer-Intern--Seattle--WA-_RP1039073",
-   "locations": [
-    "Seattle, WA"
-   ],
-   "posted": 1791244800,
-   "source": "SimplifyJobs",
-   "category": "Software",
-   "also_on": [
-    "vanshb03"
-   ],
-   "first_seen": 1791327957,
-   "us": true,
-   "match": {
-    "score": 49,
-    "label": "Low",
-    "reasons": [
-     "Software category +10",
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "a8bbe9f7f482",
    "company": "G-Research",
    "title": "Machine Learning Engineer Intern",
@@ -52216,6 +51313,29 @@
     "label": "Low",
     "reasons": [
      "title: systems engineer"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "f9e1def007a2",
+   "company": "F5",
+   "title": "Software Development Engineer Intern",
+   "url": "https://go.vansh.nyc/F0",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "posted": 1791244800,
+   "source": "vanshb03",
+   "category": "",
+   "first_seen": 1796758552,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "title: software"
     ]
    },
    "flags": [],
@@ -54247,7 +53367,6 @@
     "SimplifyJobs",
     "SimplifyJobs",
     "SimplifyJobs",
-    "SimplifyJobs",
     "SimplifyJobs"
    ],
    "first_seen": 1790926137,
@@ -54979,32 +54098,6 @@
    "has_description": false
   },
   {
-   "id": "dfde5492eb7a",
-   "company": "Dandy",
-   "title": "PhD Research Intern",
-   "url": "https://jobs.ashbyhq.com/dandy/52bcfe21-dfa6-4669-8b58-b995c6e97b31/application?embed=true",
-   "locations": [
-    "NYC"
-   ],
-   "posted": 1790807072,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
-   "first_seen": 1790926137,
-   "us": true,
-   "match": {
-    "score": 9,
-    "label": "Low",
-    "reasons": [
-     "AI/ML/Data category +4",
-     "title: phd -30"
-    ]
-   },
-   "flags": [
-    "grad-level"
-   ],
-   "has_description": false
-  },
-  {
    "id": "64a902c0b002",
    "company": "Dandy",
    "title": "Software Engineering Intern",
@@ -55267,29 +54360,6 @@
    "has_description": false
   },
   {
-   "id": "a55ef65b4d0e",
-   "company": "Peraton",
-   "title": "Sustainability Engineer Co-op",
-   "url": "https://peraton.jibeapply.com/jobs/171537?icims=1",
-   "locations": [
-    "San Diego, CA"
-   ],
-   "posted": 1790784420,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
-   "first_seen": 1793454145,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "AI/ML/Data category +4"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "9030ec8e4de4",
    "company": "Wellmark",
    "title": "Security Analyst Intern",
@@ -55343,28 +54413,25 @@
    "has_description": false
   },
   {
-   "id": "d166d63b2fb6",
+   "id": "c874a973ad1f",
    "company": "Auto-Owners Insurance",
    "title": "Business Intelligence Developer Intern",
-   "url": "https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Business-Intelligence-Developer-Internship---Summer-2027_R_14772",
+   "url": "https://go.vansh.nyc/h0",
    "locations": [
     "Lansing, MI"
    ],
    "posted": 1790740800,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
+   "source": "vanshb03",
+   "category": "",
    "also_on": [
-    "vanshb03",
     "vanshb03"
    ],
-   "first_seen": 1792821513,
+   "first_seen": 1796758552,
    "us": true,
    "match": {
-    "score": 39,
+    "score": 35,
     "label": "Low",
-    "reasons": [
-     "AI/ML/Data category +4"
-    ]
+    "reasons": []
    },
    "flags": [],
    "has_description": false
@@ -59458,6 +58525,29 @@
    "has_description": false
   },
   {
+   "id": "747424d79a80",
+   "company": "Centene",
+   "title": "Data and Analytics Intern - Undergraduate",
+   "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Data-and-Analytics-Summer-2027-Intern--Undergraduate-_1660515",
+   "locations": [
+    "Missouri"
+   ],
+   "posted": 1789689600,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1792130099,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "18b4140c3838",
    "company": "United Parcel Service",
    "title": "Industrial Engineering Intern - Americas Region",
@@ -60259,7 +59349,6 @@
    "source": "SimplifyJobs",
    "category": "Hardware",
    "also_on": [
-    "vanshb03",
     "vanshb03",
     "vanshb03"
    ],
@@ -61525,6 +60614,7 @@
    "category": "Software",
    "also_on": [
     "SimplifyJobs",
+    "vanshb03",
     "vanshb03",
     "vanshb03",
     "vanshb03",
@@ -65003,6 +64093,39 @@
    "has_description": false
   },
   {
+   "id": "4cec366ded09",
+   "company": "Coinbase",
+   "title": "Software Engineer Intern",
+   "url": "https://boards.greenhouse.io/embed/job_app?token=8168315",
+   "locations": [
+    "SF"
+   ],
+   "posted": 1788916838,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "also_on": [
+    "SimplifyJobs",
+    "SimplifyJobs",
+    "SimplifyJobs",
+    "SimplifyJobs",
+    "SimplifyJobs",
+    "SimplifyJobs",
+    "SimplifyJobs"
+   ],
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "f85b653f465a",
    "company": "Coinbase",
    "title": "Analytics Engineer Intern",
@@ -65303,6 +64426,7 @@
    "source": "vanshb03",
    "category": "",
    "also_on": [
+    "vanshb03",
     "vanshb03"
    ],
    "first_seen": 1794383240,
@@ -65329,6 +64453,7 @@
    "source": "vanshb03",
    "category": "",
    "also_on": [
+    "vanshb03",
     "vanshb03",
     "vanshb03"
    ],
@@ -65954,58 +65079,6 @@
      "Quant category -6",
      "title: software"
     ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "c6c141fd6e54",
-   "company": "Hewlett Packard Enterprise",
-   "title": "Hardware Engineering Intern",
-   "url": "https://go.vansh.nyc/1ed",
-   "locations": [
-    "Westford, MA"
-   ],
-   "posted": 1788875225,
-   "source": "vanshb03",
-   "category": "",
-   "also_on": [
-    "vanshb03"
-   ],
-   "first_seen": 1793777589,
-   "us": true,
-   "match": {
-    "score": 43,
-    "label": "Low",
-    "reasons": [
-     "title: hardware"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "8a47589dcd4d",
-   "company": "M3 USA",
-   "title": "AI Engineering Intern (Remote)",
-   "url": "https://go.vansh.nyc/1tm",
-   "locations": [
-    "Remote",
-    "United States"
-   ],
-   "posted": 1788875225,
-   "source": "vanshb03",
-   "category": "",
-   "also_on": [
-    "vanshb03",
-    "vanshb03"
-   ],
-   "first_seen": 1794383240,
-   "us": true,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
    },
    "flags": [],
    "has_description": false
@@ -66724,29 +65797,6 @@
     "reasons": [
      "title: firmware",
      "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "239439e290d6",
-   "company": "Schonfeld",
-   "title": "Data Science Intern",
-   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171692",
-   "locations": [
-    "NYC"
-   ],
-   "posted": 1788561966,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
-   "first_seen": 1793056201,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "AI/ML/Data category +4"
     ]
    },
    "flags": [],
@@ -67578,29 +66628,6 @@
     "Niles, IL"
    ],
    "posted": 1788401121,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
-   "first_seen": 1790926137,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "AI/ML/Data category +4"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "d700be184d87",
-   "company": "Shure",
-   "title": "Applied Research Science Intern",
-   "url": "https://careersus-shure.icims.com/jobs/4967/job?mobile=true&needsRedirect=false",
-   "locations": [
-    "Niles, IL"
-   ],
-   "posted": 1788401120,
    "source": "SimplifyJobs",
    "category": "AI/ML/Data",
    "first_seen": 1790926137,
@@ -70761,9 +69788,6 @@
    "posted": 1787788800,
    "source": "vanshb03",
    "category": "",
-   "also_on": [
-    "vanshb03"
-   ],
    "first_seen": 1793557611,
    "us": true,
    "match": {
@@ -72541,6 +71565,29 @@
     "score": 35,
     "label": "Low",
     "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "3c0644322f0e",
+   "company": "Teledyne Technologies Incorporated",
+   "title": "Software Engineer Intern",
+   "url": "https://go.vansh.nyc/6O",
+   "locations": [
+    "Huntsville, AL"
+   ],
+   "posted": 1787326577,
+   "source": "vanshb03",
+   "category": "",
+   "first_seen": 1796372335,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "title: software"
+    ]
    },
    "flags": [],
    "has_description": false
@@ -74479,6 +73526,9 @@
    "posted": 1786579200,
    "source": "SimplifyJobs",
    "category": "Software",
+   "also_on": [
+    "SimplifyJobs"
+   ],
    "first_seen": 1790926137,
    "us": true,
    "match": {
@@ -75543,6 +74593,27 @@
    "has_description": false
   },
   {
+   "id": "83b9995a99c3",
+   "company": "DV Group",
+   "title": "Quantitative Risk Intern",
+   "url": "https://go.vansh.nyc/6F",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "posted": 1786024274,
+   "source": "vanshb03",
+   "category": "",
+   "first_seen": 1792931805,
+   "us": true,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "df93fd591202",
    "company": "TikTok",
    "title": "Product Operations Intern - TikTok Shop Apps and API - MBA",
@@ -76074,29 +75145,6 @@
    "has_description": false
   },
   {
-   "id": "e6848582749e",
-   "company": "TikTok",
-   "title": "Software Engineer Intern, TikTok-Agentic Creation-AIGC",
-   "url": "https://go.vansh.nyc/6u",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1785853363,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1792931805,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "451d21c955d1",
    "company": "TikTok",
    "title": "Software Engineer Intern, Data Arch - E-commerce",
@@ -76192,104 +75240,6 @@
    "has_description": false
   },
   {
-   "id": "9cd70007a1b2",
-   "company": "TikTok",
-   "title": "Backend Software Engineer Intern, Search",
-   "url": "https://go.vansh.nyc/6h",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1785853292,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1792931805,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "4608fafa6353",
-   "company": "TikTok",
-   "title": "Software Engineer Intern, TikTok-Social-Friending",
-   "url": "https://go.vansh.nyc/6g",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1785853287,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1792931805,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "83b9995a99c3",
-   "company": "TikTok",
-   "title": "Backend Software Engineer Intern, PGC-Digital Content Center",
-   "url": "https://go.vansh.nyc/6f",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1785853283,
-   "source": "vanshb03",
-   "category": "",
-   "also_on": [
-    "vanshb03"
-   ],
-   "first_seen": 1792931805,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "b6285e3e7f32",
-   "company": "TikTok",
-   "title": "Software Engineer Intern, Growth Innovation",
-   "url": "https://go.vansh.nyc/6e",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1785853281,
-   "source": "vanshb03",
-   "category": "",
-   "also_on": [
-    "vanshb03"
-   ],
-   "first_seen": 1792931805,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "505035eeb5de",
    "company": "TikTok",
    "title": "Software Engineer Intern, Trust and Safety-Engineering",
@@ -76303,29 +75253,6 @@
    "also_on": [
     "vanshb03"
    ],
-   "first_seen": 1792931805,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "5e1afb0d9ccd",
-   "company": "TikTok",
-   "title": "Software Engineer Intern, Shoot Experience Optimization",
-   "url": "https://go.vansh.nyc/69",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": 1785853266,
-   "source": "vanshb03",
-   "category": "",
    "first_seen": 1792931805,
    "us": true,
    "match": {
@@ -76832,9 +75759,6 @@
    "posted": 1785835207,
    "source": "SimplifyJobs",
    "category": "Software",
-   "also_on": [
-    "vanshb03"
-   ],
    "first_seen": 1790926137,
    "us": true,
    "match": {
@@ -76984,9 +75908,6 @@
    "posted": 1785824431,
    "source": "SimplifyJobs",
    "category": "Software",
-   "also_on": [
-    "vanshb03"
-   ],
    "first_seen": 1790926137,
    "us": true,
    "match": {
@@ -78265,10 +77186,6 @@
    "posted": 1785737701,
    "source": "SimplifyJobs",
    "category": "Software",
-   "also_on": [
-    "vanshb03",
-    "vanshb03"
-   ],
    "first_seen": 1790926137,
    "us": true,
    "match": {
@@ -78432,8 +77349,7 @@
     "SimplifyJobs",
     "SimplifyJobs",
     "SimplifyJobs",
-    "SimplifyJobs",
-    "vanshb03"
+    "SimplifyJobs"
    ],
    "first_seen": 1790926137,
    "us": true,
@@ -79721,6 +78637,7 @@
    "source": "SimplifyJobs",
    "category": "Quant",
    "also_on": [
+    "vanshb03",
     "vanshb03"
    ],
    "first_seen": 1790926137,
@@ -80254,43 +79171,6 @@
     ]
    },
    "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "4cec366ded09",
-   "company": "Jump Trading",
-   "title": "Campus Quantitative Researcher Intern - PhD",
-   "url": "https://boards.greenhouse.io/embed/job_app?token=8049938",
-   "locations": [
-    "Chicago, IL",
-    "NYC"
-   ],
-   "posted": 1783549628,
-   "source": "SimplifyJobs",
-   "category": "Quant",
-   "also_on": [
-    "SimplifyJobs",
-    "SimplifyJobs",
-    "SimplifyJobs",
-    "SimplifyJobs",
-    "SimplifyJobs",
-    "SimplifyJobs",
-    "SimplifyJobs",
-    "SimplifyJobs"
-   ],
-   "first_seen": 1790926137,
-   "us": true,
-   "match": {
-    "score": 0,
-    "label": "Low",
-    "reasons": [
-     "Quant category -6",
-     "title: phd -30"
-    ]
-   },
-   "flags": [
-    "grad-level"
-   ],
    "has_description": false
   },
   {
@@ -81707,36 +80587,6 @@
     "label": "Low",
     "reasons": [
      "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "e0d6d6ac4ae7",
-   "company": "Jewelers Mutual Group",
-   "title": "Data Science Intern",
-   "url": "https://recruiting.ultipro.com/JEW1003JEWEL/JobBoard/1ddbeeda-8206-7c8c-a849-dd0e865383de/OpportunityDetail?opportunityId=31935864-401f-416a-9671-92af3d294895",
-   "locations": [
-    "Neenah, WI"
-   ],
-   "posted": 1760724439,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
-   "also_on": [
-    "SimplifyJobs",
-    "SimplifyJobs",
-    "SimplifyJobs",
-    "vanshb03",
-    "vanshb03"
-   ],
-   "first_seen": 1795249203,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "AI/ML/Data category +4"
     ]
    },
    "flags": [],
