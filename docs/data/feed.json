@@ -1,5 +1,5 @@
 {
- "generated_at": 1797070183,
+ "generated_at": 1797138951,
  "term": "Summer 2027",
  "sources": [
   {
@@ -7,14 +7,14 @@
    "kind": "Community tracker (GitHub)",
    "url": "https://github.com/SimplifyJobs/Summer2027-Internships",
    "ok": true,
-   "count": 2404
+   "count": 2407
   },
   {
    "name": "vanshb03",
    "kind": "Community tracker (GitHub)",
    "url": "https://github.com/vanshb03/Summer2027-Internships",
    "ok": true,
-   "count": 2267
+   "count": 2278
   },
   {
    "name": "Greenhouse (SpaceX)",
@@ -54,7 +54,7 @@
    "error": "HTTP Error 429: Too Many Requests"
   }
  ],
- "count": 3414,
+ "count": 3420,
  "postings": [
   {
    "id": "585ded9eff37",
@@ -75,6 +75,77 @@
     "reasons": [
      "Product category -10"
     ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "41c4525fdf6d",
+   "company": "Terranova",
+   "title": "Controls/Robotics Intern",
+   "url": "https://jobs.ashbyhq.com/terranova/f4c1bbd8-da21-43a5-918f-bd25aa841656/application?embed=true",
+   "locations": [
+    "Berkeley, CA"
+   ],
+   "posted": 1797033600,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1797138951,
+   "us": true,
+   "match": {
+    "score": 67,
+    "label": "Medium",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: robotics",
+     "title: controls"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "df6912242794",
+   "company": "Terranova",
+   "title": "Embedded Systems Engineer Intern - Summer 2027",
+   "url": "https://jobs.ashbyhq.com/terranova/8d28627e-0828-4acc-833d-cf53c4cce31f/application?embed=true",
+   "locations": [
+    "Berkeley, CA"
+   ],
+   "posted": 1797033600,
+   "source": "SimplifyJobs",
+   "category": "Hardware",
+   "first_seen": 1797138951,
+   "us": true,
+   "match": {
+    "score": 75,
+    "label": "High",
+    "reasons": [
+     "Hardware category +18",
+     "title: embedded",
+     "title: systems engineer"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "93b814fa053e",
+   "company": "Venerable",
+   "title": "IT Intern",
+   "url": "https://go.vansh.nyc/1YV",
+   "locations": [
+    "West Chester, PA"
+   ],
+   "posted": 1797033600,
+   "source": "vanshb03",
+   "category": "",
+   "first_seen": 1794557143,
+   "us": true,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
    },
    "flags": [],
    "has_description": false
@@ -275,6 +346,9 @@
    "posted": 1797019624,
    "source": "vanshb03",
    "category": "",
+   "also_on": [
+    "vanshb03"
+   ],
    "first_seen": 1797070183,
    "us": true,
    "match": {
@@ -859,30 +933,6 @@
     "score": 35,
     "label": "Low",
     "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "9a41f4d92aa2",
-   "company": "Planet Labs",
-   "title": "Software Engineer Intern - Enterprise AI",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8448489",
-   "locations": [
-    "SF"
-   ],
-   "posted": 1796951670,
-   "source": "SimplifyJobs",
-   "category": "Software",
-   "first_seen": 1797006557,
-   "us": true,
-   "match": {
-    "score": 49,
-    "label": "Low",
-    "reasons": [
-     "Software category +10",
-     "title: software"
-    ]
    },
    "flags": [],
    "has_description": false
@@ -1778,6 +1828,9 @@
    "posted": 1796947200,
    "source": "vanshb03",
    "category": "",
+   "also_on": [
+    "vanshb03"
+   ],
    "first_seen": 1795078324,
    "us": true,
    "match": {
@@ -1786,6 +1839,29 @@
     "reasons": [
      "title: software",
      "title: agent"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "84811b9d6817",
+   "company": "WGU",
+   "title": "Software Product Intern",
+   "url": "https://go.vansh.nyc/1YP",
+   "locations": [
+    "Salt Lake City, UT"
+   ],
+   "posted": 1796947200,
+   "source": "vanshb03",
+   "category": "",
+   "first_seen": 1794557143,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "title: software"
     ]
    },
    "flags": [],
@@ -3684,9 +3760,6 @@
    "posted": 1796860800,
    "source": "vanshb03",
    "category": "",
-   "also_on": [
-    "vanshb03"
-   ],
    "first_seen": 1794516810,
    "us": true,
    "match": {
@@ -7865,32 +7938,6 @@
    "has_description": false
   },
   {
-   "id": "0ebe6e7d3f4b",
-   "company": "Northrop Grumman",
-   "title": "AI and Data Analyst Intern",
-   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-AI-and-Data-Analyst-Intern---Falls-Church-VA_R10263262",
-   "locations": [
-    "Falls Church, VA"
-   ],
-   "posted": 1796601600,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
-   "also_on": [
-    "vanshb03"
-   ],
-   "first_seen": 1796698883,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "AI/ML/Data category +4"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "f3e3581d6fba",
    "company": "Underwriters Laboratories",
    "title": "Data Science Intern",
@@ -8161,6 +8208,27 @@
     "reasons": [
      "title: software"
     ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "d2d32c3b1e10",
+   "company": "Northrop Grumman",
+   "title": "AI and Data Analyst Intern",
+   "url": "https://go.vansh.nyc/1UI",
+   "locations": [
+    "Falls Church, VA"
+   ],
+   "posted": 1796601600,
+   "source": "vanshb03",
+   "category": "",
+   "first_seen": 1797138951,
+   "us": true,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
    },
    "flags": [],
    "has_description": false
@@ -9636,6 +9704,29 @@
     "label": "Low",
     "reasons": [
      "Software category +10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "86d878853329",
+   "company": "Cantor Fitzgerald",
+   "title": "FPGA Technology Intern",
+   "url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250628",
+   "locations": [
+    "NYC"
+   ],
+   "posted": 1796342158,
+   "source": "SimplifyJobs",
+   "category": "Hardware",
+   "first_seen": 1797138951,
+   "us": true,
+   "match": {
+    "score": 53,
+    "label": "Medium",
+    "reasons": [
+     "Hardware category +18"
     ]
    },
    "flags": [],
@@ -24560,6 +24651,7 @@
    "source": "vanshb03",
    "category": "",
    "also_on": [
+    "vanshb03",
     "vanshb03"
    ],
    "first_seen": 1794557143,
@@ -24583,6 +24675,9 @@
    "posted": 1794542931,
    "source": "vanshb03",
    "category": "",
+   "also_on": [
+    "vanshb03"
+   ],
    "first_seen": 1794557143,
    "us": true,
    "match": {
@@ -24607,6 +24702,7 @@
    "source": "vanshb03",
    "category": "",
    "also_on": [
+    "vanshb03",
     "vanshb03"
    ],
    "first_seen": 1794557143,
@@ -24654,6 +24750,7 @@
    "source": "vanshb03",
    "category": "",
    "also_on": [
+    "vanshb03",
     "vanshb03"
    ],
    "first_seen": 1794557143,
@@ -24678,6 +24775,7 @@
    "source": "vanshb03",
    "category": "",
    "also_on": [
+    "vanshb03",
     "vanshb03"
    ],
    "first_seen": 1794557143,
@@ -25617,6 +25715,7 @@
    "source": "vanshb03",
    "category": "",
    "also_on": [
+    "vanshb03",
     "vanshb03"
    ],
    "first_seen": 1794601850,
@@ -25691,6 +25790,7 @@
    "source": "vanshb03",
    "category": "",
    "also_on": [
+    "vanshb03",
     "vanshb03"
    ],
    "first_seen": 1794601850,
@@ -26075,6 +26175,7 @@
    "source": "SimplifyJobs",
    "category": "AI/ML/Data",
    "also_on": [
+    "vanshb03",
     "vanshb03",
     "vanshb03",
     "vanshb03"
@@ -56788,31 +56889,6 @@
    "has_description": false
   },
   {
-   "id": "3e027f5600c5",
-   "company": "General Motors",
-   "title": "Software Engineer Intern - AV/AI Platform",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/GM-Automation---Sunnyvale---GM-Automation---Sunnyvale/XMLNAME-2027-Summer-Intern---Software-Engineer--AV-AI-Platform_JR-202621696",
-   "locations": [
-    "Sunnyvale, CA",
-    "Warren, MI"
-   ],
-   "posted": 1790899200,
-   "source": "SimplifyJobs",
-   "category": "Software",
-   "first_seen": 1791009386,
-   "us": true,
-   "match": {
-    "score": 49,
-    "label": "Low",
-    "reasons": [
-     "Software category +10",
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "5b9345aba894",
    "company": "CACI",
    "title": "Software Development Intern",
@@ -61081,6 +61157,32 @@
    "has_description": false
   },
   {
+   "id": "52bd59da5da2",
+   "company": "Tyler Technologies",
+   "title": "Software Development Intern - Summer 2027",
+   "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false",
+   "locations": [
+    "Yarmouth, ME",
+    "Orono, ME",
+    "Falmouth, ME"
+   ],
+   "posted": 1790029561,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1791216490,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "44b8a20e60e5",
    "company": "Tyler Technologies",
    "title": "Software Development Intern",
@@ -61487,6 +61589,32 @@
    "flags": [
     "grad-level"
    ],
+   "has_description": false
+  },
+  {
+   "id": "9f446923516b",
+   "company": "Marvell",
+   "title": "Test Engineering Intern",
+   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Test-Engineering-Intern--BS---Summer-2027_2604537",
+   "locations": [
+    "Irvine, CA",
+    "Santa Clara, CA",
+    "Westlake Village, CA"
+   ],
+   "posted": 1789948800,
+   "source": "SimplifyJobs",
+   "category": "Hardware",
+   "first_seen": 1793056201,
+   "us": true,
+   "match": {
+    "score": 61,
+    "label": "Medium",
+    "reasons": [
+     "Hardware category +18",
+     "title: test engineering"
+    ]
+   },
+   "flags": [],
    "has_description": false
   },
   {
@@ -64883,6 +65011,30 @@
      "Hardware category +18",
      "title: hardware",
      "title: infrastructure"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "77824d7ba075",
+   "company": "Formlabs",
+   "title": "Hardware R&D Engineering Intern",
+   "url": "https://careers.formlabs.com/job/8172394/apply/?gh_jid=8172394",
+   "locations": [
+    "Somerville, MA"
+   ],
+   "posted": 1789353861,
+   "source": "SimplifyJobs",
+   "category": "Hardware",
+   "first_seen": 1797138951,
+   "us": true,
+   "match": {
+    "score": 61,
+    "label": "Medium",
+    "reasons": [
+     "Hardware category +18",
+     "title: hardware"
     ]
    },
    "flags": [],
