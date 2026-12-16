@@ -1,28 +1,21 @@
-# Internship feed run 2026-12-15 14:41 UTC
+# Internship feed run 2026-12-16 08:56 UTC
 
-## 142 new postings
+## 80 new postings
 
 | Match | Company | Role | Location |
 |---|---|---|---|
-| High (75) | Tesla | [Content Integration Engineer Intern - Vehicle Firmware](https://www.tesla.com/careers/search/job/292993) | Palo Alto, CA |
-| High (75) | Infleqtion | [Embedded Systems Intern - Hardware Acceleration for QEC](https://apply.workable.com/coldquanta/j/588EF5FDD7/apply) | Madison, WI, Chicago, IL |
-| High (71) | Tesla | [Embedded Software Engineer Intern - High Voltage Systems](https://www.tesla.com/careers/search/job/283996) | Palo Alto, CA |
-| Medium (69) | York Space Systems | [Space Vehicle Electrical Engineer Intern](https://jobs.dayforcehcm.com/en-US/yss/CANDIDATEPORTAL/jobs/4730) | Greenwood Village, CO |
-| Medium (67) | Infleqtion | [Embedded Systems Intern - Time-Sensitive Networks](https://apply.workable.com/coldquanta/j/08C5925B21/apply) | Madison, WI, Chicago, IL |
-| Medium (67) | Infleqtion | [Embedded Systems Intern - Distributed Online Decoders](https://apply.workable.com/coldquanta/j/27D1E1EC6A/apply) | Madison, WI, Chicago, IL |
-| Medium (61) | HiArc | [Electrical Engineer Intern](https://jobs.dayforcehcm.com/en-US/twentysixd/KMCAREERSITE/jobs/8496) | Merrimack, NH |
-| Medium (61) | DMC Engineering | [Test Systems Engineer Intern](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5510719008) | Seattle, WA |
-| Medium (57) | HiArc | [Software Engineering Intern](https://jobs.dayforcehcm.com/en-US/twentysixd/KMCAREERSITE/jobs/10123) | Merrimack, NH |
-| Medium (57) | Celestica | [Student Intern - Software & Hardware Engineer](https://careers.celestica.com/job/Austin-Student-Intern,-Software-&-Hardware-Engineer-TX-73301/1450863433/?ats=successfactors) | Austin, TX |
-| Medium (53) | 7-Eleven | [Robotics Engineer Intern](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Robotics-Engineering-Intern_R26_5977) | Irving, TX |
-| Medium (53) | General Dynamics Mission Systems | [Digital Engineering Intern](https://careers-gdms.icims.com/jobs/75273/job?mobile=true&needsRedirect=false) | Canonsburg, PA |
-| Medium (53) | Parsons | [Computer Engineer Intern](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Computer-Engineer-Internship--Summer-2027-_R189637) | Huntsville, AL |
-| Medium (53) | Microsoft | [Research Intern - Data Accelerator Pathfinding](https://apply.careers.microsoft.com/careers/job/1970393557138196) | Hillsboro, OR, Mountain View, CA |
-| Medium (53) | Skydio | [Camera Systems Engineering Intern](https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52/application?embed=true) | San Mateo, CA |
-| Medium (53) | Nokia | [Photonic Test Co-op](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42685) | NYC |
-| Medium (53) | Infleqtion | [QGG Intern](https://apply.workable.com/coldquanta/j/7AB448C2A1/apply) | Louisville, KY |
-| Medium (53) | Infleqtion | [Quantum Physicist Intern](https://apply.workable.com/coldquanta/j/084601DB2C/apply) | Madison, WI |
-| Medium (53) | Infleqtion | [Test Automation Engineer Intern](https://apply.workable.com/coldquanta/j/22DA2E4F8D/apply) | Louisville, CO |
+| High (71) | Collaborative Robotics | [Software Engineer Intern - Autonomy](https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0/application?embed=true) | Santa Clara, CA |
+| Medium (63) | Collaborative Robotics | [Software Engineer Intern - Agentic Robotics](https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5/application?embed=true) | Santa Clara, CA |
+| Medium (63) | Collaborative Robotics | [Software Engineer Intern - Rising Senior Undergraduate - Agentic Robotics](https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686/application?embed=true) | Santa Clara, CA |
+| Medium (61) | nLIGHT | [Electrical Engineering Intern](https://jobs.jobvite.com/nlight/job/oYfaBfwI?nl=1&nl=1&fr=false) | Camas, WA |
+| Medium (57) | RFA Engineering | [Software Engineer Intern](https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=1037753a-6f29-4796-93b0-ca64925643cc) | Dubuque, IA |
+| Medium (57) | Shield AI | [Software Engineer Co-op - Hardware Test](https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333/application?embed=true) | Seattle, WA |
+| Medium (57) | Intuitive Surgical | [Manufacturing Software Engineer Intern](https://jobs.smartrecruiters.com/Intuitive/744000167342199) | Sunnyvale, CA |
+| Medium (53) | onsemi | [Mask Design Automation Intern](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507474) | Allen, TX |
+| Medium (53) | Marvell | [Switch Architecture Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Switch-Architecture-Intern--MS---Summer-2027_2604422) | Santa Clara, CA |
+| Medium (53) | Pacific Northwest National Laboratory | [NSIP Undergraduate Intern - Physical Detection Systems & Deployment](https://careers.pnnl.gov/jobs/16091?icims=1&lang=en-us) | Seattle, WA, Richland, WA |
+| Medium (53) | onsemi | [Semiconductor Device Engineering Intern](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506291) | Scottsdale, AZ |
+| Medium (53) | Anduril | [2027 Program Manager Intern](https://boards.greenhouse.io/andurilindustries/jobs/5286702007?gh_jid=5286702007) | Honolulu, Hawaii, United States |
 
 ## Sources that failed
 
