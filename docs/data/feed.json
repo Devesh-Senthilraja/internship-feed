@@ -1,5 +1,5 @@
 {
- "generated_at": 1797411379,
+ "generated_at": 1797457717,
  "term": "Summer 2027",
  "sources": [
   {
@@ -7,14 +7,14 @@
    "kind": "Community tracker (GitHub)",
    "url": "https://github.com/SimplifyJobs/Summer2027-Internships",
    "ok": true,
-   "count": 2463
+   "count": 2492
   },
   {
    "name": "vanshb03",
    "kind": "Community tracker (GitHub)",
    "url": "https://github.com/vanshb03/Summer2027-Internships",
    "ok": true,
-   "count": 2387
+   "count": 2403
   },
   {
    "name": "Greenhouse (SpaceX)",
@@ -28,7 +28,7 @@
    "kind": "Company board (Greenhouse)",
    "url": "https://job-boards.greenhouse.io/andurilindustries",
    "ok": true,
-   "count": 35
+   "count": 37
   },
   {
    "name": "Greenhouse (Relativity Space)",
@@ -54,8 +54,574 @@
    "error": "HTTP Error 429: Too Many Requests"
   }
  ],
- "count": 3530,
+ "count": 3566,
  "postings": [
+  {
+   "id": "e869aed76c25",
+   "company": "Anduril",
+   "title": "Software Engineer Intern, Connected Warfare",
+   "url": "https://go.vansh.nyc/22Z",
+   "locations": [
+    "Washington, DC"
+   ],
+   "posted": 1797455904,
+   "source": "vanshb03",
+   "category": "",
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "229b9560d2fc",
+   "company": "Red Bull",
+   "title": "Data Analytics & CRM Intern",
+   "url": "https://go.vansh.nyc/230",
+   "locations": [
+    "Harrison, NJ"
+   ],
+   "posted": 1797455904,
+   "source": "vanshb03",
+   "category": "",
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "9a85f635f0d1",
+   "company": "Anduril",
+   "title": "2027 Software Engineer Intern - Connected Warfare",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007",
+   "locations": [
+    "Washington, District of Columbia, United States"
+   ],
+   "posted": 1797455768,
+   "source": "Greenhouse (Anduril)",
+   "category": "",
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 54,
+    "label": "Medium",
+    "reasons": [
+     "desc: autonomy",
+     "desc: c++",
+     "desc: computer vision",
+     "desc: sensor",
+     "title: software",
+     "desc: python",
+     "desc: java",
+     "desc: security",
+     "desc: infrastructure",
+     "desc: tools"
+    ]
+   },
+   "flags": [
+    "export-control / U.S. person"
+   ],
+   "has_description": true
+  },
+  {
+   "id": "9f906ec66c92",
+   "company": "Microsoft",
+   "title": "Security Research Intern, SPEAR Team",
+   "url": "https://go.vansh.nyc/232",
+   "locations": [
+    "Redmond, WA"
+   ],
+   "posted": 1797454840,
+   "source": "vanshb03",
+   "category": "",
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "title: security"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "bde11354eacb",
+   "company": "Barracuda Networks",
+   "title": "Data Engineer Intern",
+   "url": "https://jobs.jobvite.com/barracuda-networks-inc/job/otqcBfwq?nl=1&nl=1&fr=false",
+   "locations": [
+    "Campbell, CA"
+   ],
+   "posted": 1797451035,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "33b0cf9312c9",
+   "company": "Nokia",
+   "title": "Machine Learning & AI Intern",
+   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42732",
+   "locations": [
+    "New Providence, NJ"
+   ],
+   "posted": 1797451027,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "62c41c3806eb",
+   "company": "Microsoft",
+   "title": "Research Intern - Multiple Teams",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138809",
+   "locations": [
+    "Cambridge, UK"
+   ],
+   "posted": 1797450188,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1797457717,
+   "us": false,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "739077ed7997",
+   "company": "Port Authority NY NJ",
+   "title": "Summer Intern - Data Analytics & Digital Products",
+   "url": "https://jobs.jobvite.com/panynj/job/ok3dBfwV?nl=1&nl=1&fr=false",
+   "locations": [
+    "NYC"
+   ],
+   "posted": 1797449946,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "b8fcc8a06a49",
+   "company": "Synopsys",
+   "title": "R&D Engineering Intern",
+   "url": "https://synopsys.avature.net/careers/JobDetail/20028",
+   "locations": [
+    "Sunnyvale, CA"
+   ],
+   "posted": 1797449009,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 45,
+    "label": "Low",
+    "reasons": [
+     "Software category +10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "ec00f739a0bb",
+   "company": "Salesforce",
+   "title": "Finance Intern - Finance Operations Associate",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-1",
+   "locations": [
+    "Indianapolis, IN",
+    "Atlanta, GA"
+   ],
+   "posted": 1797448867,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "also_on": [
+    "SimplifyJobs"
+   ],
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 9,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: finance -30"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "ccad2b37c369",
+   "company": "Samsung Research America",
+   "title": "Speech Research Intern - ASR Interpretability",
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983802002",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "posted": 1797448611,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "1c281096609c",
+   "company": "Amtrak",
+   "title": "System Engineer Intern",
+   "url": "https://careers.amtrak.com/job/Wilmington-Summer-2027-System-Engineer-Intern-90413059-Wilmington-DE-19801/1444775700/?ats=successfactors",
+   "locations": [
+    "Wilmington, DE"
+   ],
+   "posted": 1797448444,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 45,
+    "label": "Low",
+    "reasons": [
+     "Software category +10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "1390c81a54cb",
+   "company": "Anduril",
+   "title": "2027 Product Sourcing Engineer Intern",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5296461007?gh_jid=5296461007",
+   "locations": [
+    "Bellevue, Washington, United States; Costa Mesa, California, United States"
+   ],
+   "posted": 1797447777,
+   "source": "Greenhouse (Anduril)",
+   "category": "",
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 53,
+    "label": "Medium",
+    "reasons": [
+     "desc: autonomy",
+     "desc: hardware",
+     "desc: computer vision",
+     "desc: sensor",
+     "desc: manufacturing",
+     "desc: mechanical",
+     "desc: simulation",
+     "desc: security",
+     "desc: network"
+    ]
+   },
+   "flags": [
+    "export-control / U.S. person"
+   ],
+   "has_description": true
+  },
+  {
+   "id": "48ba2465506d",
+   "company": "Renesas Electronics",
+   "title": "Design Verification Intern",
+   "url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000167507959",
+   "locations": [
+    "Duluth, GA"
+   ],
+   "posted": 1797447712,
+   "source": "SimplifyJobs",
+   "category": "Hardware",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 53,
+    "label": "Medium",
+    "reasons": [
+     "Hardware category +18"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "203d66a82246",
+   "company": "The Wonderful Company",
+   "title": "Corporate Social Responsibility Intern - Health and Wellness Data and Analytics",
+   "url": "https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167501518",
+   "locations": [
+    "Shafter, CA",
+    "LA"
+   ],
+   "posted": 1797445586,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "b55fb02ef648",
+   "company": "TikTok",
+   "title": "Software Engineer Intern - Video-on-Demand Algorithm",
+   "url": "https://lifeattiktok.com/search/7670281449669790005",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": 1797439049,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "970705d177f2",
+   "company": "Arthrex",
+   "title": "3D Application Developer Intern",
+   "url": "https://careers.arthrex.com/NorthAmerica/job/Naples-3D-Application-Developer-Intern-FL-34108/1373643257/?ats=successfactors",
+   "locations": [
+    "Naples, FL"
+   ],
+   "posted": 1797437253,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 45,
+    "label": "Low",
+    "reasons": [
+     "Software category +10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "a7bab2afcd65",
+   "company": "CareSource",
+   "title": "AI Healthcare Operations Intern",
+   "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126",
+   "locations": [
+    "Remote in USA"
+   ],
+   "posted": 1797436460,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 45,
+    "label": "Low",
+    "reasons": [
+     "Software category +10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "ac41b049c994",
+   "company": "Cantor Fitzgerald",
+   "title": "UK Technology Intern - FMX",
+   "url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250937",
+   "locations": [
+    "London, UK"
+   ],
+   "posted": 1797436132,
+   "source": "SimplifyJobs",
+   "category": "Hardware",
+   "first_seen": 1797457717,
+   "us": false,
+   "match": {
+    "score": 53,
+    "label": "Medium",
+    "reasons": [
+     "Hardware category +18"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "8f1223f52e38",
+   "company": "Nokia",
+   "title": "Radio Frequency Integrated Circuit Research Co-op",
+   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42879",
+   "locations": [
+    "New Providence, NJ"
+   ],
+   "posted": 1797435163,
+   "source": "SimplifyJobs",
+   "category": "Hardware",
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 53,
+    "label": "Medium",
+    "reasons": [
+     "Hardware category +18"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "d30c207515fa",
+   "company": "Synopsys",
+   "title": "AI Engineering Intern",
+   "url": "https://synopsys.avature.net/careers/JobDetail/20043",
+   "locations": [
+    "Mississauga, ON, Canada"
+   ],
+   "posted": 1797435149,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1797457717,
+   "us": false,
+   "match": {
+    "score": 45,
+    "label": "Low",
+    "reasons": [
+     "Software category +10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "3a9353aee3e4",
+   "company": "Cencora",
+   "title": "IT Software Development Intern",
+   "url": "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039",
+   "locations": [
+    "Conshohocken, PA"
+   ],
+   "posted": 1797434951,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "97b41b995114",
+   "company": "Nokia",
+   "title": "Summer Research Intern",
+   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42875",
+   "locations": [
+    "United Kingdom"
+   ],
+   "posted": 1797415489,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1797457717,
+   "us": false,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
   {
    "id": "e6ef8ce8f0d4",
    "company": "Intuitive",
@@ -67,6 +633,9 @@
    "posted": 1797384309,
    "source": "vanshb03",
    "category": "",
+   "also_on": [
+    "vanshb03"
+   ],
    "first_seen": 1797411379,
    "us": true,
    "match": {
@@ -101,27 +670,6 @@
      "title: manufacturing",
      "title: software"
     ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "10a310637297",
-   "company": "Lucid Motors",
-   "title": "IT Applications Engineering Intern",
-   "url": "https://go.vansh.nyc/22a",
-   "locations": [
-    "Newark, CA"
-   ],
-   "posted": 1797383409,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1797411379,
-   "us": true,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
    },
    "flags": [],
    "has_description": false
@@ -244,32 +792,6 @@
    "has_description": false
   },
   {
-   "id": "91e3db88e5c2",
-   "company": "WPS Health Solutions",
-   "title": "Data Analyst Intern",
-   "url": "https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8",
-   "locations": [
-    "Madison, WI"
-   ],
-   "posted": 1797379315,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
-   "also_on": [
-    "vanshb03"
-   ],
-   "first_seen": 1797411379,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "AI/ML/Data category +4"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "9b50c57bb2c0",
    "company": "Collaborative Robotics",
    "title": "Software Engineer Intern - Agentic Robotics",
@@ -368,6 +890,472 @@
      "title: autonomy",
      "title: software"
     ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "7f5fefe7a3ff",
+   "company": "HUD",
+   "title": "Research Engineer Intern",
+   "url": "https://jobs.ashbyhq.com/hud/5e86e5e2-6b0a-41fd-b186-631b267a9cb6/application?embed=true",
+   "locations": [
+    "SF",
+    "Singapore"
+   ],
+   "posted": 1797379200,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "8656c85bd4bf",
+   "company": "Crane Co.",
+   "title": "Test Engineer Intern - Electrical Test",
+   "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Burbank-California/Test-Engineering-Intern--Electrical-Test-_JR103012",
+   "locations": [
+    "Burbank, CA"
+   ],
+   "posted": 1797379200,
+   "source": "SimplifyJobs",
+   "category": "Hardware",
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 69,
+    "label": "Medium",
+    "reasons": [
+     "Hardware category +18",
+     "title: electrical",
+     "title: test engineer"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "fa18f03327e8",
+   "company": "Caterpillar",
+   "title": "Product Management Intern",
+   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Peterborough-United-Kingdom/Product-Management---12-Month-Placement-Scheme_R0000388673",
+   "locations": [
+    "Peterborough, UK"
+   ],
+   "posted": 1797379200,
+   "source": "SimplifyJobs",
+   "category": "Product",
+   "first_seen": 1797457717,
+   "us": false,
+   "match": {
+    "score": 25,
+    "label": "Low",
+    "reasons": [
+     "Product category -10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "c7c708e75c3e",
+   "company": "T-Mobile",
+   "title": "AI Engineering Intern",
+   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-AI-Engineering-Intern_REQ385419",
+   "locations": [
+    "Overland Park, KS"
+   ],
+   "posted": 1797379200,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "e3944580bb1a",
+   "company": "T-Mobile",
+   "title": "AI Product Innovation Intern",
+   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135",
+   "locations": [
+    "Bellevue, WA"
+   ],
+   "posted": 1797379200,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 45,
+    "label": "Low",
+    "reasons": [
+     "Software category +10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "307eb3ec7fa0",
+   "company": "TD Bank",
+   "title": "Technology Industry Placement Intern",
+   "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Belfast-United-Kingdom/XMLNAME-2027-Technology-Industry-Placement---Belfast--12-Month-Placement-_R_1528160",
+   "locations": [
+    "Belfast, UK"
+   ],
+   "posted": 1797379200,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1797457717,
+   "us": false,
+   "match": {
+    "score": 45,
+    "label": "Low",
+    "reasons": [
+     "Software category +10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "fa7b68b73661",
+   "company": "Nightwing Intelligence Solutions",
+   "title": "Software Developer Intern/Co-op",
+   "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348",
+   "locations": [
+    "Huntsville, AL"
+   ],
+   "posted": 1797379200,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "a3f3abe0a145",
+   "company": "Genentech",
+   "title": "2027 Summer Intern - AI Biology & Translation",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-Biology---Translation--AIBT-_202612-130999",
+   "locations": [
+    "South SF"
+   ],
+   "posted": 1797379200,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "7d52aabbbb7c",
+   "company": "Alexion",
+   "title": "Statistical Programming Intern",
+   "url": "https://astrazeneca.wd3.myworkdayjobs.com/alexion/job/US---Boston---MA/Summer-2027-Statistical-Programming-Intern_R-266761",
+   "locations": [
+    "Boston, MA"
+   ],
+   "posted": 1797379200,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 45,
+    "label": "Low",
+    "reasons": [
+     "Software category +10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "585e70b6225f",
+   "company": "Roche",
+   "title": "Digital Pathology Intern",
+   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern--Digital-Pathology_202611-130718",
+   "locations": [
+    "Santa Clara, CA"
+   ],
+   "posted": 1797379200,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "8635b3cab5eb",
+   "company": "CrowdStrike",
+   "title": "Marketing and Analytics Launch Intern",
+   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Marketing-and-Analytics-Launch-Intern_R30600",
+   "locations": [
+    "Redmond, WA",
+    "Sunnyvale, CA"
+   ],
+   "posted": 1797379200,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 9,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: marketing -30"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "762de149728b",
+   "company": "Royal Bank of Canada",
+   "title": "Data Analyst Intern",
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027--PH-N--Summer-Data-Analyst--8-months-_R-0000195115",
+   "locations": [
+    "Toronto, ON, Canada"
+   ],
+   "posted": 1797379200,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "also_on": [
+    "SimplifyJobs"
+   ],
+   "first_seen": 1797457717,
+   "us": false,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "609a35499bf7",
+   "company": "Royal Bank of Canada",
+   "title": "Technical Systems Analyst Co-op",
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-1",
+   "locations": [
+    "Toronto, ON, Canada"
+   ],
+   "posted": 1797379200,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1797457717,
+   "us": false,
+   "match": {
+    "score": 45,
+    "label": "Low",
+    "reasons": [
+     "Software category +10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "6c5de085848a",
+   "company": "Royal Bank of Canada",
+   "title": "Technical Systems Analyst Co-op - Technology & Operations",
+   "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-3",
+   "locations": [
+    "Toronto, ON, Canada"
+   ],
+   "posted": 1797379200,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1797457717,
+   "us": false,
+   "match": {
+    "score": 45,
+    "label": "Low",
+    "reasons": [
+     "Software category +10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "10a310637297",
+   "company": "Lucid Motors",
+   "title": "IT Applications Engineering Intern",
+   "url": "https://go.vansh.nyc/22a",
+   "locations": [
+    "Newark, CA"
+   ],
+   "posted": 1797379200,
+   "source": "vanshb03",
+   "category": "",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1797411379,
+   "us": true,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "db9dd810183c",
+   "company": "HUD",
+   "title": "Research Engineer Intern",
+   "url": "https://go.vansh.nyc/22y",
+   "locations": [
+    "San Francisco, CA"
+   ],
+   "posted": 1797379200,
+   "source": "vanshb03",
+   "category": "",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "a1fe37fa9ef6",
+   "company": "Riverside Research",
+   "title": "Cyber Scientist Intern",
+   "url": "https://go.vansh.nyc/22I",
+   "locations": [
+    "Beavercreek, OH"
+   ],
+   "posted": 1797379200,
+   "source": "vanshb03",
+   "category": "",
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "d9f06f3b7322",
+   "company": "Superhuman",
+   "title": "Machine Learning Research Intern",
+   "url": "https://go.vansh.nyc/22L",
+   "locations": [
+    "Toronto, Canada",
+    "New York, NY"
+   ],
+   "posted": 1797379200,
+   "source": "vanshb03",
+   "category": "",
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "title: machine learning"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "356464987ddd",
+   "company": "The Church of Jesus Christ of Latter-day Saints",
+   "title": "Data Scientist Intern",
+   "url": "https://go.vansh.nyc/22N",
+   "locations": [
+    "Salt Lake City, UT"
+   ],
+   "posted": 1797379200,
+   "source": "vanshb03",
+   "category": "",
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "58a7de0d3307",
+   "company": "UTA",
+   "title": "Data Reporting and Analytics Intern",
+   "url": "https://go.vansh.nyc/22S",
+   "locations": [
+    "Salt Lake City, UT"
+   ],
+   "posted": 1797379200,
+   "source": "vanshb03",
+   "category": "",
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
    },
    "flags": [],
    "has_description": false
@@ -660,6 +1648,9 @@
    "posted": 1797356601,
    "source": "vanshb03",
    "category": "",
+   "also_on": [
+    "vanshb03"
+   ],
    "first_seen": 1797411379,
    "us": true,
    "match": {
@@ -730,6 +1721,9 @@
    "posted": 1797355286,
    "source": "vanshb03",
    "category": "",
+   "also_on": [
+    "vanshb03"
+   ],
    "first_seen": 1797411379,
    "us": true,
    "match": {
@@ -958,6 +1952,9 @@
    "posted": 1797339809,
    "source": "vanshb03",
    "category": "",
+   "also_on": [
+    "vanshb03"
+   ],
    "first_seen": 1797411379,
    "us": true,
    "match": {
@@ -979,6 +1976,9 @@
    "posted": 1797317811,
    "source": "vanshb03",
    "category": "",
+   "also_on": [
+    "vanshb03"
+   ],
    "first_seen": 1797411379,
    "us": true,
    "match": {
@@ -1130,6 +2130,30 @@
     "label": "Medium",
     "reasons": [
      "Hardware category +18"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "a5c58d80d43d",
+   "company": "Twenty-Six Defense",
+   "title": "Electrical Engineer Intern",
+   "url": "https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10753",
+   "locations": [
+    "Roanoke, VA"
+   ],
+   "posted": 1797310800,
+   "source": "SimplifyJobs",
+   "category": "Hardware",
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 61,
+    "label": "Medium",
+    "reasons": [
+     "Hardware category +18",
+     "title: electrical"
     ]
    },
    "flags": [],
@@ -1799,6 +2823,9 @@
    "posted": 1797292800,
    "source": "SimplifyJobs",
    "category": "Software",
+   "also_on": [
+    "vanshb03"
+   ],
    "first_seen": 1797411379,
    "us": true,
    "match": {
@@ -1922,6 +2949,7 @@
    "source": "SimplifyJobs",
    "category": "Product",
    "also_on": [
+    "vanshb03",
     "vanshb03"
    ],
    "first_seen": 1797411379,
@@ -2038,33 +3066,6 @@
    "has_description": false
   },
   {
-   "id": "78a02cb97b09",
-   "company": "Businessolver",
-   "title": "Software Engineer Intern",
-   "url": "https://go.vansh.nyc/21z",
-   "locations": [
-    "Remote",
-    "United States"
-   ],
-   "posted": 1797292800,
-   "source": "vanshb03",
-   "category": "",
-   "also_on": [
-    "vanshb03"
-   ],
-   "first_seen": 1797411379,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "67024657f988",
    "company": "CACI",
    "title": "Software Development Engineer Intern",
@@ -2120,6 +3121,9 @@
    "posted": 1797292800,
    "source": "vanshb03",
    "category": "",
+   "also_on": [
+    "vanshb03"
+   ],
    "first_seen": 1797411379,
    "us": true,
    "match": {
@@ -2143,6 +3147,9 @@
    "posted": 1797292800,
    "source": "vanshb03",
    "category": "",
+   "also_on": [
+    "vanshb03"
+   ],
    "first_seen": 1797411379,
    "us": true,
    "match": {
@@ -2166,6 +3173,9 @@
    "posted": 1797292800,
    "source": "vanshb03",
    "category": "",
+   "also_on": [
+    "vanshb03"
+   ],
    "first_seen": 1797411379,
    "us": true,
    "match": {
@@ -2200,51 +3210,25 @@
    "has_description": false
   },
   {
-   "id": "86f73b28bd32",
-   "company": "Crocs",
-   "title": "Business Intelligence Intern",
-   "url": "https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Business-Intelligence-Intern-CO-80021/1458015800/?ats=successfactors",
-   "locations": [
-    "Broomfield, CO"
-   ],
-   "posted": 1797292432,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
-   "first_seen": 1797345708,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "AI/ML/Data category +4"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "28226a31ea3f",
+   "id": "8ef08018294e",
    "company": "Crocs",
    "title": "Applied AI Intern",
-   "url": "https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Applied-AI-Intern-CO-80021/1458018500/?ats=successfactors",
+   "url": "https://go.vansh.nyc/20w",
    "locations": [
     "Broomfield, CO"
    ],
    "posted": 1797292413,
-   "source": "SimplifyJobs",
-   "category": "Software",
+   "source": "vanshb03",
+   "category": "",
    "also_on": [
-    "vanshb03",
     "vanshb03"
    ],
-   "first_seen": 1797345708,
+   "first_seen": 1797457717,
    "us": true,
    "match": {
-    "score": 45,
+    "score": 35,
     "label": "Low",
-    "reasons": [
-     "Software category +10"
-    ]
+    "reasons": []
    },
    "flags": [],
    "has_description": false
@@ -2564,6 +3548,27 @@
     "reasons": [
      "title: software"
     ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "7cf825ebf305",
+   "company": "Smartsheet Job Ads",
+   "title": "Revenue Operations Analytics Intern",
+   "url": "https://go.vansh.nyc/22w",
+   "locations": [
+    "Bellevue, WA"
+   ],
+   "posted": 1797286323,
+   "source": "vanshb03",
+   "category": "",
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
    },
    "flags": [],
    "has_description": false
@@ -3043,6 +4048,9 @@
    "posted": 1797268725,
    "source": "vanshb03",
    "category": "",
+   "also_on": [
+    "vanshb03"
+   ],
    "first_seen": 1797411379,
    "us": true,
    "match": {
@@ -3232,6 +4240,27 @@
     "reasons": [
      "Quant category -6"
     ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "141e3f2a91ce",
+   "company": "Institute for Building Technology and Safety",
+   "title": "AI Customer Contact Testing Intern",
+   "url": "https://go.vansh.nyc/231",
+   "locations": [
+    "Ashburn, VA"
+   ],
+   "posted": 1797245411,
+   "source": "vanshb03",
+   "category": "",
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
    },
    "flags": [],
    "has_description": false
@@ -4279,6 +5308,7 @@
    "source": "SimplifyJobs",
    "category": "Software",
    "also_on": [
+    "SimplifyJobs",
     "vanshb03",
     "vanshb03"
    ],
@@ -6268,20 +7298,17 @@
    "has_description": false
   },
   {
-   "id": "95c72d0a4934",
+   "id": "4be224b9db6f",
    "company": "Torch Technologies",
    "title": "Electrical Engineer Intern",
-   "url": "https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Electrical-Engineering-Intern---Summer-2027---Returning-Interns-Only_R2285",
+   "url": "https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Electrical-Engineering-Intern---Summer-2027---Returning-Interns-Only_R2286",
    "locations": [
     "Huntsville, AL"
    ],
    "posted": 1796947200,
    "source": "SimplifyJobs",
    "category": "Hardware",
-   "also_on": [
-    "SimplifyJobs"
-   ],
-   "first_seen": 1797070183,
+   "first_seen": 1797457717,
    "us": true,
    "match": {
     "score": 61,
@@ -8167,30 +9194,6 @@
     "label": "Low",
     "reasons": [
      "AI/ML/Data category +4"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "62768f3a9e50",
-   "company": "FormFactor",
-   "title": "Automation Software Engineer Intern",
-   "url": "https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Intern--Automation-Software-Engineer_JR101588",
-   "locations": [
-    "Livermore, CA"
-   ],
-   "posted": 1796860800,
-   "source": "SimplifyJobs",
-   "category": "Software",
-   "first_seen": 1797006557,
-   "us": true,
-   "match": {
-    "score": 49,
-    "label": "Low",
-    "reasons": [
-     "Software category +10",
-     "title: software"
     ]
    },
    "flags": [],
@@ -10186,33 +11189,6 @@
    "has_description": false
   },
   {
-   "id": "32019d614e51",
-   "company": "ViaSat",
-   "title": "Software Engineer Intern",
-   "url": "https://careers.viasat.com/jobs/12557?icims=1&lang=en-us",
-   "locations": [
-    "California",
-    "San Jose, CA",
-    "Carlsbad, CA",
-    "NYC"
-   ],
-   "posted": 1796765580,
-   "source": "SimplifyJobs",
-   "category": "Hardware",
-   "first_seen": 1796820828,
-   "us": true,
-   "match": {
-    "score": 57,
-    "label": "Medium",
-    "reasons": [
-     "Hardware category +18",
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "4a99df7bb244",
    "company": "LinkedIn",
    "title": "Information Security Engineering Intern, Detection and Response",
@@ -11008,6 +11984,29 @@
    "has_description": false
   },
   {
+   "id": "e57f722601b2",
+   "company": "Philo Labs",
+   "title": "Member of Technical Staff Intern",
+   "url": "https://jobs.ashbyhq.com/philolabs/1b8fea9c-5a1c-48af-b201-1fdd6c3f88a8/application?embed=true",
+   "locations": [
+    "SF"
+   ],
+   "posted": 1796688000,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "f12d4d17e69f",
    "company": "T-Mobile",
    "title": "Software Engineering Intern, AI & Data Intelligence",
@@ -11051,6 +12050,30 @@
     "reasons": [
      "title: software"
     ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "b38a9251c915",
+   "company": "Philo Labs",
+   "title": "Member of Technical Staff Intern",
+   "url": "https://go.vansh.nyc/22x",
+   "locations": [
+    "San Francisco, CA"
+   ],
+   "posted": 1796688000,
+   "source": "vanshb03",
+   "category": "",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
    },
    "flags": [],
    "has_description": false
@@ -11160,9 +12183,6 @@
    "posted": 1796684773,
    "source": "vanshb03",
    "category": "",
-   "also_on": [
-    "vanshb03"
-   ],
    "first_seen": 1796698883,
    "us": true,
    "match": {
@@ -13784,6 +14804,32 @@
    "has_description": false
   },
   {
+   "id": "667d25b2ca24",
+   "company": "Parsons",
+   "title": "Data Science Intern",
+   "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304",
+   "locations": [
+    "Huntsville, AL"
+   ],
+   "posted": 1796342400,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1796461868,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "8067ea9acafa",
    "company": "University Corporation for Atmospheric Research",
    "title": "Student Intern",
@@ -14107,27 +15153,6 @@
    "source": "vanshb03",
    "category": "",
    "first_seen": 1796461868,
-   "us": true,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "8a47589dcd4d",
-   "company": "Parsons",
-   "title": "Data Science Intern",
-   "url": "https://go.vansh.nyc/1Tm",
-   "locations": [
-    "Huntsville, AL"
-   ],
-   "posted": 1796342400,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1794383240,
    "us": true,
    "match": {
     "score": 35,
@@ -15710,6 +16735,9 @@
    "posted": 1796171481,
    "source": "vanshb03",
    "category": "",
+   "also_on": [
+    "vanshb03"
+   ],
    "first_seen": 1797411379,
    "us": false,
    "match": {
@@ -16079,29 +17107,6 @@
    "has_description": false
   },
   {
-   "id": "ce1792c15914",
-   "company": "Roche",
-   "title": "Product Definition Intern - Multiple Teams",
-   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Product-Definition----Roche-Diagnostic-Solution--RDS---Computational-Science-and-Informatics--CSI----Pathology-Lab-Solution_202611-130687",
-   "locations": [
-    "Santa Clara, CA"
-   ],
-   "posted": 1796169600,
-   "source": "SimplifyJobs",
-   "category": "Product",
-   "first_seen": 1796288954,
-   "us": true,
-   "match": {
-    "score": 25,
-    "label": "Low",
-    "reasons": [
-     "Product category -10"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "4134a10420c1",
    "company": "Revelyst",
    "title": "Marketing Analyst Intern",
@@ -16145,6 +17150,33 @@
      "Hardware category +18",
      "title: hardware",
      "title: electrical"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "91e3db88e5c2",
+   "company": "WPS Health Solutions",
+   "title": "Data Analyst Intern",
+   "url": "https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8",
+   "locations": [
+    "Madison, WI"
+   ],
+   "posted": 1796169600,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "also_on": [
+    "vanshb03",
+    "vanshb03"
+   ],
+   "first_seen": 1797411379,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
     ]
    },
    "flags": [],
@@ -17201,26 +18233,22 @@
   },
   {
    "id": "9b8f0105043d",
-   "company": "Podium Automation",
-   "title": "Software Engineer Intern",
-   "url": "https://go.vansh.nyc/1Rp",
+   "company": "UCAR - The University Corporation for Atmospheric Research",
+   "title": "Undergraduate Program for Engineering Research (SUPER) Intern, EOL",
+   "url": "https://go.vansh.nyc/1RP",
    "locations": [
-    "New York, NY"
+    "Boulder, CO",
+    "Broomfield, CO"
    ],
    "posted": 1796102050,
    "source": "vanshb03",
    "category": "",
-   "also_on": [
-    "vanshb03"
-   ],
    "first_seen": 1794342547,
    "us": true,
    "match": {
-    "score": 39,
+    "score": 35,
     "label": "Low",
-    "reasons": [
-     "title: software"
-    ]
+    "reasons": []
    },
    "flags": [],
    "has_description": false
@@ -18911,29 +19939,6 @@
    "company": "Signet Jewelers",
    "title": "Developer Intern",
    "url": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731",
-   "locations": [
-    "Dallas, TX"
-   ],
-   "posted": 1795996800,
-   "source": "SimplifyJobs",
-   "category": "Software",
-   "first_seen": 1796097370,
-   "us": true,
-   "match": {
-    "score": 45,
-    "label": "Low",
-    "reasons": [
-     "Software category +10"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "209b6f043e17",
-   "company": "Signet Jewelers",
-   "title": "AWS Developer Intern",
-   "url": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/AWS-Developer-Intern_REQ_84730-1",
    "locations": [
     "Dallas, TX"
    ],
@@ -20822,25 +21827,22 @@
   },
   {
    "id": "369ce9b8fa4b",
-   "company": "Nemours",
-   "title": "Information Security Intern",
-   "url": "https://go.vansh.nyc/21p",
+   "company": "Eulerity",
+   "title": "Finance Data Analyst Intern",
+   "url": "https://go.vansh.nyc/21P",
    "locations": [
-    "Jacksonville, FL"
+    "New York, NY"
    ],
    "posted": 1795537914,
    "source": "vanshb03",
    "category": "",
-   "also_on": [
-    "vanshb03"
-   ],
    "first_seen": 1797411379,
    "us": true,
    "match": {
-    "score": 39,
+    "score": 5,
     "label": "Low",
     "reasons": [
-     "title: security"
+     "title: finance -30"
     ]
    },
    "flags": [],
@@ -21872,30 +22874,6 @@
     "score": 35,
     "label": "Low",
     "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "600fe29289e5",
-   "company": "APEX Analytix",
-   "title": "Software Engineer Intern - Platform Tooling",
-   "url": "https://ats.rippling.com/apexanalytix-careers/jobs/0ab75bb7-08ee-403a-bbe5-3937bb948b19",
-   "locations": [
-    "Greensboro, NC"
-   ],
-   "posted": 1795448995,
-   "source": "SimplifyJobs",
-   "category": "Software",
-   "first_seen": 1795481954,
-   "us": true,
-   "match": {
-    "score": 49,
-    "label": "Low",
-    "reasons": [
-     "Software category +10",
-     "title: software"
-    ]
    },
    "flags": [],
    "has_description": false
@@ -25653,6 +26631,29 @@
    "has_description": true
   },
   {
+   "id": "e4bf305c6828",
+   "company": "Amazon",
+   "title": "Associate Delivery Consultant Intern - Professional Services A2C Delivery",
+   "url": "https://amazon.jobs/en/jobs/10572959/associate-delivery-consultant-intern-professional-services-a2c-delivery-2027",
+   "locations": [
+    "London, UK"
+   ],
+   "posted": 1795016709,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1797457717,
+   "us": false,
+   "match": {
+    "score": 45,
+    "label": "Low",
+    "reasons": [
+     "Software category +10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "faad9fdd4297",
    "company": "Medpace",
    "title": "Informatics Intern",
@@ -25693,29 +26694,6 @@
     "label": "Low",
     "reasons": [
      "AI/ML/Data category +4"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "72f2f374d81c",
-   "company": "Fanatics",
-   "title": "Product Intern",
-   "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4510585009",
-   "locations": [
-    "London, UK"
-   ],
-   "posted": 1794998317,
-   "source": "SimplifyJobs",
-   "category": "Product",
-   "first_seen": 1795037246,
-   "us": false,
-   "match": {
-    "score": 25,
-    "label": "Low",
-    "reasons": [
-     "Product category -10"
     ]
    },
    "flags": [],
@@ -25842,6 +26820,77 @@
    "has_description": false
   },
   {
+   "id": "747d68e1ee8e",
+   "company": "State Street",
+   "title": "Agentic AI Engineer Intern",
+   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/Agentic-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801277",
+   "locations": [
+    "Quincy, MA",
+    "Burlington, MA"
+   ],
+   "posted": 1794960000,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1795856201,
+   "us": true,
+   "match": {
+    "score": 45,
+    "label": "Low",
+    "reasons": [
+     "Software category +10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "6765a82e95dd",
+   "company": "State Street",
+   "title": "Data Engineering & Product Intern",
+   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801276",
+   "locations": [
+    "Quincy, MA"
+   ],
+   "posted": 1794960000,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1795856201,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "d745606008f0",
+   "company": "State Street",
+   "title": "Agentic AI Engineering Intern",
+   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/Agentic-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801282",
+   "locations": [
+    "Quincy, MA",
+    "Burlington, MA"
+   ],
+   "posted": 1794960000,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1795856201,
+   "us": true,
+   "match": {
+    "score": 45,
+    "label": "Low",
+    "reasons": [
+     "Software category +10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "4ce23bde4e03",
    "company": "Great American Insurance Company",
    "title": "Data Engineer Intern",
@@ -25882,29 +26931,6 @@
     "label": "Low",
     "reasons": [
      "AI/ML/Data category +4"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "be4891adf443",
-   "company": "CVS Health",
-   "title": "Store Brands Corporate Internship",
-   "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Woonsocket/Store-Brands-Corporate-Internship---Summer-2027_R1106847",
-   "locations": [
-    "Woonsocket, RI"
-   ],
-   "posted": 1794960000,
-   "source": "SimplifyJobs",
-   "category": "Product",
-   "first_seen": 1795856201,
-   "us": true,
-   "match": {
-    "score": 25,
-    "label": "Low",
-    "reasons": [
-     "Product category -10"
     ]
    },
    "flags": [],
@@ -26028,6 +27054,29 @@
     "label": "Low",
     "reasons": [
      "Product category -10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "27fb0aadcbc6",
+   "company": "Boston Scientific",
+   "title": "R&D Research Data Science Intern",
+   "url": "https://bostonscientific.eightfold.ai/careers/job/563602813968810",
+   "locations": [
+    "United States"
+   ],
+   "posted": 1794957900,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1796698883,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
     ]
    },
    "flags": [],
@@ -26513,17 +27562,20 @@
    "has_description": false
   },
   {
-   "id": "0a79c472eb7b",
+   "id": "892caf18ed20",
    "company": "State Street",
    "title": "Software Engineer Intern",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801235",
+   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801241",
    "locations": [
     "Quincy, MA"
    ],
    "posted": 1794873600,
    "source": "SimplifyJobs",
    "category": "Software",
-   "first_seen": 1796698883,
+   "also_on": [
+    "SimplifyJobs"
+   ],
+   "first_seen": 1797457717,
    "us": true,
    "match": {
     "score": 49,
@@ -27918,29 +28970,6 @@
    "has_description": false
   },
   {
-   "id": "00c408220b52",
-   "company": "PTC",
-   "title": "Performance Engineer Intern",
-   "url": "https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Onshape-Performance-Engineering-Intern--Summer-2027-_JR112929",
-   "locations": [
-    "Boston, MA"
-   ],
-   "posted": 1794787200,
-   "source": "SimplifyJobs",
-   "category": "Software",
-   "first_seen": 1795856201,
-   "us": true,
-   "match": {
-    "score": 45,
-    "label": "Low",
-    "reasons": [
-     "Software category +10"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "cdc51a60d9f1",
    "company": "Addepar",
    "title": "Technical Product Management Intern, ADX",
@@ -29037,7 +30066,6 @@
    "source": "vanshb03",
    "category": "",
    "also_on": [
-    "vanshb03",
     "vanshb03"
    ],
    "first_seen": 1794557143,
@@ -29367,6 +30395,31 @@
     "label": "Low",
     "reasons": [
      "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "2dd5be88de64",
+   "company": "Camping World",
+   "title": "Data Analyst Intern - AI & Machine Learning Focus",
+   "url": "https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Data-Analyst-Intern_26_09300",
+   "locations": [
+    "Chicago, IL",
+    "Lincolnshire, IL"
+   ],
+   "posted": 1794528000,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1794681929,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4",
+     "title: machine learning"
     ]
    },
    "flags": [],
@@ -29877,6 +30930,32 @@
     "score": 35,
     "label": "Low",
     "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "6822c7a764fc",
+   "company": "Ready to?",
+   "title": "Software Development Intern",
+   "url": "https://go.vansh.nyc/1xQ",
+   "locations": [
+    "Idaho Falls, ID"
+   ],
+   "posted": 1794515724,
+   "source": "vanshb03",
+   "category": "",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1794516810,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "title: software"
+    ]
    },
    "flags": [],
    "has_description": false
@@ -30837,31 +31916,6 @@
    "has_description": false
   },
   {
-   "id": "6822c7a764fc",
-   "company": "Systems Planning and Analysis",
-   "title": "Data Engineering Intern",
-   "url": "https://go.vansh.nyc/1xq",
-   "locations": [
-    "Alexandria, VA"
-   ],
-   "posted": 1794438238,
-   "source": "vanshb03",
-   "category": "",
-   "also_on": [
-    "vanshb03",
-    "vanshb03"
-   ],
-   "first_seen": 1794516810,
-   "us": true,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "8443fc9b5cb0",
    "company": "Medpace",
    "title": "Clinical Informatics Co-op",
@@ -31064,7 +32118,6 @@
    "source": "vanshb03",
    "category": "",
    "also_on": [
-    "vanshb03",
     "vanshb03"
    ],
    "first_seen": 1794471867,
@@ -31972,30 +33025,6 @@
     "label": "Medium",
     "reasons": [
      "Hardware category +18"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "88651d75692b",
-   "company": "Roche",
-   "title": "Systems & Hardware Development Intern",
-   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Tucson/XMLNAME-2027-Summer-Intern---Systems---Hardware-Development_202610-127280-2",
-   "locations": [
-    "Tucson, AZ"
-   ],
-   "posted": 1794355200,
-   "source": "SimplifyJobs",
-   "category": "Hardware",
-   "first_seen": 1796372335,
-   "us": true,
-   "match": {
-    "score": 61,
-    "label": "Medium",
-    "reasons": [
-     "Hardware category +18",
-     "title: hardware"
     ]
    },
    "flags": [],
@@ -36882,6 +37911,31 @@
    "has_description": false
   },
   {
+   "id": "5bf7accef014",
+   "company": "Tencent",
+   "title": "Game Research & Development Intern, Engine Research",
+   "url": "https://go.vansh.nyc/1hN",
+   "locations": [
+    "Los Angeles, CA"
+   ],
+   "posted": 1793866217,
+   "source": "vanshb03",
+   "category": "",
+   "also_on": [
+    "vanshb03",
+    "vanshb03"
+   ],
+   "first_seen": 1793865397,
+   "us": true,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "5db3bab66d5b",
    "company": "Tencent",
    "title": "Site Reliability Engineer (SRE) Intern, AI Infrastructure",
@@ -37164,32 +38218,6 @@
    "source": "vanshb03",
    "category": "",
    "also_on": [
-    "vanshb03",
-    "vanshb03"
-   ],
-   "first_seen": 1793865397,
-   "us": true,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "5bf7accef014",
-   "company": "Keysight Technologies",
-   "title": "R&D DSP/FPGA Design Automation Intern",
-   "url": "https://go.vansh.nyc/1hn",
-   "locations": [
-    "Santa Rosa, CA"
-   ],
-   "posted": 1793844399,
-   "source": "vanshb03",
-   "category": "",
-   "also_on": [
-    "vanshb03",
     "vanshb03",
     "vanshb03"
    ],
@@ -37955,6 +38983,100 @@
     "score": 35,
     "label": "Low",
     "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "44d36abb095f",
+   "company": "Roku",
+   "title": "Software Engineer Intern",
+   "url": "https://www.weareroku.com/jobs/8345967?gh_jid=8345967",
+   "locations": [
+    "Manchester, UK"
+   ],
+   "posted": 1793793543,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1793824015,
+   "us": false,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "46924ee6c6d0",
+   "company": "Roku",
+   "title": "Software Engineer Intern",
+   "url": "https://www.weareroku.com/jobs/8345963?gh_jid=8345963",
+   "locations": [
+    "Cambridge, UK"
+   ],
+   "posted": 1793793490,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1793824015,
+   "us": false,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "f3d1910b7d3d",
+   "company": "Roku",
+   "title": "AI Engineering Intern",
+   "url": "https://www.weareroku.com/jobs/8345954?gh_jid=8345954",
+   "locations": [
+    "Manchester, UK"
+   ],
+   "posted": 1793787025,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1793824015,
+   "us": false,
+   "match": {
+    "score": 45,
+    "label": "Low",
+    "reasons": [
+     "Software category +10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "0096492c9e5a",
+   "company": "Roku",
+   "title": "AI Engineering Intern",
+   "url": "https://www.weareroku.com/jobs/8345947?gh_jid=8345947",
+   "locations": [
+    "Cambridge, UK"
+   ],
+   "posted": 1793787013,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1793824015,
+   "us": false,
+   "match": {
+    "score": 45,
+    "label": "Low",
+    "reasons": [
+     "Software category +10"
+    ]
    },
    "flags": [],
    "has_description": false
@@ -38996,6 +40118,27 @@
    "source": "vanshb03",
    "category": "",
    "first_seen": 1793692690,
+   "us": true,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "cf6900699570",
+   "company": "Momentive",
+   "title": "Data Science Intern, Enterprise Reporting & Analytics",
+   "url": "https://go.vansh.nyc/1cF",
+   "locations": [
+    "Niskayuna, NY"
+   ],
+   "posted": 1793685978,
+   "source": "vanshb03",
+   "category": "",
+   "first_seen": 1797457717,
    "us": true,
    "match": {
     "score": 35,
@@ -40901,30 +42044,6 @@
    "has_description": false
   },
   {
-   "id": "cf9491a1cd40",
-   "company": "KnowBe4",
-   "title": "Software Engineer Intern",
-   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8919280002",
-   "locations": [
-    "Clearwater, FL"
-   ],
-   "posted": 1793561101,
-   "source": "SimplifyJobs",
-   "category": "Software",
-   "first_seen": 1793658091,
-   "us": true,
-   "match": {
-    "score": 49,
-    "label": "Low",
-    "reasons": [
-     "Software category +10",
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "a076fa0a0b45",
    "company": "Siemens Digital Industries Software",
    "title": "Strategic Student Program Digital Enterprise Software Applications Intern",
@@ -42790,6 +43909,29 @@
     "Remote in USA"
    ],
    "posted": 1793400656,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1793995113,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "67e18c6c8a23",
+   "company": "Molina Healthcare",
+   "title": "Data Analytics Intern",
+   "url": "https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040160",
+   "locations": [
+    "United States"
+   ],
+   "posted": 1793400655,
    "source": "SimplifyJobs",
    "category": "AI/ML/Data",
    "first_seen": 1793995113,
@@ -44906,30 +46048,6 @@
    "has_description": false
   },
   {
-   "id": "6d82aef2c6be",
-   "company": "Garda Capital Partners",
-   "title": "Software Engineer Intern - C#",
-   "url": "https://job-boards.greenhouse.io/gardacp/jobs/6238021004",
-   "locations": [
-    "Wayzata, MN"
-   ],
-   "posted": 1793224115,
-   "source": "SimplifyJobs",
-   "category": "Software",
-   "first_seen": 1793316035,
-   "us": true,
-   "match": {
-    "score": 49,
-    "label": "Low",
-    "reasons": [
-     "Software category +10",
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "5bcf22971db6",
    "company": "Systems Planning and Analysis",
    "title": "Data Engineer Intern",
@@ -44940,9 +46058,6 @@
    "posted": 1793223900,
    "source": "SimplifyJobs",
    "category": "AI/ML/Data",
-   "also_on": [
-    "vanshb03"
-   ],
    "first_seen": 1793454145,
    "us": true,
    "match": {
@@ -45417,29 +46532,6 @@
    "has_description": false
   },
   {
-   "id": "22336cfe621b",
-   "company": "Paccar",
-   "title": "Application Developer Intern",
-   "url": "https://jobs.paccar.com/job/Kirkland-Summer-2027-Application-Developer-Intern-(OH)-WA-98033/1451927133/?ats=successfactors",
-   "locations": [
-    "Chillicothe, OH"
-   ],
-   "posted": 1793149905,
-   "source": "SimplifyJobs",
-   "category": "Software",
-   "first_seen": 1793170430,
-   "us": true,
-   "match": {
-    "score": 45,
-    "label": "Low",
-    "reasons": [
-     "Software category +10"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "56ee27815ceb",
    "company": "Micron Technology",
    "title": "Embedded Software Engineering Intern",
@@ -45867,30 +46959,6 @@
     "label": "Low",
     "reasons": [
      "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "3ddd1417cf9a",
-   "company": "JP Morgan Chase",
-   "title": "Machine Learning Center of Excellence Summer Associate Intern - Time Series and Reinforcement Learning - Tsrl",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803983",
-   "locations": [
-    "NYC"
-   ],
-   "posted": 1793139165,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
-   "first_seen": 1793141963,
-   "us": true,
-   "match": {
-    "score": 43,
-    "label": "Low",
-    "reasons": [
-     "AI/ML/Data category +4",
-     "title: machine learning"
     ]
    },
    "flags": [],
@@ -47638,30 +48706,6 @@
     "label": "Medium",
     "reasons": [
      "Hardware category +18"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "e94331f2a24c",
-   "company": "Booz Allen",
-   "title": "Software Developer Intern",
-   "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Albuquerque-NM/University---2027-Summer-Games-Software-Developer-Intern---Albuquerque--NM_R0252335",
-   "locations": [
-    "Albuquerque, NM"
-   ],
-   "posted": 1792972800,
-   "source": "SimplifyJobs",
-   "category": "Software",
-   "first_seen": 1793056201,
-   "us": true,
-   "match": {
-    "score": 49,
-    "label": "Low",
-    "reasons": [
-     "Software category +10",
-     "title: software"
     ]
    },
    "flags": [],
@@ -51499,6 +52543,29 @@
    "has_description": false
   },
   {
+   "id": "1661dc5d5975",
+   "company": "Johnson & Johnson",
+   "title": "Quality Data Science Co-op",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Cincinnati-Ohio-United-States-of-America/Quality-Data-Science-Co-Op---Summer-2027_R-103629",
+   "locations": [
+    "Cincinnati, OH"
+   ],
+   "posted": 1792368000,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1792421049,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "08881d253655",
    "company": "Salesforce",
    "title": "Software Engineer Intern",
@@ -51713,29 +52780,6 @@
     "label": "Low",
     "reasons": [
      "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "b722b2ac2bea",
-   "company": "Garmin",
-   "title": "Cyber Security Engineer Intern",
-   "url": "https://go.vansh.nyc/R5",
-   "locations": [
-    "Olathe, KS"
-   ],
-   "posted": 1792339604,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1793056201,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: security"
     ]
    },
    "flags": [],
@@ -52447,29 +53491,6 @@
    "source": "vanshb03",
    "category": "",
    "first_seen": 1792931805,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "91181d91dfc3",
-   "company": "Keysight Technologies",
-   "title": "R&D Software Engineer Intern",
-   "url": "https://go.vansh.nyc/aS",
-   "locations": [
-    "Austin, TX"
-   ],
-   "posted": 1792188717,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1796372335,
    "us": true,
    "match": {
     "score": 39,
@@ -55075,27 +56096,6 @@
     "reasons": [
      "title: security"
     ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "f05956de7de5",
-   "company": "General Dynamics Mission Systems",
-   "title": "Cyber Engineering Intern",
-   "url": "https://go.vansh.nyc/8E",
-   "locations": [
-    "Middletown, RI"
-   ],
-   "posted": 1791874800,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1792931805,
-   "us": true,
-   "match": {
-    "score": 35,
-    "label": "Low",
-    "reasons": []
    },
    "flags": [],
    "has_description": false
@@ -59923,7 +60923,6 @@
    "category": "AI/ML/Data",
    "also_on": [
     "vanshb03",
-    "vanshb03",
     "vanshb03"
    ],
    "first_seen": 1791135666,
@@ -63180,6 +64179,34 @@
    "has_description": false
   },
   {
+   "id": "7b06c074041d",
+   "company": "Rockwell Automation",
+   "title": "AI Software Engineer Intern",
+   "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mayfield-Heights-Ohio-United-States/Intern--AI-Software-Engineering--June-August-2027-_R26-6980-1",
+   "locations": [
+    "Mayfield Heights, OH",
+    "Milwaukee, WI"
+   ],
+   "posted": 1790294400,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "0ea68d2ffb17",
    "company": "Zurn Elkay Water Solutions",
    "title": "Embedded Hardware Intern",
@@ -63199,30 +64226,6 @@
      "Hardware category +18",
      "title: embedded",
      "title: hardware"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "5005f8cf50c2",
-   "company": "Rockwell Automation",
-   "title": "AI Software Engineer Intern",
-   "url": "https://go.vansh.nyc/JA",
-   "locations": [
-    "Mayfield Heights, OH",
-    "Milwaukee, WI"
-   ],
-   "posted": 1790294400,
-   "source": "vanshb03",
-   "category": "",
-   "first_seen": 1796372335,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "title: software"
     ]
    },
    "flags": [],
@@ -63695,29 +64698,6 @@
     "label": "Low",
     "reasons": [
      "title: firmware"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "9507c86cfd69",
-   "company": "Franklin Electric",
-   "title": "Global Business Strategy Development Intern",
-   "url": "https://franklin-electric.pinpointhq.com/en/postings/a8e0afdd-63ce-4817-aaca-056018010f06?ats=pinpointhq",
-   "locations": [
-    "Fort Wayne, IN"
-   ],
-   "posted": 1790202337,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
-   "first_seen": 1790926137,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "AI/ML/Data category +4"
     ]
    },
    "flags": [],
@@ -64345,29 +65325,6 @@
     "label": "Low",
     "reasons": [
      "Quant category -6"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "bbc02a1cafc8",
-   "company": "Formlabs",
-   "title": "Build Team Intern",
-   "url": "https://careers.formlabs.com/job/8212703/apply/?gh_jid=8212703",
-   "locations": [
-    "Somerville, MA"
-   ],
-   "posted": 1790043217,
-   "source": "SimplifyJobs",
-   "category": "Hardware",
-   "first_seen": 1794342547,
-   "us": true,
-   "match": {
-    "score": 53,
-    "label": "Medium",
-    "reasons": [
-     "Hardware category +18"
     ]
    },
    "flags": [],
@@ -67977,7 +68934,6 @@
     "SimplifyJobs",
     "SimplifyJobs",
     "SimplifyJobs",
-    "SimplifyJobs",
     "SimplifyJobs"
    ],
    "first_seen": 1790926137,
@@ -68185,6 +69141,30 @@
      "Hardware category +18",
      "title: hardware",
      "title: infrastructure"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "96056c2e767d",
+   "company": "Formlabs",
+   "title": "Electrical Engineer Intern",
+   "url": "https://careers.formlabs.com/job/8148251/apply/?gh_jid=8148251",
+   "locations": [
+    "Somerville, MA"
+   ],
+   "posted": 1789353881,
+   "source": "SimplifyJobs",
+   "category": "Hardware",
+   "first_seen": 1797457717,
+   "us": true,
+   "match": {
+    "score": 61,
+    "label": "Medium",
+    "reasons": [
+     "Hardware category +18",
+     "title: electrical"
     ]
    },
    "flags": [],
@@ -69834,29 +70814,6 @@
     "label": "Low",
     "reasons": [
      "AI/ML/Data category +4"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "1935d334a549",
-   "company": "Saronic",
-   "title": "Forward Deployed Engineer Intern - Summer 2027",
-   "url": "https://jobs.ashbyhq.com/saronic/cffe4bc2-5f34-45bf-904d-e9a6c8a8e5ce/application?embed=true",
-   "locations": [
-    "Austin, TX"
-   ],
-   "posted": 1788993285,
-   "source": "SimplifyJobs",
-   "category": "Software",
-   "first_seen": 1790926137,
-   "us": true,
-   "match": {
-    "score": 45,
-    "label": "Low",
-    "reasons": [
-     "Software category +10"
     ]
    },
    "flags": [],
@@ -73012,32 +73969,6 @@
    "has_description": false
   },
   {
-   "id": "76a0d5fd0719",
-   "company": "Momentive",
-   "title": "Data Science Intern - Enterprise Reporting & Analytics",
-   "url": "https://momentive.wd1.myworkdayjobs.com/MC/job/US-NY-Niskayuna/Summer-2027-Intern---Enterprise-Reporting---Analytics---Data-Science_R9807-1",
-   "locations": [
-    "Niskayuna, NY"
-   ],
-   "posted": 1788393600,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
-   "also_on": [
-    "vanshb03"
-   ],
-   "first_seen": 1790926137,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "AI/ML/Data category +4"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "97aa679f04ae",
    "company": "Adobe",
    "title": "Software Engineer Intern",
@@ -74256,30 +75187,6 @@
     "label": "Medium",
     "reasons": [
      "Hardware category +18",
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "d3d91ad05897",
-   "company": "Booz Allen",
-   "title": "Software Developer Intern - University",
-   "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Honolulu-HI/University---2027-Summer-Games-Software-Developer-Intern---Honolulu--HI_R0248393",
-   "locations": [
-    "Honolulu, HI"
-   ],
-   "posted": 1788220800,
-   "source": "SimplifyJobs",
-   "category": "Software",
-   "first_seen": 1790926137,
-   "us": true,
-   "match": {
-    "score": 49,
-    "label": "Low",
-    "reasons": [
-     "Software category +10",
      "title: software"
     ]
    },
@@ -84449,29 +85356,6 @@
     "label": "Low",
     "reasons": [
      "title: systems engineer"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "8c11c8bf3fec",
-   "company": "Arrowstreet Capital",
-   "title": "Quantitative Developer Intern",
-   "url": "https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Quantitative-Developer-Intern--Summer-2027_R1506",
-   "locations": [
-    "Boston, MA"
-   ],
-   "posted": 1783641600,
-   "source": "SimplifyJobs",
-   "category": "Quant",
-   "first_seen": 1790926137,
-   "us": true,
-   "match": {
-    "score": 29,
-    "label": "Low",
-    "reasons": [
-     "Quant category -6"
     ]
    },
    "flags": [],
