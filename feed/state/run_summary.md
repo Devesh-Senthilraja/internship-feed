@@ -1,13 +1,15 @@
-# Internship feed run 2026-12-17 22:52 UTC
+# Internship feed run 2026-12-18 06:42 UTC
 
-## 24 new postings
+## 34 new postings
 
 | Match | Company | Role | Location |
 |---|---|---|---|
-| Medium (57) | RTX | [Software Engineer Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Software-Engineering-Intern--Summer-2027-_01888146-1) | Cedar Rapids, IA |
-| Medium (57) | Planet Labs | [Radiometry Software Engineering Intern - Calibration & Validation](https://job-boards.greenhouse.io/planetlabs/jobs/8496900) | SF |
-| Medium (53) | Analog Devices | [RF Design Engineer Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/RF-Design-Engineering-Intern_R267549-1) | Wilmington, MA |
-| Medium (53) | Synopsys | [Simulation and Analysis Design Intern](https://synopsys.avature.net/careers/JobDetail/20126) | Canonsburg, PA |
+| Medium (67) | Toshiba America Electronic Components | [Firmware Engineer Intern](https://taec.applytojob.com/apply/bq2Tfkz4N4/5058-Firmware-Engineer-Intern) | San Jose, CA |
+| Medium (61) | Extant Aerospace | [Test Engineer Intern](https://extantaero.bamboohr.com/careers/206/) | Melbourne, FL |
+| Medium (61) | Planet Labs | [Electrical Engineer Intern](https://job-boards.greenhouse.io/planetlabs/jobs/8458174) | SF |
+| Medium (61) | Lux Aeterna | [Electrical Engineer Intern](https://luxaeterna.applytojob.com/apply/jKU5tMYH31/Summer-Internship-Electrical-Engineer) | Denver, CO |
+| Medium (53) | Toshiba America Electronic Components | [Servo Engineer Intern](https://taec.applytojob.com/apply/urKqOo5Wno/5052-Servo-Engineer-Intern) | San Jose, CA |
+| Medium (53) | Tesla | [Software Engineer Intern - Module Infrastructure, Terafab](https://www.tesla.com/careers/search/job/293401) | Austin, TX |
 
 ## Sources that failed
 
