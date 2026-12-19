@@ -1,5 +1,5 @@
 {
- "generated_at": 1797661498,
+ "generated_at": 1797686445,
  "term": "Summer 2027",
  "sources": [
   {
@@ -7,7 +7,7 @@
    "kind": "Community tracker (GitHub)",
    "url": "https://github.com/SimplifyJobs/Summer2027-Internships",
    "ok": true,
-   "count": 2615
+   "count": 2614
   },
   {
    "name": "vanshb03",
@@ -54,8 +54,31 @@
    "error": "HTTP Error 429: Too Many Requests"
   }
  ],
- "count": 3727,
+ "count": 3728,
  "postings": [
+  {
+   "id": "ba0cbc3b6c1b",
+   "company": "Tesla",
+   "title": "Data Engineer Intern - Fleet Data, Self-Driving",
+   "url": "https://www.tesla.com/careers/search/job/293527",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "posted": 1797675202,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1797686445,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
   {
    "id": "cbfe209be6f1",
    "company": "Revolution Medicines",
@@ -5640,6 +5663,30 @@
     "label": "Medium",
     "reasons": [
      "Hardware category +18"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "70a1f8174427",
+   "company": "Nokia",
+   "title": "Opto-Electronic Integration Research Co-op",
+   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42824",
+   "locations": [
+    "New Providence, NJ"
+   ],
+   "posted": 1797435166,
+   "source": "SimplifyJobs",
+   "category": "Hardware",
+   "first_seen": 1797686445,
+   "us": true,
+   "match": {
+    "score": 61,
+    "label": "Medium",
+    "reasons": [
+     "Hardware category +18",
+     "title: integration"
     ]
    },
    "flags": [],
@@ -15320,29 +15367,6 @@
    "has_description": false
   },
   {
-   "id": "a852afccb636",
-   "company": "Propio Language Services",
-   "title": "Data Analytics Intern",
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4527158",
-   "locations": [
-    "Overland Park, KS"
-   ],
-   "posted": 1796784919,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
-   "first_seen": 1797345708,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "AI/ML/Data category +4"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "1750b5b46d79",
    "company": "Samsung Research America",
    "title": "Machine Learning Research Engineer Intern - AI Agent Security",
@@ -17703,7 +17727,6 @@
    "source": "SimplifyJobs",
    "category": "Software",
    "also_on": [
-    "SimplifyJobs",
     "SimplifyJobs",
     "SimplifyJobs",
     "SimplifyJobs",
@@ -30585,6 +30608,29 @@
      "Hardware category +18",
      "title: embedded",
      "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "75539e732d58",
+   "company": "Zoox",
+   "title": "Process Improvement Intern - Customer Support",
+   "url": "https://jobs.lever.co/zoox/7ff6f68a-52bd-48ab-87d4-029bcc43fa9f/apply",
+   "locations": [
+    "Foster City, CA"
+   ],
+   "posted": 1795129922,
+   "source": "SimplifyJobs",
+   "category": "Product",
+   "first_seen": 1797686445,
+   "us": true,
+   "match": {
+    "score": 25,
+    "label": "Low",
+    "reasons": [
+     "Product category -10"
     ]
    },
    "flags": [],
@@ -52071,29 +52117,6 @@
    "has_description": false
   },
   {
-   "id": "71ea1c1d6a8e",
-   "company": "Saviynt",
-   "title": "Research Scientist Intern",
-   "url": "https://jobs.lever.co/saviynt/183188c3-c043-4f91-b3f0-30ec4961f4c7/apply",
-   "locations": [
-    "Milpitas, CA"
-   ],
-   "posted": 1793064670,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
-   "first_seen": 1793082166,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "AI/ML/Data category +4"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "6216566bf434",
    "company": "Nissan",
    "title": "AI Intern",
@@ -58457,30 +58480,6 @@
     "reasons": [
      "Hardware category +18",
      "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "cf454344c661",
-   "company": "Microsoft",
-   "title": "Researcher Intern - Coreai",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557027387",
-   "locations": [
-    "Redmond, WA",
-    "Mountain View, CA"
-   ],
-   "posted": 1792055064,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
-   "first_seen": 1792068119,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "AI/ML/Data category +4"
     ]
    },
    "flags": [],
@@ -69799,6 +69798,32 @@
    "has_description": false
   },
   {
+   "id": "52bd59da5da2",
+   "company": "Tyler Technologies",
+   "title": "Software Development Intern - Summer 2027",
+   "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false",
+   "locations": [
+    "Yarmouth, ME",
+    "Orono, ME",
+    "Falmouth, ME"
+   ],
+   "posted": 1790029561,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1791216490,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "44b8a20e60e5",
    "company": "Tyler Technologies",
    "title": "Software Development Intern",
@@ -73399,24 +73424,24 @@
    "has_description": false
   },
   {
-   "id": "b36865f0c455",
+   "id": "48a4bafcf779",
    "company": "North Atlantic Industries",
-   "title": "Electrical Engineer Power Intern",
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4501161",
+   "title": "Software Engineer Intern",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4501273",
    "locations": [
     "Bohemia, NY"
    ],
-   "posted": 1789414250,
+   "posted": 1789414204,
    "source": "SimplifyJobs",
    "category": "Hardware",
-   "first_seen": 1795209282,
+   "first_seen": 1790926137,
    "us": true,
    "match": {
-    "score": 61,
+    "score": 57,
     "label": "Medium",
     "reasons": [
      "Hardware category +18",
-     "title: electrical"
+     "title: software"
     ]
    },
    "flags": [],
@@ -76500,6 +76525,29 @@
    "has_description": false
   },
   {
+   "id": "9782b56152ba",
+   "company": "Dick's Sporting Goods",
+   "title": "Retail Analytics Intern - Corporate Internship",
+   "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/en-US/DSG/job/Customer-Support-Center/Retail-Analytics---Summer-2027-Corporate-Internship_202608785-1",
+   "locations": [
+    "Pittsburgh, PA"
+   ],
+   "posted": 1788825600,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "ad8143d969e3",
    "company": "Dick's Sporting Goods",
    "title": "Software Engineer Intern - Corporate Internship",
@@ -78708,31 +78756,6 @@
    "has_description": false
   },
   {
-   "id": "61210bf5cd8e",
-   "company": "Trane Technologies",
-   "title": "AI Intern - AI Product Management - AI Controls Integration",
-   "url": "https://careers.tranetechnologies.com/global/en/job/JR-7608",
-   "locations": [
-    "Montreal, QC, Canada"
-   ],
-   "posted": 1788238451,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
-   "first_seen": 1790926137,
-   "us": false,
-   "match": {
-    "score": 61,
-    "label": "Medium",
-    "reasons": [
-     "AI/ML/Data category +4",
-     "title: controls",
-     "title: integration"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "ce74e9325509",
    "company": "American Express",
    "title": "Data Analytics Intern - US Consumer Services",
@@ -80322,9 +80345,6 @@
    "posted": 1787875200,
    "source": "SimplifyJobs",
    "category": "Software",
-   "also_on": [
-    "SimplifyJobs"
-   ],
    "first_seen": 1797532145,
    "us": true,
    "match": {
