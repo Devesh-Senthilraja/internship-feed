@@ -1,15 +1,15 @@
-# Internship feed run 2026-12-18 22:51 UTC
+# Internship feed run 2026-12-19 06:24 UTC
 
-## 54 new postings
+## 50 new postings
 
 | Match | Company | Role | Location |
 |---|---|---|---|
-| Medium (67) | Moog | [Design Engineer Intern - Embedded Systems](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086) | Blacksburg, VA |
-| Medium (57) | Ambiq | [MCU Software Security Intern](https://go.vansh.nyc/25b) | Austin, TX |
-| Medium (53) | Marvell | [Digital IC Design Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2603853-1) | Santa Clara, CA |
-| Medium (53) | Synopsys | [S&A Mechanical Intern](https://synopsys.avature.net/careers/JobDetail/20122) | Canonsburg, PA |
-| Medium (53) | Nokia | [RFIC Design Intern](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43011) | New Providence, NJ |
-| Medium (53) | Monarch Quantum | [Technology Track Intern](https://apply.workable.com/monarch-quantum/j/354B8E0ED9/apply) | Boston, MA, San Diego, CA |
+| High (75) | Ambiq | [MCU Software Security Intern](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009) | Austin, TX |
+| Medium (65) | Tesla | [Software Integration Engineer Intern](https://www.tesla.com/careers/search/job/292366) | Palo Alto, CA |
+| Medium (57) | Tesla | [Software Engineer Intern - Vehicle UI Development](https://www.tesla.com/careers/search/job/283995) | Palo Alto, CA |
+| Medium (57) | Tesla | [Software Engineer Intern - Linux Update Systems](https://www.tesla.com/careers/search/job/293388) | Palo Alto, CA |
+| Medium (57) | Apex | [Software Engineering Intern - FPGA](https://jobs.ashbyhq.com/apex-technology-inc/67d59485-3586-43cf-9889-65e0b7615064/application?embed=true) | LA |
+| Medium (53) | DensityAI | [Technical Intern](https://job-boards.greenhouse.io/densityai/jobs/4435621009) | Mountain View, CA |
 
 ## Sources that failed
 
