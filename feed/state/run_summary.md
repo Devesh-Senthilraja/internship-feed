@@ -1,13 +1,10 @@
-# Internship feed run 2026-12-19 22:15 UTC
+# Internship feed run 2026-12-20 06:32 UTC
 
-## 8 new postings
-
-| Match | Company | Role | Location |
-|---|---|---|---|
-| Medium (53) | Setpoint Medical Corporation | [Software/Firmware Engineering Co-op](https://go.vansh.nyc/26b) | Valencia, CA |
+## 1 new postings
 
 ## Sources that failed
 
+- Workday (NVIDIA): HTTP Error 429: Too Many Requests
 - Workday (RTX (Collins / Raytheon / Pratt)): HTTP Error 429: Too Many Requests
 
 _Match is a keyword heuristic on the title (and the description when the company board provides one), not a prediction._
