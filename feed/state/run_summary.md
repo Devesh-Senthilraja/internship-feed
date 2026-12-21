@@ -1,6 +1,6 @@
-# Internship feed run 2026-12-20 22:31 UTC
+# Internship feed run 2026-12-21 07:20 UTC
 
-## 9 new postings
+## 10 new postings
 
 ## Sources that failed
 
