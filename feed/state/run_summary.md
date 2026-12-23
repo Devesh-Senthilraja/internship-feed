@@ -1,17 +1,14 @@
-# Internship feed run 2026-12-23 07:19 UTC
+# Internship feed run 2026-12-23 19:37 UTC
 
-## 41 new postings
+## 23 new postings
 
 | Match | Company | Role | Location |
 |---|---|---|---|
-| High (71) | AeroVironment | [Software Engineering Intern - Underwater Robotics](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626) | Pottstown, PA |
-| Medium (67) | Collaborative Robotics | [Robotics Engineer Intern](https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa/application?embed=true) | Santa Clara, CA |
-| Medium (67) | Element Biosciences | [Embedded Systems Intern](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293629004) | San Diego, CA |
-| Medium (63) | AeroVironment | [Autonomy & Robotics Engineer Intern](https://go.vansh.nyc/G2) | Germantown, MD, Dayton, OH |
-| Medium (57) | Bloom Energy | [System Test Engineering Software Intern](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946) | Fremont, CA |
-| Medium (53) | Samsung Research America | [SoC Modeling Intern](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8989888002) | Mountain View, CA |
-| Medium (53) | AeroVironment | [Embedded Software Engineer Intern](https://go.vansh.nyc/Ly) | Dayton, OH, Annapolis Junction, MD |
-| Medium (51) | Intuitive Surgical | [Computer Vision Software Engineer Intern](https://jobs.smartrecruiters.com/Intuitive/744000168572679) | Sunnyvale, CA |
+| Medium (67) | Tesla | [Robotics Electronic Design Engineer Intern](https://www.tesla.com/careers/search/job/291226) | Palo Alto, CA |
+| Medium (67) | Overview Energy | [Embedded Systems Intern](https://jobs.ashbyhq.com/overviewenergy/c6f13e87-c70c-411d-9bd3-7d3484c56849/application?embed=true) | Ashburn, VA |
+| Medium (61) | Overview Energy | [Electrical Engineering Intern](https://jobs.ashbyhq.com/overviewenergy/fa1d2be7-8968-4ca1-b8da-84060fab8be0/application?embed=true) | Ashburn, VA |
+| Medium (57) | Veolia | [Manufacturing Software Engineer Intern](https://jobs.smartrecruiters.com/Veolia/744000168774989) | Boulder, CO |
+| Medium (53) | AeroVironment | [Test Product Engineering Intern](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Test-Product-Engineering-Intern_8537) | Simi Valley, CA |
 
 ## Sources that failed
 
