@@ -1,10 +1,10 @@
-# Internship feed run 2026-12-24 07:29 UTC
+# Internship feed run 2026-12-24 19:33 UTC
 
-## 34 new postings
+## 15 new postings
 
 | Match | Company | Role | Location |
 |---|---|---|---|
-| Medium (61) | Evolve Technology | [Electrical Engineer Intern](https://apply.workable.com/evolv-technology/j/0419C27B80/apply) | Waltham, MA |
+| Medium (67) | Shield AI | [X-BAT Engineering Avionics Intern](https://jobs.ashbyhq.com/shield/aa894b5e-8101-4980-a716-785ce34e1286/application?embed=true) | Dallas, TX |
 
 ## Sources that failed
 
