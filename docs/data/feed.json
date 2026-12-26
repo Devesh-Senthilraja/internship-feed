@@ -1,5 +1,5 @@
 {
- "generated_at": 1798308626,
+ "generated_at": 1798325417,
  "term": "Summer 2027",
  "sources": [
   {
@@ -7,14 +7,14 @@
    "kind": "Community tracker (GitHub)",
    "url": "https://github.com/SimplifyJobs/Summer2027-Internships",
    "ok": true,
-   "count": 2934
+   "count": 2948
   },
   {
    "name": "vanshb03",
    "kind": "Community tracker (GitHub)",
    "url": "https://github.com/vanshb03/Summer2027-Internships",
    "ok": true,
-   "count": 2645
+   "count": 2653
   },
   {
    "name": "Greenhouse (SpaceX)",
@@ -54,8 +54,54 @@
    "error": "HTTP Error 429: Too Many Requests"
   }
  ],
- "count": 4072,
+ "count": 4088,
  "postings": [
+  {
+   "id": "71313c5d0b08",
+   "company": "American Society of Anesthesiologists",
+   "title": "Quality Summer Intern - Product Management",
+   "url": "https://recruiting2.ultipro.com/AME1090ASAN/JobBoard/79dc62ee-25a8-40d7-92fe-8327b8e4afb5/OpportunityDetail?opportunityId=3f0bd9f2-b137-40f6-bc6e-5fe764e75acf",
+   "locations": [
+    "Schaumburg, IL"
+   ],
+   "posted": 1798315892,
+   "source": "SimplifyJobs",
+   "category": "Product",
+   "first_seen": 1798325417,
+   "us": true,
+   "match": {
+    "score": 25,
+    "label": "Low",
+    "reasons": [
+     "Product category -10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "4d22a5648a5e",
+   "company": "Air Transport Services Group",
+   "title": "Talent Acquisition Systems and Analytics Intern",
+   "url": "https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=b99ddd28-1eab-48f2-9ed9-bda8f85613f4",
+   "locations": [
+    "Wilmington, OH"
+   ],
+   "posted": 1798312891,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1798325417,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
   {
    "id": "f148fe17b769",
    "company": "Simon-Kucher",
@@ -666,58 +712,6 @@
    "has_description": false
   },
   {
-   "id": "d45220a8540a",
-   "company": "New York Power Authority",
-   "title": "AI Engineer Intern",
-   "url": "https://careers.nypa.gov/job/White-Plains-AI-Engineer-Intern-NY-10601/1448789900/?ats=successfactors",
-   "locations": [
-    "White Plains, NY"
-   ],
-   "posted": 1798284873,
-   "source": "SimplifyJobs",
-   "category": "Software",
-   "also_on": [
-    "vanshb03"
-   ],
-   "first_seen": 1798308626,
-   "us": true,
-   "match": {
-    "score": 45,
-    "label": "Low",
-    "reasons": [
-     "Software category +10"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "93b8f6ed22fe",
-   "company": "New York Power Authority",
-   "title": "Data Management Intern",
-   "url": "https://careers.nypa.gov/job/White-Plains-Data-Management-Intern-NY-10601/1448789800/?ats=successfactors",
-   "locations": [
-    "White Plains, NY"
-   ],
-   "posted": 1798284873,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
-   "also_on": [
-    "vanshb03"
-   ],
-   "first_seen": 1798308626,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "AI/ML/Data category +4"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "533c22b11ecc",
    "company": "QinetiQ",
    "title": "Software Engineering Year In Industry Placement Intern",
@@ -806,33 +800,6 @@
     "label": "Low",
     "reasons": [
      "AI/ML/Data category +4"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "012e8649dbae",
-   "company": "Huntington Ingalls Industries",
-   "title": "Software Engineer Intern",
-   "url": "https://jobs.hii-tsd.com/job/Columbia,-MD-Software-Engineer-Intern-(Multiple-Levels)-30069-Mary/1425423000/?ats=successfactors",
-   "locations": [
-    "Columbia, MD"
-   ],
-   "posted": 1798282968,
-   "source": "SimplifyJobs",
-   "category": "Software",
-   "also_on": [
-    "vanshb03"
-   ],
-   "first_seen": 1798308626,
-   "us": true,
-   "match": {
-    "score": 49,
-    "label": "Low",
-    "reasons": [
-     "Software category +10",
-     "title: software"
     ]
    },
    "flags": [],
@@ -969,6 +936,9 @@
    "posted": 1798282859,
    "source": "vanshb03",
    "category": "",
+   "also_on": [
+    "vanshb03"
+   ],
    "first_seen": 1798308626,
    "us": false,
    "match": {
@@ -1141,33 +1111,6 @@
     "reasons": [
      "AI/ML/Data category +4",
      "title: finance -30"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "b3b83a9297e7",
-   "company": "Hubbell",
-   "title": "Engineering Intern - Software",
-   "url": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Engineering-Software-MO-63146/1424513200/?ats=successfactors",
-   "locations": [
-    "St. Louis, MO"
-   ],
-   "posted": 1798281760,
-   "source": "SimplifyJobs",
-   "category": "Software",
-   "also_on": [
-    "vanshb03"
-   ],
-   "first_seen": 1798308626,
-   "us": true,
-   "match": {
-    "score": 49,
-    "label": "Low",
-    "reasons": [
-     "Software category +10",
-     "title: software"
     ]
    },
    "flags": [],
@@ -4146,6 +4089,29 @@
    "has_description": false
   },
   {
+   "id": "ad559c3912a3",
+   "company": "PSEG",
+   "title": "IT Intern, EAPS Integration",
+   "url": "https://go.vansh.nyc/2aY",
+   "locations": [
+    "United States"
+   ],
+   "posted": 1798202253,
+   "source": "vanshb03",
+   "category": "",
+   "first_seen": 1798325417,
+   "us": true,
+   "match": {
+    "score": 43,
+    "label": "Low",
+    "reasons": [
+     "title: integration"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "8c40e9700a03",
    "company": "Township of Springwater",
    "title": "Student – Information Technology/GIS Intern",
@@ -5416,6 +5382,29 @@
     "score": 35,
     "label": "Low",
     "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "4197455b5091",
+   "company": "City of Huntsville",
+   "title": "GIS Technical Assistant Intern",
+   "url": "https://www.governmentjobs.com/careers/huntsville/jobs/5584640-0",
+   "locations": [
+    "Huntsville, AL"
+   ],
+   "posted": 1798005600,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1798325417,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
    },
    "flags": [],
    "has_description": false
@@ -8552,6 +8541,29 @@
    "has_description": false
   },
   {
+   "id": "c52c41dd2ac8",
+   "company": "City of Mountain View",
+   "title": "Information Technology Intern - GIS",
+   "url": "https://www.governmentjobs.com/careers/mountainview/jobs/5576983-0",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "posted": 1797840000,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1798325417,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "d81c8d6178ab",
    "company": "Nsight",
    "title": "Marketing Analytics Intern",
@@ -9385,6 +9397,61 @@
    "has_description": false
   },
   {
+   "id": "b3b83a9297e7",
+   "company": "Hubbell",
+   "title": "Engineering Intern - Software",
+   "url": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Engineering-Software-MO-63146/1424513200/?ats=successfactors",
+   "locations": [
+    "St. Louis, MO"
+   ],
+   "posted": 1797811200,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "also_on": [
+    "vanshb03",
+    "vanshb03"
+   ],
+   "first_seen": 1798308626,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "93b8f6ed22fe",
+   "company": "New York Power Authority",
+   "title": "Data Management Intern",
+   "url": "https://careers.nypa.gov/job/White-Plains-Data-Management-Intern-NY-10601/1448789800/?ats=successfactors",
+   "locations": [
+    "White Plains, NY"
+   ],
+   "posted": 1797811200,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "also_on": [
+    "vanshb03",
+    "vanshb03"
+   ],
+   "first_seen": 1798308626,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "bd9c8ceba4f4",
    "company": "Sargent & Lundy",
    "title": "Software Engineer Intern - Summer 2027",
@@ -9442,6 +9509,9 @@
    "posted": 1797811200,
    "source": "SimplifyJobs",
    "category": "Software",
+   "also_on": [
+    "vanshb03"
+   ],
    "first_seen": 1798308626,
    "us": true,
    "match": {
@@ -12530,6 +12600,57 @@
    "has_description": false
   },
   {
+   "id": "d45220a8540a",
+   "company": "New York Power Authority",
+   "title": "AI Engineer Intern",
+   "url": "https://careers.nypa.gov/job/White-Plains-AI-Engineer-Intern-NY-10601/1448789900/?ats=successfactors",
+   "locations": [
+    "White Plains, NY"
+   ],
+   "posted": 1797552000,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "also_on": [
+    "vanshb03",
+    "vanshb03"
+   ],
+   "first_seen": 1798308626,
+   "us": true,
+   "match": {
+    "score": 45,
+    "label": "Low",
+    "reasons": [
+     "Software category +10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "4c5c60a06181",
+   "company": "Publishers Circulation Fulfillment",
+   "title": "IT Intern - Software Development",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470",
+   "locations": [
+    "Remote in USA"
+   ],
+   "posted": 1797552000,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1798325417,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "0c3319d68562",
    "company": "Corsair",
    "title": "Jr. Front-End Developer Intern",
@@ -12998,6 +13119,27 @@
     "reasons": [
      "AI/ML/Data category +4"
     ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "10b44bd3bb1b",
+   "company": "Take Two",
+   "title": "Data Intelligence Analyst Intern",
+   "url": "https://go.vansh.nyc/2aS",
+   "locations": [
+    "New York, NY"
+   ],
+   "posted": 1797542739,
+   "source": "vanshb03",
+   "category": "",
+   "first_seen": 1798325417,
+   "us": true,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
    },
    "flags": [],
    "has_description": false
@@ -13544,6 +13686,29 @@
    "has_description": false
   },
   {
+   "id": "48bf8d9fe0ed",
+   "company": "Central Arizona Project",
+   "title": "Data Science Intern - Water Resources",
+   "url": "https://www.governmentjobs.com/careers/capaz/jobs/5582298-0",
+   "locations": [
+    "Phoenix, AZ"
+   ],
+   "posted": 1797490800,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1798325417,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "bb8672151db8",
    "company": "Lockheed Martin",
    "title": "Technical College Student Intern",
@@ -13916,29 +14081,6 @@
     "score": 35,
     "label": "Low",
     "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "46909893acab",
-   "company": "University of Phoenix",
-   "title": "Data Engineer Intern",
-   "url": "https://uop.avature.net/careers/JobDetail/26122",
-   "locations": [
-    "Remote in USA"
-   ],
-   "posted": 1797465825,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
-   "first_seen": 1797492120,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "AI/ML/Data category +4"
-    ]
    },
    "flags": [],
    "has_description": false
@@ -14340,6 +14482,34 @@
     "label": "Low",
     "reasons": [
      "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "012e8649dbae",
+   "company": "Huntington Ingalls Industries",
+   "title": "Software Engineer Intern",
+   "url": "https://jobs.hii-tsd.com/job/Columbia,-MD-Software-Engineer-Intern-(Multiple-Levels)-30069-Mary/1425423000/?ats=successfactors",
+   "locations": [
+    "Columbia, MD"
+   ],
+   "posted": 1797465600,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "also_on": [
+    "vanshb03",
+    "vanshb03"
+   ],
+   "first_seen": 1798308626,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
     ]
    },
    "flags": [],
@@ -30216,6 +30386,29 @@
    "has_description": false
   },
   {
+   "id": "4d900dfee7dd",
+   "company": "City of Saint Paul",
+   "title": "GIS Engineering Intern",
+   "url": "https://www.governmentjobs.com/careers/stpaul/jobs/5563764-0",
+   "locations": [
+    "St Paul, MN"
+   ],
+   "posted": 1796191200,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1798325417,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "a51e8a3b1473",
    "company": "Calico Labs",
    "title": "Machine Learning for Molecule Design Intern",
@@ -32607,6 +32800,29 @@
     "label": "Medium",
     "reasons": [
      "Hardware category +18"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "fc7c2a410025",
+   "company": "Girl Scouts of Eastern Missouri",
+   "title": "Data Quality Intern",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/1dd871d3f35d320c2e0886b85a9ba42e/jobs/291679",
+   "locations": [
+    "St. Louis, MO"
+   ],
+   "posted": 1796083200,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1798325417,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
     ]
    },
    "flags": [],
@@ -35896,6 +36112,29 @@
    "has_description": false
   },
   {
+   "id": "f9932a6bd90f",
+   "company": "Fairfax Water",
+   "title": "Technical Services Aide Intern",
+   "url": "https://www.governmentjobs.com/careers/fairfaxwater/jobs/5561422-0",
+   "locations": [
+    "Fairfax, VA"
+   ],
+   "posted": 1795496400,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1798325417,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "66afcbc7c183",
    "company": "Federal Home Loan Bank of Indianapolis",
    "title": "Data Platform Engineer Intern",
@@ -36237,6 +36476,29 @@
     "reasons": [
      "Software category +10",
      "title: simulation"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "46216937cc01",
+   "company": "Roto",
+   "title": "Creative Developer Intern",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/377a7509b27beb339c9f247923b149f0/jobs/141319",
+   "locations": [
+    "Dublin, OH"
+   ],
+   "posted": 1795478400,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1798325417,
+   "us": false,
+   "match": {
+    "score": 45,
+    "label": "Low",
+    "reasons": [
+     "Software category +10"
     ]
    },
    "flags": [],
@@ -76165,6 +76427,29 @@
    "has_description": false
   },
   {
+   "id": "c3414d3b7dee",
+   "company": "Dimensional Innovations",
+   "title": "Creative Technology Intern",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/51fd92324c8b2195d32bd3db9eaccd81/jobs/223288",
+   "locations": [
+    "Overland Park, KS"
+   ],
+   "posted": 1790640000,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1798325417,
+   "us": true,
+   "match": {
+    "score": 45,
+    "label": "Low",
+    "reasons": [
+     "Software category +10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "184bac54795a",
    "company": "Veeda AI",
    "title": "Software Engineering Intern",
@@ -78528,6 +78813,32 @@
    "source": "SimplifyJobs",
    "category": "Software",
    "first_seen": 1790926137,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "52bd59da5da2",
+   "company": "Tyler Technologies",
+   "title": "Software Development Intern - Summer 2027",
+   "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false",
+   "locations": [
+    "Yarmouth, ME",
+    "Orono, ME",
+    "Falmouth, ME"
+   ],
+   "posted": 1790029561,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1791216490,
    "us": true,
    "match": {
     "score": 49,
@@ -82522,6 +82833,52 @@
    "source": "SimplifyJobs",
    "category": "AI/ML/Data",
    "first_seen": 1798308626,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "485c617426be",
+   "company": "Lynco Products",
+   "title": "Front End Developer Intern",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/979b5f715f14afb063c25e93d8751237/jobs/149460",
+   "locations": [
+    "Milan, IL"
+   ],
+   "posted": 1789344000,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1798325417,
+   "us": true,
+   "match": {
+    "score": 45,
+    "label": "Low",
+    "reasons": [
+     "Software category +10"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "3b51fb897a6e",
+   "company": "MP+F",
+   "title": "Data Analytics Intern",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/36548108bfd6aa9c7bfff39c4536ff4f/jobs/313067",
+   "locations": [
+    "Nashville, TN"
+   ],
+   "posted": 1789344000,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "first_seen": 1798325417,
    "us": true,
    "match": {
     "score": 39,
@@ -89860,6 +90217,30 @@
    "source": "SimplifyJobs",
    "category": "Software",
    "first_seen": 1792068119,
+   "us": true,
+   "match": {
+    "score": 49,
+    "label": "Low",
+    "reasons": [
+     "Software category +10",
+     "title: software"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
+   "id": "c3add9fc168d",
+   "company": "Lynco Products",
+   "title": "Full Stack Software Development Intern",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/979b5f715f14afb063c25e93d8751237/jobs/147363",
+   "locations": [
+    "Milan, IL"
+   ],
+   "posted": 1787616000,
+   "source": "SimplifyJobs",
+   "category": "Software",
+   "first_seen": 1798325417,
    "us": true,
    "match": {
     "score": 49,
