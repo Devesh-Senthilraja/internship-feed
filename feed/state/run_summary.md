@@ -1,16 +1,15 @@
-# Internship feed run 2026-12-31 07:59 UTC
+# Internship feed run 2026-12-31 20:35 UTC
 
-## 42 new postings
+## 15 new postings
 
 | Match | Company | Role | Location |
 |---|---|---|---|
-| High (83) | Tesla | [Electrical Engineer Intern - Embedded Systems & Test Engineering, Supply Chain](https://www.tesla.com/careers/search/job/292731) | Palo Alto, CA, Fremont, CA |
-| High (71) | Idaho National Laboratory | [Embedded Software Engineer Intern](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2517) | Idaho Falls, ID |
-| Medium (61) | onsemi | [Validation Engineer Intern](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506606) | Nampa, ID |
-| Medium (61) | Rockwell Automation | [Hardware Development Engineer Co-op](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mayfield-Heights-Ohio-United-States/Co-op--Hardware-Development-Engineer--June---Dec-2027-_R26-6891-1) | Mayfield Heights, OH |
-| Medium (61) | Idaho National Laboratory | [Radiation-Hardened Electronics Simulation Intern](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2528) | Idaho Falls, ID |
-| Medium (57) | Moog | [Software Engineer Intern](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Software-Engineering_R-26-22102) | Torrance, CA |
-| Medium (53) | Baxter International | [Research and Development Intern, Embedded Software](https://go.vansh.nyc/279) | Round Lake, IL |
+| High (71) | CNH Industrial | [Firmware Software Intern](https://join.cnh.com/job/Oak-Brook-Firmware-Software-Intern-IL-60521/1375614455/?ats=successfactors) | Oak Brook, IL |
+| Medium (61) | SetPoint Medical | [Electrical Engineering Intern/Co-op](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746279) | Valencia, Santa Clarita, CA |
+| Medium (61) | Amazon | [Cloud Hardware Development Engineer Intern](https://amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027) | Seattle, WA, Cupertino, CA |
+| Medium (53) | SetPoint Medical | [Systems Engineering Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746293) | Valencia, Santa Clarita, CA |
+| Medium (53) | Genentech | [Summer Intern - R&D Autonomous Lab Accelerator](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Roche-R-D-Autonomous-Lab-Accelerator_202612-132632) | South SF |
+| Medium (53) | Baxter International | [Embedded Software Intern, R&D](https://go.vansh.nyc/278) | Raleigh, NC |
 
 ## Sources that failed
 
