@@ -1,5 +1,5 @@
 {
- "generated_at": 1798836872,
+ "generated_at": 1798876129,
  "term": "Summer 2027",
  "sources": [
   {
@@ -7,14 +7,14 @@
    "kind": "Community tracker (GitHub)",
    "url": "https://github.com/SimplifyJobs/Summer2027-Internships",
    "ok": true,
-   "count": 2993
+   "count": 2985
   },
   {
    "name": "vanshb03",
    "kind": "Community tracker (GitHub)",
    "url": "https://github.com/vanshb03/Summer2027-Internships",
    "ok": true,
-   "count": 2710
+   "count": 2712
   },
   {
    "name": "Greenhouse (SpaceX)",
@@ -43,7 +43,7 @@
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "error": "Expecting value: line 1 column 1 (char 0)"
   },
   {
    "name": "Workday (RTX (Collins / Raytheon / Pratt))",
@@ -51,10 +51,10 @@
    "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "error": "Expecting value: line 1 column 1 (char 0)"
   }
  ],
- "count": 4149,
+ "count": 4142,
  "postings": [
   {
    "id": "141171f38550",
@@ -2169,29 +2169,6 @@
     "label": "Low",
     "reasons": [
      "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "e2721f58df40",
-   "company": "ALTREN AI",
-   "title": "AI Data Science Intern",
-   "url": "https://apply.workable.com/altrenai/j/AC536E5EE2/apply",
-   "locations": [
-    "Santa Monica, CA"
-   ],
-   "posted": 1798508709,
-   "source": "SimplifyJobs",
-   "category": "Quant",
-   "first_seen": 1798532682,
-   "us": true,
-   "match": {
-    "score": 29,
-    "label": "Low",
-    "reasons": [
-     "Quant category -6"
     ]
    },
    "flags": [],
@@ -6123,30 +6100,6 @@
    "has_description": false
   },
   {
-   "id": "d8d78e098d72",
-   "company": "MIT Lincoln Laboratory",
-   "title": "Biomedical Image Processing & Machine Learning Co-op",
-   "url": "https://careers.ll.mit.edu/job/Lexington-Biomedical-Image-Processing-&-Machine-Learning-Co-Op,-(Jan-Aug-2027)-Group-02-24-MA-02420/1450626100/?ats=successfactors",
-   "locations": [
-    "Lexington, MA"
-   ],
-   "posted": 1798280609,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
-   "first_seen": 1798308626,
-   "us": true,
-   "match": {
-    "score": 43,
-    "label": "Low",
-    "reasons": [
-     "AI/ML/Data category +4",
-     "title: machine learning"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "550c2bffb3f4",
    "company": "MIT Lincoln Laboratory",
    "title": "Research Program Microelectronics Intern - Advanced Imager Technology Group",
@@ -6382,9 +6335,6 @@
    "posted": 1798280607,
    "source": "SimplifyJobs",
    "category": "AI/ML/Data",
-   "also_on": [
-    "SimplifyJobs"
-   ],
    "first_seen": 1798308626,
    "us": true,
    "match": {
@@ -6393,30 +6343,6 @@
     "reasons": [
      "AI/ML/Data category +4",
      "title: autonomy"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "cb9e0c80632b",
-   "company": "MIT Lincoln Laboratory",
-   "title": "Summer Research Program Intern - AI & Machine Learning Researcher, Group",
-   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-&-Machine-Learning-Researcher-(Group-05-52)-MA-02420/1438250000/?ats=successfactors",
-   "locations": [
-    "Lexington, MA"
-   ],
-   "posted": 1798280607,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
-   "first_seen": 1798308626,
-   "us": true,
-   "match": {
-    "score": 43,
-    "label": "Low",
-    "reasons": [
-     "AI/ML/Data category +4",
-     "title: machine learning"
     ]
    },
    "flags": [],
@@ -8812,6 +8738,9 @@
    "posted": 1798077832,
    "source": "SimplifyJobs",
    "category": "Software",
+   "also_on": [
+    "SimplifyJobs"
+   ],
    "first_seen": 1798097352,
    "us": true,
    "match": {
@@ -13140,29 +13069,6 @@
    "has_description": false
   },
   {
-   "id": "33d094d003fd",
-   "company": "Santander",
-   "title": "Digital Product Management Intern",
-   "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005",
-   "locations": [
-    "Boston, MA"
-   ],
-   "posted": 1797811200,
-   "source": "SimplifyJobs",
-   "category": "Product",
-   "first_seen": 1797889343,
-   "us": true,
-   "match": {
-    "score": 25,
-    "label": "Low",
-    "reasons": [
-     "Product category -10"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
    "id": "d841a491595d",
    "company": "Santander",
    "title": "Risk Model Development Intern",
@@ -16964,6 +16870,27 @@
    "has_description": false
   },
   {
+   "id": "97422f6c0c52",
+   "company": "Great American Insurance Group",
+   "title": "Technical Analyst Intern",
+   "url": "https://go.vansh.nyc/2eb",
+   "locations": [
+    "Cincinnati, OH"
+   ],
+   "posted": 1797552000,
+   "source": "vanshb03",
+   "category": "",
+   "first_seen": 1798876129,
+   "us": true,
+   "match": {
+    "score": 35,
+    "label": "Low",
+    "reasons": []
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "67bc3ba8d12e",
    "company": "Toshiba America Electronic Components",
    "title": "Firmware Engineer Intern",
@@ -18131,29 +18058,6 @@
     "score": 35,
     "label": "Low",
     "reasons": []
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "46909893acab",
-   "company": "University of Phoenix",
-   "title": "Data Engineer Intern",
-   "url": "https://uop.avature.net/careers/JobDetail/26122",
-   "locations": [
-    "Remote in USA"
-   ],
-   "posted": 1797465825,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
-   "first_seen": 1797492120,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "AI/ML/Data category +4"
-    ]
    },
    "flags": [],
    "has_description": false
@@ -25508,29 +25412,6 @@
     "label": "Low",
     "reasons": [
      "title: robotics"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "ccde1d62cab3",
-   "company": "Allianz",
-   "title": "Performance Analyst Intern",
-   "url": "https://internal-careers.allianz.com/job/Richmond-Performance-Analyst-Intern-VA-23233/1460035833/?ats=successfactors",
-   "locations": [
-    "Richmond, VA"
-   ],
-   "posted": 1796985785,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
-   "first_seen": 1797006557,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "AI/ML/Data category +4"
     ]
    },
    "flags": [],
@@ -33180,53 +33061,6 @@
     "label": "Low",
     "reasons": [
      "AI/ML/Data category +4"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "8f016a5e45b9",
-   "company": "WoodmenLife",
-   "title": "Software Engineer Intern",
-   "url": "https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3007",
-   "locations": [
-    "Omaha, NE"
-   ],
-   "posted": 1796277600,
-   "source": "SimplifyJobs",
-   "category": "Software",
-   "first_seen": 1798269665,
-   "us": true,
-   "match": {
-    "score": 49,
-    "label": "Low",
-    "reasons": [
-     "Software category +10",
-     "title: software"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "df33bdeb30e3",
-   "company": "WoodmenLife",
-   "title": "Product Owner Intern",
-   "url": "https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3009",
-   "locations": [
-    "Omaha, NE"
-   ],
-   "posted": 1796277600,
-   "source": "SimplifyJobs",
-   "category": "Product",
-   "first_seen": 1798269665,
-   "us": true,
-   "match": {
-    "score": 25,
-    "label": "Low",
-    "reasons": [
-     "Product category -10"
     ]
    },
    "flags": [],
@@ -42951,6 +42785,32 @@
    "has_description": false
   },
   {
+   "id": "71489c2fc762",
+   "company": "Greenheck Group",
+   "title": "Data Analyst Co-op",
+   "url": "https://greenheckgroup.myworkdayjobs.com/External/job/Schofield-WI/Data-Analyst-Co-op_JR104734-1",
+   "locations": [
+    "Schofield, WI"
+   ],
+   "posted": 1795132800,
+   "source": "SimplifyJobs",
+   "category": "AI/ML/Data",
+   "also_on": [
+    "vanshb03"
+   ],
+   "first_seen": 1798876129,
+   "us": true,
+   "match": {
+    "score": 39,
+    "label": "Low",
+    "reasons": [
+     "AI/ML/Data category +4"
+    ]
+   },
+   "flags": [],
+   "has_description": false
+  },
+  {
    "id": "63029f4f8017",
    "company": "Kudu Dynamics",
    "title": "Software Developer Intern",
@@ -47514,30 +47374,6 @@
    "source": "SimplifyJobs",
    "category": "AI/ML/Data",
    "first_seen": 1794641933,
-   "us": true,
-   "match": {
-    "score": 39,
-    "label": "Low",
-    "reasons": [
-     "AI/ML/Data category +4"
-    ]
-   },
-   "flags": [],
-   "has_description": false
-  },
-  {
-   "id": "f21809e68cad",
-   "company": "Camping World",
-   "title": "Data Engineering Intern",
-   "url": "https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Data-Engineering-Intern_26_09297",
-   "locations": [
-    "Chicago, IL",
-    "Lincolnshire, IL"
-   ],
-   "posted": 1794528000,
-   "source": "SimplifyJobs",
-   "category": "AI/ML/Data",
-   "first_seen": 1794681929,
    "us": true,
    "match": {
     "score": 39,
